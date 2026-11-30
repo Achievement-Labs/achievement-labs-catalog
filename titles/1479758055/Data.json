@@ -8,7 +8,7 @@
       "XboxSeries"
     ],
     "ServiceConfigId": "bedbd988-e7f9-4523-9ad5-a3bbc92658a5",
-    "FullySupported": false,
+    "FullySupported": true,
     "Enabled": true,
     "Achievements": {
       "1": {
@@ -839,6 +839,15 @@
           }
         }
       },
+      "97": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 94
+          }
+        }
+      },
       "98": {
         "Request1": {
           "Replacement": {
@@ -893,6 +902,15 @@
           }
         }
       },
+      "104": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 95
+          }
+        }
+      },
       "105": {
         "Request1": {
           "Replacement": {
@@ -911,6 +929,33 @@
           }
         }
       },
+      "107": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 96
+          }
+        }
+      },
+      "108": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 98
+          }
+        }
+      },
+      "109": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 99
+          }
+        }
+      },
       "110": {
         "Request1": {
           "Replacement": {
@@ -919,9 +964,71 @@
             "Replacement": 106
           }
         }
+      },
+      "111": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 80
+          }
+        }
+      },
+      "112": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 82
+          }
+        }
+      },
+      "113": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 83
+          }
+        }
+      },
+      "114": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 85
+          }
+        }
+      },
+      "115": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 87
+          }
+        }
+      },
+      "116": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 89
+          }
+        }
+      },
+      "117": {
+        "Request1": {
+          "Replacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEACHIEVEMENTID",
+            "Replacement": 91
+          }
+        }
       }
-    },
-    "PartiallySupported": true
+    }
   },
   "SupportedTitleIDs": [
     "1479758055"
