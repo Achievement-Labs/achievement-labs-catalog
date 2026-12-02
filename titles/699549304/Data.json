@@ -1,0 +1,1820 @@
+{
+  "699549304": {
+    "TitleName": "Valhalla Hills - Definitive Edition",
+    "TitleId": "699549304",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "80d70100-e870-4cf1-b2e2-509229b24678",
+    "FullySupported": true,
+    "Enabled": true,
+    "Achievements": {
+      "2": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.GamesWon"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GamesWon\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamesWon\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GamesWon\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Summiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Summiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Summiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Summiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Summiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Summiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "3": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.MinutesPlayed"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MinutesPlayed\":4,\"Value\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MinutesPlayed\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":78,\"Value\":78}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.PlayTime"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"PlayTime\":4,\"Value\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayTime\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PlayTime\":78,\"Value\":78}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Beginner"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Beginner\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Beginner"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Beginner\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Beginner"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Beginner\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":78,\"Count\":78}}}"
+          }
+        }
+      },
+      "4": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ErectedBuildings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ErectedBuildings\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ErectedBuildings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ErectedBuildings\":65,\"Value\":65,\"Count\":65}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.JuniorArchitect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"JuniorArchitect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Junior_Architect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Junior_Architect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.JuniorArchitect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"JuniorArchitect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":65,\"Count\":65}}}"
+          }
+        }
+      },
+      "5": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ErectedBuildings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ErectedBuildings\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ErectedBuildings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ErectedBuildings\":130,\"Value\":130,\"Count\":130}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ArchitectInTraining"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ArchitectInTraining\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Architect_in_Training"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Architect_in_Training\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ArchitectInTraining"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ArchitectInTraining\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":130,\"Count\":130}}}"
+          }
+        }
+      },
+      "6": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.FoesAndAnimalsKilled"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FoesAndAnimalsKilled\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FoesAndAnimalsKilled\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FoesAndAnimalsKilled\":65,\"Value\":65,\"Count\":65}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.WoodenMedalOfFightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WoodenMedalOfFightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Wooden_Medal_of_Fightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Wooden_Medal_of_Fightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.WoodenMedalOfFightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WoodenMedalOfFightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":65,\"Count\":65}}}"
+          }
+        }
+      },
+      "7": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.MinutesPlayed"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MinutesPlayed\":4,\"Value\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MinutesPlayed\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":624,\"Value\":624}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.PlayTime"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"PlayTime\":4,\"Value\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayTime\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PlayTime\":624,\"Value\":624}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Advanced"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Advanced\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Advanced"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Advanced\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Advanced"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Advanced\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":624,\"Count\":624}}}"
+          }
+        }
+      },
+      "8": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.FoesAndAnimalsKilled"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FoesAndAnimalsKilled\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FoesAndAnimalsKilled\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FoesAndAnimalsKilled\":130,\"Value\":130,\"Count\":130}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.StoneMedalOfFightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"StoneMedalOfFightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Stone_Medal_of_Fightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Stone_Medal_of_Fightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.StoneMedalOfFightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"StoneMedalOfFightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":130,\"Count\":130}}}"
+          }
+        }
+      },
+      "9": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.GamesWon"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GamesWon\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamesWon\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GamesWon\":13,\"Value\":13,\"Count\":13}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.TrueSummiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TrueSummiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_True_Summiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_True_Summiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.TrueSummiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TrueSummiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":13,\"Count\":13}}}"
+          }
+        }
+      },
+      "10": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.MinutesPlayed"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MinutesPlayed\":4,\"Value\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MinutesPlayed\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":1872,\"Value\":1872}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.PlayTime"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"PlayTime\":4,\"Value\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayTime\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PlayTime\":1872,\"Value\":1872}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Master"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Master\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Master"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Master\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Master"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Master\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":1872,\"Count\":1872}}}"
+          }
+        }
+      },
+      "11": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ErectedBuildings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ErectedBuildings\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ErectedBuildings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ErectedBuildings\":650,\"Value\":650,\"Count\":650}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Architect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Architect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Architect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Architect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Architect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Architect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":650,\"Count\":650}}}"
+          }
+        }
+      },
+      "12": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.FoesAndAnimalsKilled"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FoesAndAnimalsKilled\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FoesAndAnimalsKilled\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FoesAndAnimalsKilled\":650,\"Value\":650,\"Count\":650}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.IronMedalOfFightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IronMedalOfFightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Iron_Medal_of_Fightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Iron_Medal_of_Fightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.IronMedalOfFightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IronMedalOfFightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":650,\"Count\":650}}}"
+          }
+        }
+      },
+      "13": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.VikingsSpawned"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"VikingsSpawned\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VikingsSpawned\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"VikingsSpawned\":1300,\"Value\":1300,\"Count\":1300}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.VikingPower"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VikingPower\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Viking_Power"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Viking_Power\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.VikingPower"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VikingPower\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":1300,\"Count\":1300}}}"
+          }
+        }
+      },
+      "14": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.FoesAndAnimalsKilled"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FoesAndAnimalsKilled\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FoesAndAnimalsKilled\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FoesAndAnimalsKilled\":1300,\"Value\":1300,\"Count\":1300}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.SilverMedalOfFightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SilverMedalOfFightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Silver_Medal_of_Fightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Silver_Medal_of_Fightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.SilverMedalOfFightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SilverMedalOfFightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":1300,\"Count\":1300}}}"
+          }
+        }
+      },
+      "15": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ErectedBuildings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ErectedBuildings\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ErectedBuildings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ErectedBuildings\":1300,\"Value\":1300,\"Count\":1300}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.MasterArchitect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MasterArchitect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Master_Architect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Master_Architect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.MasterArchitect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MasterArchitect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":1300,\"Count\":1300}}}"
+          }
+        }
+      },
+      "16": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.AllUnlocked"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AllUnlocked\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_All_unlocked"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_All_unlocked\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.AllUnlocked"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AllUnlocked\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":130,\"Count\":130}}}"
+          }
+        }
+      },
+      "17": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.VikingsReachedValhalla"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"VikingsReachedValhalla\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VikingsReachedValhalla\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"VikingsReachedValhalla\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ValhallaI"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ValhallaI\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Valhalla_I"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Valhalla_I\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ValhallaI"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ValhallaI\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "18": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.VikingsReachedValhalla"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"VikingsReachedValhalla\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VikingsReachedValhalla\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"VikingsReachedValhalla\":13,\"Value\":13,\"Count\":13}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ValhallaX"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ValhallaX\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Valhalla_X"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Valhalla_X\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ValhallaX"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ValhallaX\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":13,\"Count\":13}}}"
+          }
+        }
+      },
+      "19": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.MinutesPlayed"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MinutesPlayed\":4,\"Value\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MinutesPlayed\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":13104,\"Value\":13104}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.PlayTime"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"PlayTime\":4,\"Value\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayTime\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"PlayTime\":13104,\"Value\":13104}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Addict"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Addict\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Addict"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Addict\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Addict"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Addict\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":13104,\"Count\":13104}}}"
+          }
+        }
+      },
+      "20": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.FoesAndAnimalsKilled"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"FoesAndAnimalsKilled\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FoesAndAnimalsKilled\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FoesAndAnimalsKilled\":6500,\"Value\":6500,\"Count\":6500}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.GoldMedalOfFightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GoldMedalOfFightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Gold_Medal_of_Fightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Gold_Medal_of_Fightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.GoldMedalOfFightings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GoldMedalOfFightings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":6500,\"Count\":6500}}}"
+          }
+        }
+      },
+      "21": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.GamesWon"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GamesWon\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamesWon\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GamesWon\":65,\"Value\":65,\"Count\":65}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ExperiencedSummiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ExperiencedSummiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Experienced_Summiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Experienced_Summiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ExperiencedSummiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ExperiencedSummiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":65,\"Count\":65}}}"
+          }
+        }
+      },
+      "22": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.VikingsReachedValhalla"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"VikingsReachedValhalla\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VikingsReachedValhalla\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"VikingsReachedValhalla\":130,\"Value\":130,\"Count\":130}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ValhallaC"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ValhallaC\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Valhalla_C"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Valhalla_C\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ValhallaC"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ValhallaC\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":130,\"Count\":130}}}"
+          }
+        }
+      },
+      "23": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ErectedBuildings"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ErectedBuildings\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ErectedBuildings\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ErectedBuildings\":6500,\"Value\":6500,\"Count\":6500}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.MegaMasterArchitect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MegaMasterArchitect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Mega_Master_Architect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Mega_Master_Architect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.MegaMasterArchitect"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MegaMasterArchitect\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":6500,\"Count\":6500}}}"
+          }
+        }
+      },
+      "24": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.VikingsReachedValhalla"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"VikingsReachedValhalla\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"VikingsReachedValhalla\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"VikingsReachedValhalla\":1300,\"Value\":1300,\"Count\":1300}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ValhallaM"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ValhallaM\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Valhalla_M"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Valhalla_M\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ValhallaM"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ValhallaM\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":1300,\"Count\":1300}}}"
+          }
+        }
+      },
+      "25": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.GamesWon"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GamesWon\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamesWon\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GamesWon\":130,\"Value\":130,\"Count\":130}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ProSummiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ProSummiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Pro_Summiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Pro_Summiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.ProSummiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ProSummiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":130,\"Count\":130}}}"
+          }
+        }
+      },
+      "26": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.GamesWon"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"GamesWon\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GamesWon\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"GamesWon\":325,\"Value\":325,\"Count\":325}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.UltimateSummiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UltimateSummiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.Ach_Ultimate_Summiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Ach_Ultimate_Summiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTFUQ",
+            "Replacement": "Microsoft.XboxLive.T699549304.UltimateSummiteer"
+          },
+          "MetaDataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Value\":4,\"Count\":4}}}}},\"policies\":1}"
+          },
+          "DataReplacement1": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UltimateSummiteer\",\"serviceConfigId\":\"80d70100-e870-4cf1-b2e2-509229b24678\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"699549304\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Value\":325,\"Count\":325}}}"
+          }
+        }
+      }
+    },
+    "PartiallySupported": false
+  },
+  "SupportedTitleIDs": [
+    699549304
+  ]
+}
