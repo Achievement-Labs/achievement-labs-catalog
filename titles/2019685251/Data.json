@@ -1,0 +1,1325 @@
+{
+  "2019685251": {
+    "TitleName": "Dustwind: Resistance",
+    "TitleId": "2019685251",
+    "Devices": [
+      "PC",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "00000000-0000-0000-0000-00007861f383",
+    "FullySupported": true,
+    "Enabled": true,
+    "Achievements": {
+      "1": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsTotal\",\"delta\":10},\"measurements\":{\"delta\":10}}}"
+          }
+        }
+      },
+      "2": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsTotal\",\"delta\":100},\"measurements\":{\"delta\":100}}}"
+          }
+        }
+      },
+      "3": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsTotal\",\"delta\":300},\"measurements\":{\"delta\":300}}}"
+          }
+        }
+      },
+      "4": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"BazookaBachelor\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "5": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"BazookaMaster\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "6": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"BazookaGod\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "7": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"ComputeTHIS\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "8": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsShiv\",\"delta\":25},\"measurements\":{\"delta\":25}}}"
+          }
+        }
+      },
+      "9": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsPlunger\",\"delta\":25},\"measurements\":{\"delta\":25}}}"
+          }
+        }
+      },
+      "10": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsPlunger\",\"delta\":50},\"measurements\":{\"delta\":50}}}"
+          }
+        }
+      },
+      "11": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsAxe\",\"delta\":25},\"measurements\":{\"delta\":25}}}"
+          }
+        }
+      },
+      "12": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Killsexplosion\",\"delta\":5},\"measurements\":{\"delta\":5}}}"
+          }
+        }
+      },
+      "13": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Killsexplosion\",\"delta\":100},\"measurements\":{\"delta\":100}}}"
+          }
+        }
+      },
+      "14": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Killsheadshots\",\"delta\":25},\"measurements\":{\"delta\":25}}}"
+          }
+        }
+      },
+      "15": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Killsfire\",\"delta\":50},\"measurements\":{\"delta\":50}}}"
+          }
+        }
+      },
+      "16": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"DeathsTraps\",\"delta\":5},\"measurements\":{\"delta\":5}}}"
+          }
+        }
+      },
+      "17": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"DisarmSuccess\",\"delta\":50},\"measurements\":{\"delta\":50}}}"
+          }
+        }
+      },
+      "18": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Killsbycar\",\"delta\":5},\"measurements\":{\"delta\":5}}}"
+          }
+        }
+      },
+      "19": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Pointshealedothers\",\"delta\":5000},\"measurements\":{\"delta\":5000}}}"
+          }
+        }
+      },
+      "20": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Pointshealeddog\",\"delta\":1000},\"measurements\":{\"delta\":1000}}}"
+          }
+        }
+      },
+      "21": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"CripplesLeg\",\"delta\":25},\"measurements\":{\"delta\":25}}}"
+          }
+        }
+      },
+      "22": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Kicks\",\"delta\":100},\"measurements\":{\"delta\":100}}}"
+          }
+        }
+      },
+      "23": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Killsasdog\",\"delta\":100},\"measurements\":{\"delta\":100}}}"
+          }
+        }
+      },
+      "24": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"DeployedTurrets\",\"delta\":10},\"measurements\":{\"delta\":10}}}"
+          }
+        }
+      },
+      "25": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"DeployedBarricades\",\"delta\":10},\"measurements\":{\"delta\":10}}}"
+          }
+        }
+      },
+      "26": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Killscrotchgib\",\"delta\":10},\"measurements\":{\"delta\":10}}}"
+          }
+        }
+      },
+      "27": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"Killsbowplunger\",\"delta\":50},\"measurements\":{\"delta\":50}}}"
+          }
+        }
+      },
+      "28": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"Smartypants\"},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"28\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "29": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishCampaignMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishCampaignMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":0},\"measurements\":{}}}"
+          }
+        }
+      },
+      "30": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":2},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"M02_Finished\"},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"30\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "31": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":3},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"M03_Finished\"},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"31\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "32": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":4},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"M04_Finished\"},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"32\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "33": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":5},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"M05_Finished\"},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"33\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "34": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":6},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"M06_Finished\"},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"34\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "35": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishCampaignMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishCampaignMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":6},\"measurements\":{}}}"
+          }
+        }
+      },
+      "36": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishCampaignMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishCampaignMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":7},\"measurements\":{}}}"
+          }
+        }
+      },
+      "37": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishCampaignMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishCampaignMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":8},\"measurements\":{}}}"
+          }
+        }
+      },
+      "38": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishCampaignMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishCampaignMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MissionIndex\":9},\"measurements\":{}}}"
+          }
+        }
+      },
+      "39": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CampaignId\":\"DLC1\",\"MissionIndex\":0},\"measurements\":{}}}"
+          }
+        }
+      },
+      "40": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CampaignId\":\"DLC1\",\"MissionIndex\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "41": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CampaignId\":\"DLC1\",\"MissionIndex\":2},\"measurements\":{}}}"
+          }
+        }
+      },
+      "42": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CampaignId\":\"DLC1\",\"MissionIndex\":3},\"measurements\":{}}}"
+          }
+        }
+      },
+      "43": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"DLC1M04SideQuest\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "44": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CampaignId\":\"DLC1\",\"MissionIndex\":4},\"measurements\":{}}}"
+          }
+        }
+      },
+      "45": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsOrbital\",\"delta\":50},\"measurements\":{\"delta\":50}}}"
+          }
+        }
+      },
+      "46": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsPlasmaAxe\",\"delta\":50},\"measurements\":{\"delta\":50}}}"
+          }
+        }
+      },
+      "47": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsArrowBozooka\",\"delta\":50},\"measurements\":{\"delta\":50}}}"
+          }
+        }
+      },
+      "48": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsJetFlamer\",\"delta\":50},\"measurements\":{\"delta\":50}}}"
+          }
+        }
+      },
+      "49": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsRevolverSniper\",\"delta\":50},\"measurements\":{\"delta\":50}}}"
+          }
+        }
+      },
+      "50": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CampaignId\":\"DLC2\",\"MissionIndex\":0},\"measurements\":{}}}"
+          }
+        }
+      },
+      "51": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CampaignId\":\"DLC2\",\"MissionIndex\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "52": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"DLC2M02Challenge\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "53": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CampaignId\":\"DLC2\",\"MissionIndex\":2},\"measurements\":{}}}"
+          }
+        }
+      },
+      "54": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishMission"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MissionIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishMission\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CampaignId\":\"DLC2\",\"MissionIndex\":3},\"measurements\":{}}}"
+          }
+        }
+      },
+      "55": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"DLC2M04SideQuest\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "56": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsMeleeExplodingMutants\",\"delta\":10},\"measurements\":{\"delta\":10}}}"
+          }
+        }
+      },
+      "57": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Id\":\"DLC2M04Challenge\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "58": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IncrementStat"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"delta\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IncrementStat\",\"serviceConfigId\":\"00000000-0000-0000-0000-00007861f383\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"2019685251\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"name\":\"KillsDouble50\",\"delta\":100},\"measurements\":{\"delta\":100}}}"
+          }
+        }
+      }
+    },
+    "PartiallySupported": false
+  },
+  "SupportedTitleIDs": [
+    2019685251
+  ]
+}
