@@ -19,7 +19,7 @@ adding titles never reshuffles existing parts. Assigned titles keep their part a
 not yet assigned are appended in ascending numeric ID to the last part while it stays within
 PART_LIMIT (30 MiB), otherwise a new part is opened. The builder writes newly assigned titles
 back to the file; commit it. Titles that leave the pack are removed from it. Every part file
-must also stay within the 32 MiB client limit (FEED_LIMIT); the build fails rather than exceed it.
+must also stay within the 32 MiB pack limit; the build fails rather than exceed it.
 
 Differences from the legacy feed, which is built from release Events.zip assets:
   - the source is titles/ at the built commit, not a release archive;
@@ -29,7 +29,8 @@ Differences from the legacy feed, which is built from release Events.zip assets:
   - like the legacy feed, catalogue.json carries only additions: titles listed in
     mobile/bundled-titles.json (the titles bundled in the app, which clients already have)
     are left out. EventPack.json carries every title that fits the pack limits.
-  - every file keeps the clients' 32 MiB download limit; the build fails rather than exceed it.
+  - the additions feed stays within the new clients' 64 MiB download limit; pack parts keep
+    the 32 MiB offline import limit.
 
 python tools/build_mobile.py [--out DIR] [--bundled PATH] [--check]   (needs dist/v1 from build.py)
 """
@@ -44,7 +45,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from catalog import ROOT, TITLES, load_index, load_template, load_title, parse, title_ids
 
 SCID = re.compile(r'[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}')
-FEED_LIMIT = 32 * 1024 * 1024  # PublicSync.swift / Android download limit
+FEED_LIMIT = 64 * 1024 * 1024  # PublicSync.swift / Android public-feed download limit
+PACK_LIMIT = 32 * 1024 * 1024  # Offline pack import limit on both mobile clients
 PART_LIMIT = 30 * 1024 * 1024  # target size when assigning new titles to a pack part
 BUNDLED = ROOT / 'mobile' / 'bundled-titles.json'
 ASSIGNMENT = ROOT / 'mobile' / 'pack-assignment.json'
@@ -143,10 +145,10 @@ def event_pack(feed):
     return pack, skipped
 
 
-def encode(value, limit=FEED_LIMIT):
+def encode(value, limit=PACK_LIMIT):
     data = json.dumps(value, separators=(',', ':'), ensure_ascii=False).encode('utf-8')
     if len(data) > limit:
-        raise ValueError(f'Feed is {len(data)} bytes, over the 32 MiB client limit')
+        raise ValueError(f'Feed is {len(data)} bytes, over the {limit}-byte limit')
     return data
 
 
@@ -203,8 +205,8 @@ def load_bundled(path=BUNDLED):
     return frozenset(ids)
 
 
-def build(titles, out, manifest, reserved=None, assignment=ASSIGNMENT, part_limit=PART_LIMIT, hard_limit=FEED_LIMIT,
-          check=False):
+def build(titles, out, manifest, reserved=None, assignment=ASSIGNMENT, part_limit=PART_LIMIT, hard_limit=PACK_LIMIT,
+          check=False, feed_limit=FEED_LIMIT):
     """Write catalogue.json, the pack parts and EventPackIndex.json; returns (feed, pack, index).
 
     `pack` is the whole offline pack (all parts merged). New part assignments are written back
@@ -234,7 +236,7 @@ def build(titles, out, manifest, reserved=None, assignment=ASSIGNMENT, part_limi
     mobile.mkdir(parents=True, exist_ok=True)
     for stale in mobile.glob('EventPack-*.json'):
         stale.unlink()
-    (mobile / 'catalogue.json').write_bytes(encode(feed, hard_limit))
+    (mobile / 'catalogue.json').write_bytes(encode(feed, feed_limit))
     entries = []
     for number, part in enumerate(parts or [[]], 1):
         data = encode(dict(pack, titles={tid: pack['titles'][tid] for tid in part}), hard_limit)

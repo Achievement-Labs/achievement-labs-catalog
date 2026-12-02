@@ -15,7 +15,7 @@ titles/
   <titleId>/Data.json        {"<titleId>": {title block}, "SupportedTitleIDs": ["<titleId>"]}
   <titleId>/<titleId>.json   the event template
   <titleId>/Stats.json       stat recipes, where the title has them
-mobile/bundled-titles.json   title IDs already bundled in the apps (left out of mobile catalogue.json)
+mobile/bundled-titles.json   title IDs in the mobile app snapshot (left out of mobile catalogue.json)
 mobile/pack-assignment.json  which offline pack part holds each title (kept stable; see Mobile feed)
 tools/                       validate, build, sign and verify scripts (Python 3.12)
 tests/                       unit tests
@@ -119,7 +119,7 @@ if the file is missing.
 `tools/mobile/publish_events.py` and `export_event_pack.py` and writes the same formats:
 
 - `https://achievement-labs.github.io/achievement-labs-catalog/mobile/catalogue.json`:
-  additions not bundled in the apps (titles listed in `mobile/bundled-titles.json` are left out).
+  additions not bundled in the Android/iOS snapshot (titles listed in `mobile/bundled-titles.json` are left out).
 - `https://achievement-labs.github.io/achievement-labs-catalog/mobile/EventPack.json`: part 1 of
   the offline event pack, which holds every title that fits the conservative limits all platforms
   accept. Further parts are listed in `EventPackIndex.json` (see below).
@@ -152,11 +152,13 @@ Assignment is stable and lives in the committed `mobile/pack-assignment.json`
 `updated pack-assignment.json`. Commit that file with the title change. CI and publish build with
 `--check`, which fails instead of writing when the assignment would change. Part 1 kept its original
 576 titles, which already exceed the 30 MiB target (a warning is printed), so new titles start in
-part 2. The 32 MiB limit is enforced per file and fails the build.
+part 2. The 32 MiB limit is enforced for each pack part and fails the build.
 
 Here `upstreamRelease` is `catalog-r<revision>`, `archiveSHA256` is the SHA-256 of
-`v1/manifest.json`, and `generatedAt` is the commit time. Every file must stay within the
-clients' 32 MiB download limit; the build fails rather than exceed it.
+`v1/manifest.json`, and `generatedAt` is the commit time. The additions feed has a 64 MiB
+download limit in bridge clients; offline pack parts retain their 32 MiB import limit. The build
+fails rather than exceed either limit. The bundled ID list matches the 511 title blocks in the
+mobile repository's committed `catalog-source` snapshot at commit `0f4072e`.
 
 ### Legacy mobile endpoint (unchanged)
 
