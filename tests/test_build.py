@@ -174,7 +174,7 @@ class BuildTests(unittest.TestCase):
         assignment = self.root / 'pack-assignment.json'
         build_mobile.build(self.titles, out, manifest, reserved=frozenset(), assignment=assignment)
         size = len((out / 'mobile' / 'EventPack.json').read_bytes())
-        with self.assertRaisesRegex(ValueError, 'over the 32 MiB client limit'):
+        with self.assertRaisesRegex(ValueError, 'over the .*byte limit'):
             build_mobile.build(self.titles, out, manifest, reserved=frozenset(), assignment=assignment, hard_limit=size - 1)
 
     def test_check_mode_refuses_to_update_assignment(self):
