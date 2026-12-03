@@ -34,3 +34,22 @@ def write_catalog(titles, title=None, template=TEMPLATE, stats=None):
     write_json(titles / 'index.json', {'7': {k: v for k, v in title.items() if k != 'Achievements'}, 'SupportedTitleIDs': ['7']})
     if stats is not None:
         write_json(titles / '7' / 'Stats.json', {'7': stats, 'SupportedTitleIDs': ['7']})
+
+
+STAT_TEMPLATE = TEMPLATE.replace('T7.', 'T9.').replace('"titleId":7', '"titleId":9')
+
+
+def add_stat_only(titles, tid='9', name='Nine', stats=None, template=STAT_TEMPLATE, with_stats=True):
+    """Add a stat-only title (no Data.json) above SupportedTitleIDs, which keeps listing only event titles."""
+    folder = titles / tid
+    folder.mkdir(parents=True, exist_ok=True)
+    if template is not None:
+        (folder / (tid + '.json')).write_bytes(template.encode())
+    if with_stats:
+        write_json(folder / 'Stats.json', {tid: {'Stats': {'Kills': {'Type': 'Integer'}}} if stats is None else stats,
+                                           'SupportedTitleIDs': [tid]})
+    index = json.loads((titles / 'index.json').read_text())
+    supported = index.pop('SupportedTitleIDs')
+    index[tid] = {'TitleId': int(tid), 'TitleName': name, 'StatOnly': True}
+    index['SupportedTitleIDs'] = supported
+    write_json(titles / 'index.json', index)

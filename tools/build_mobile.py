@@ -42,7 +42,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from catalog import ROOT, TITLES, load_index, load_template, load_title, parse, title_ids
+from catalog import ROOT, TITLES, event_title_ids, is_stat_only, load_index, load_template, load_title, parse
 
 SCID = re.compile(r'[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}')
 FEED_LIMIT = 64 * 1024 * 1024  # PublicSync.swift / Android public-feed download limit
@@ -106,8 +106,8 @@ def build_feed(titles, tag, digest, generated, reserved=frozenset()):
     result = {}
     skipped = 0
     for tid in dict.fromkeys(map(str, index['SupportedTitleIDs'])):
-        if tid in reserved:
-            continue
+        if tid in reserved or is_stat_only(index.get(tid)):
+            continue  # stat-only titles have no unlock recipes and are never mobile event titles
         try:
             if not re.fullmatch(r'[0-9]{1,10}', tid) or index[tid].get('Enabled') is False:
                 raise ValueError('Disabled/invalid')
@@ -218,7 +218,7 @@ def build(titles, out, manifest, reserved=None, assignment=ASSIGNMENT, part_limi
     tag = 'catalog-r' + str(manifest['revision'])
     full, _ = build_feed(titles, tag, digest, manifest['generatedUtc'])
     feed = dict(full, titles={tid: value for tid, value in full['titles'].items() if tid not in reserved})
-    skipped = sum(1 for tid in title_ids(load_index(titles)) if tid not in reserved) - len(feed['titles'])
+    skipped = sum(1 for tid in event_title_ids(load_index(titles)) if tid not in reserved) - len(feed['titles'])
     # As in export_event_pack.py, the pack is built from every title, not only additions.
     pack, pack_skipped = event_pack(full)
     sizes = {tid: len(json.dumps(value, separators=(',', ':'), ensure_ascii=False).encode('utf-8'))

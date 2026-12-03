@@ -6,6 +6,9 @@ python tools/build.py [--titles DIR] [--out DIR] [--no-mobile] [--check]
 
 Writes dist/v1/manifest.json plus content-addressed dist/v1/titles/<id>.<sha12>.json
 bundles, then (unless --no-mobile) the mobile feed under dist/mobile/ via build_mobile.py.
+Stat-only titles (index "StatOnly": true) are listed under the manifest's separate "statsTitles"
+map, never under "titles", so event clients do not discover them. Their bundle is
+{"titleId","revision","data":null,"template":<string>,"stats":<object>}.
 The output depends only on the checked-out commit, so two builds are byte-identical.
 """
 import argparse
@@ -17,7 +20,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from catalog import ROOT, TITLES, dumps_canonical, dumps_compact, load_index, load_stats, load_title, title_ids
+from catalog import ROOT, TITLES, dumps_canonical, dumps_compact, event_title_ids, load_index, load_stats, load_title, stat_only_ids
 
 SCHEMA = 1
 
@@ -53,6 +56,14 @@ def git_state(root, titles):
     return revision, commit, generated, {tid: counts[sha] for tid, sha in last.items()}
 
 
+def write_bundle(v1, tid, rev, block, template, stats):
+    bundle = dumps_compact({'titleId': tid, 'revision': rev, 'data': block, 'template': template, 'stats': stats}) + b'\n'
+    digest = hashlib.sha256(bundle).hexdigest()
+    path = f'titles/{tid}.{digest[:12]}.json'
+    (v1 / path).write_bytes(bundle)
+    return {'sha256': digest, 'size': len(bundle), 'path': path}
+
+
 def build_v1(titles, out, revision, commit, generated, title_revisions):
     v1 = out / 'v1'
     if v1.exists():
@@ -60,7 +71,7 @@ def build_v1(titles, out, revision, commit, generated, title_revisions):
     (v1 / 'titles').mkdir(parents=True)
     index = load_index(titles)
     entries = {}
-    for tid in sorted(title_ids(index), key=int):
+    for tid in sorted(event_title_ids(index), key=int):
         block = load_title(titles, tid)
         rev = title_revisions.get(tid, revision)
         enabled = block.get('Enabled') is not False
@@ -74,14 +85,21 @@ def build_v1(titles, out, revision, commit, generated, title_revisions):
         }
         if enabled:
             template = (titles / tid / (tid + '.json')).read_bytes().decode('utf-8')
-            bundle = dumps_compact({'titleId': tid, 'revision': rev, 'data': block, 'template': template,
-                                    'stats': load_stats(titles, tid)}) + b'\n'
-            digest = hashlib.sha256(bundle).hexdigest()
-            path = f'titles/{tid}.{digest[:12]}.json'
-            (v1 / path).write_bytes(bundle)
-            entry.update(sha256=digest, size=len(bundle), path=path)
+            entry.update(write_bundle(v1, tid, rev, block, template, load_stats(titles, tid)))
         entries[tid] = entry
+    stats_entries = {}
+    for tid in sorted(stat_only_ids(index), key=int):
+        rev = title_revisions.get(tid, revision)
+        template = (titles / tid / (tid + '.json')).read_bytes().decode('utf-8')
+        stats = load_stats(titles, tid)
+        if not isinstance(stats, dict) or not template:
+            raise ValueError(f'{tid}: stat-only title needs Stats.json and a template')
+        stats_entries[tid] = dict({'revision': rev, 'name': index[tid].get('TitleName') or ''},
+                                  **write_bundle(v1, tid, rev, None, template, stats))
     manifest = {'schema': SCHEMA, 'revision': revision, 'commit': commit, 'generatedUtc': generated, 'titles': entries}
+    if stats_entries:
+        # Only present when stat-only titles exist, so manifests of catalogs without them are unchanged.
+        manifest['statsTitles'] = stats_entries
     (v1 / 'manifest.json').write_bytes(dumps_canonical(manifest))
     return manifest
 
@@ -96,7 +114,8 @@ def main(argv=None):
     state = git_state(ROOT, args.titles)
     manifest = build_v1(args.titles, args.out, *state)
     enabled = sum(1 for t in manifest['titles'].values() if t['enabled'])
-    print(f'v1: revision {manifest["revision"]}, {len(manifest["titles"])} titles ({enabled} enabled bundles)')
+    print(f'v1: revision {manifest["revision"]}, {len(manifest["titles"])} titles ({enabled} enabled bundles), '
+          f'{len(manifest.get("statsTitles", {}))} stat-only titles')
     if not args.no_mobile:
         import build_mobile
         build_mobile.build(args.titles, args.out, manifest, check=args.check)
