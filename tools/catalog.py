@@ -16,6 +16,11 @@ TRAILING_COMMA = re.compile(r',(?=\s*[}\]])')
 PLACEHOLDER = re.compile(r'REPLACE[A-Z0-9_]+')
 TITLE_KEYS = {'TitleId', 'TitleName', 'Devices', 'ServiceConfigId', 'Enabled', 'FullySupported', 'PartiallySupported', 'Achievements'}
 INDEX_KEYS = TITLE_KEYS - {'Achievements'}
+# Stat-only titles: Stats editor data (Stats.json + template) without event unlock mappings or
+# Data.json. Their index summary is exactly these keys with "StatOnly": true, and they are left
+# out of SupportedTitleIDs and of every event-title consumer (manifest titles, mobile feed).
+STAT_ONLY = 'StatOnly'
+STAT_ONLY_KEYS = {'TitleId', 'TitleName', STAT_ONLY}
 OP_TYPES = {'Replace', 'RangeInt', 'RangeFloat', 'StupidFuckingLDAPTimestamp'}
 FORBIDDEN_OPS = {'RawBody', 'TemplateReplacement'}
 # Placeholders the app fills at send time, after the recipe operations run.
@@ -44,6 +49,19 @@ def parse(raw):
 
 def title_ids(index):
     return [key for key in index if key != 'SupportedTitleIDs']
+
+
+def is_stat_only(summary):
+    return isinstance(summary, dict) and summary.get(STAT_ONLY) is True
+
+
+def event_title_ids(index):
+    """Title IDs with event unlock data (everything except stat-only titles)."""
+    return [tid for tid in title_ids(index) if not is_stat_only(index[tid])]
+
+
+def stat_only_ids(index):
+    return [tid for tid in title_ids(index) if is_stat_only(index[tid])]
 
 
 def load_index(titles=TITLES):

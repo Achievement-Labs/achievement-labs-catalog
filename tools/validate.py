@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from catalog import (FORBIDDEN_OPS, ID, INDEX_KEYS, OP_TYPES, REQUEST, TITLE_KEYS, TITLES,
+from catalog import (FORBIDDEN_OPS, ID, INDEX_KEYS, STAT_ONLY, STAT_ONLY_KEYS, is_stat_only, OP_TYPES, REQUEST, TITLE_KEYS, TITLES,
                      CatalogError, parse, render_request, requests_of, title_ids)
 
 ALLOWED_FILES = {'Data.json', 'Stats.json'}
@@ -108,6 +108,41 @@ def check_achievements(tid, block, template, errors, warnings):
     return rendered
 
 
+def check_stat_only(titles, tid, summary, errors):
+    """A stat-only title: {TitleId, TitleName, StatOnly: true} in the index, a template and Stats.json, no Data.json."""
+    if summary.get(STAT_ONLY) is not True:
+        errors.append(f'index.json/{tid}: {STAT_ONLY} must be true when present')
+    if set(summary) != STAT_ONLY_KEYS:
+        errors.append(f'index.json/{tid}: a stat-only summary holds exactly {sorted(STAT_ONLY_KEYS)}')
+    if str(summary.get('TitleId')) != tid or not isinstance(summary.get('TitleName'), str) or not summary.get('TitleName'):
+        errors.append(f'index.json/{tid}: stat-only TitleId must match and TitleName must be non-empty')
+    folder = titles / tid
+    if not folder.is_dir():
+        return
+    names = {p.name for p in folder.iterdir()}
+    unexpected = names - {'Stats.json', tid + '.json'}
+    if unexpected:
+        errors.append(f'{tid}/: unexpected files for a stat-only title {sorted(unexpected)}')
+    if tid + '.json' not in names:
+        errors.append(f'{tid}/{tid}.json: missing (a stat-only title needs its event template)')
+    else:
+        raw = (folder / (tid + '.json')).read_bytes()
+        check_bytes(folder / (tid + '.json'), raw, errors)
+        if not raw.strip():
+            errors.append(f'{tid}/{tid}.json: empty template')
+    if 'Stats.json' not in names:
+        errors.append(f'{tid}/Stats.json: missing (a stat-only title needs Stats.json)')
+        return
+    stats = read_json(folder / 'Stats.json', errors)
+    if not isinstance(stats, dict):
+        return
+    if list(stats) != [tid, 'SupportedTitleIDs'] or [str(t) for t in stats.get('SupportedTitleIDs') or [None]] != [tid]:
+        errors.append(f'{tid}/Stats.json: must be exactly {{"{tid}": ..., "SupportedTitleIDs": ["{tid}"]}} in that order')
+    if not isinstance(stats.get(tid), dict):
+        errors.append(f'{tid}/Stats.json: stats block missing')
+    forbidden(stats, f'{tid}/Stats.json', errors)
+
+
 def validate(titles=TITLES, warnings=None):
     errors = []
     warnings = [] if warnings is None else warnings
@@ -127,8 +162,10 @@ def validate(titles=TITLES, warnings=None):
     supported = [str(t) for t in index['SupportedTitleIDs']]
     if len(set(supported)) != len(supported):
         errors.append('index.json: duplicate SupportedTitleIDs')
-    if set(supported) != set(ids):
-        errors.append(f'index.json: SupportedTitleIDs and title keys differ: {sorted(set(supported) ^ set(ids))[:10]}')
+    # Stat-only titles are not supported event titles: SupportedTitleIDs lists exactly the others.
+    event_ids = [tid for tid in ids if not is_stat_only(index[tid])]
+    if set(supported) != set(event_ids):
+        errors.append(f'index.json: SupportedTitleIDs and event title keys differ: {sorted(set(supported) ^ set(event_ids))[:10]}')
     folders = sorted(p.name for p in titles.iterdir() if p.is_dir())
     stray = sorted(p.name for p in titles.iterdir() if p.is_file() and p.name != 'index.json')
     if stray:
@@ -141,6 +178,9 @@ def validate(titles=TITLES, warnings=None):
         summary = index[tid]
         if not isinstance(summary, dict):
             errors.append(f'index.json/{tid}: must be an object')
+            continue
+        if STAT_ONLY in summary:
+            check_stat_only(titles, tid, summary, errors)
             continue
         if 'Achievements' in summary:
             errors.append(f'index.json/{tid}: the index must not contain achievement mappings')
