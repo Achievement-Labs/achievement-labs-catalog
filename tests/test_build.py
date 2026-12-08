@@ -168,6 +168,65 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(reserved['titles'], {})
         self.assertEqual(set(json.loads((out / 'mobile' / 'EventPack.json').read_bytes())['titles']), {'7'})
 
+    def v2(self, rules=None, **kwargs):
+        out = self.root / 'dist'
+        manifest = self.run_build(out)
+        rules = {'blocked': {}, 'editions': {}} if rules is None else rules
+        return out / 'mobile' / 'v2', build_mobile.build_titles(self.titles, out, manifest, rules, **kwargs)
+
+    def test_mobile_v2_titles(self):
+        v2, index = self.v2()
+        self.assertEqual(json.loads((v2 / 'index.json').read_bytes()), index)
+        self.assertEqual((index['schema'], index['revision']), (1, 2))
+        self.assertEqual(index['titles']['8'], {'name': 'Off', 'classification': 'Supported', 'count': 0,
+                                                'reason': build_mobile.DISABLED})
+        seven = index['titles']['7']
+        self.assertIsNone(seven['reason'])
+        self.assertEqual((seven['classification'], seven['count']), ('Supported', 2))
+        data = (v2 / seven['path']).read_bytes()
+        self.assertEqual((seven['sha256'], seven['size']), (hashlib.sha256(data).hexdigest(), len(data)))
+        self.assertEqual(seven['path'], f'titles/7.{seven["sha256"][:12]}.json')
+        title = json.loads(data)
+        self.assertEqual((title['titleId'], title['revision']), ('7', seven['revision']))
+        recipes = title['recipes']['recipes']
+        self.assertEqual(recipes['1'], [[{'target': 'REPLACEEVENTNAME', 'value': 'Unlock'}, {'target': 'REPLACEID', 'value': '1'}]])
+        # Unlike the legacy feed, v2 carries numeric Replacement values as text.
+        self.assertEqual(recipes['2'], [[{'target': 'REPLACEEVENTNAME', 'value': 'Unlock'}, {'target': 'REPLACEID', 'value': '2'}]])
+        self.assertEqual(sorted(p.name for p in (v2 / 'titles').iterdir()), [seven['path'].split('/')[1]])
+
+    def test_mobile_v2_rules(self):
+        _, index = self.v2({'blocked': {'7': 'Not on mobile yet.'}, 'editions': {}})
+        self.assertEqual(index['titles']['7'], {'name': 'Seven', 'classification': 'Supported', 'count': 0,
+                                                'reason': 'Not on mobile yet.'})
+        _, index = self.v2(title_limit=10)
+        self.assertEqual(index['titles']['7']['reason'], build_mobile.TOO_LARGE)
+
+    def test_mobile_v2_edition_routes_after_review(self):
+        def expected(aid):
+            return [{'Event': 'Microsoft.XboxLive.T7.Unlock', 'BaseName': 'Unlock', 'TitleId': '7',
+                     'Scid': '00000000-0000-0000-0000-000000000007', 'Properties': {'AchievementId': int(aid)}, 'Measurements': None}]
+        entries = [{'CatalogId': '1', 'XboxId': '11', 'Expected': expected('1')},
+                   {'CatalogId': '2', 'XboxId': '12', 'Expected': expected('2')}]
+        v2, index = self.v2({'blocked': {}, 'editions': {'7': {'Entries': entries}}})
+        recipes = json.loads((v2 / index['titles']['7']['path']).read_bytes())['recipes']['recipes']
+        self.assertEqual(sorted(recipes), ['11', '12'])
+        entries[1]['Expected'] = expected('3')
+        _, index = self.v2({'blocked': {}, 'editions': {'7': {'Entries': entries}}})
+        self.assertEqual(index['titles']['7']['reason'], 'Edition event differs from reviewed mapping.')
+        _, index = self.v2({'blocked': {}, 'editions': {'7': {'Entries': entries[:1]}}})
+        self.assertEqual(index['titles']['7']['reason'], 'Edition catalogue IDs changed; mapping needs review.')
+
+    def test_mobile_v2_rules_file_checks(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / 'rules.json'
+            self.assertEqual(build_mobile.load_rules(path), {'blocked': {}, 'editions': {}})
+            for bad in [{'schema': 2, 'blocked': {}, 'editions': {}}, {'schema': 1, 'blocked': {'x': 'r'}, 'editions': {}},
+                        {'schema': 1, 'blocked': {}, 'editions': {'7': {'Entries': [{'CatalogId': '1', 'XboxId': '2'},
+                                                                                    {'CatalogId': '1', 'XboxId': '3'}]}}}]:
+                write_json(path, bad)
+                with self.assertRaises(ValueError):
+                    build_mobile.load_rules(path)
+
     def test_pack_part_size_guard(self):
         out = self.root / 'dist'
         manifest = self.run_build(out)

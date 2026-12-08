@@ -17,6 +17,7 @@ titles/
   <titleId>/Stats.json       stat recipes, where the title has them
 mobile/bundled-titles.json   title IDs in the mobile app snapshot (left out of mobile catalogue.json)
 mobile/pack-assignment.json  which offline pack part holds each title (kept stable; see Mobile feed)
+mobile/rules.json            mobile-only rules for mobile/v2: blocked titles and reviewed edition ID routes
 tools/                       validate, build, sign and verify scripts (Python 3.12)
 tests/                       unit tests
 dist/                        build output (not committed)
@@ -123,6 +124,29 @@ if the file is missing.
 - `https://achievement-labs.github.io/achievement-labs-catalog/mobile/EventPack.json`: part 1 of
   the offline event pack, which holds every title that fits the conservative limits all platforms
   accept. Further parts are listed in `EventPackIndex.json` (see below).
+
+### Per-title feed (mobile/v2)
+
+Android 0.8.0 and iOS 0.14.0 ship no event data. They read only this feed:
+
+```
+dist/mobile/v2/index.json             {"schema":1,"revision":N,"generatedUtc":...,"titles":{"<id>":{"name":...,
+                                       "classification":"Supported"|"Partially supported"|"Testing","count":<achievements>,
+                                       "reason":null|"<why mobile cannot unlock it>", and when reason is null:
+                                       "revision":R,"path":"titles/<id>.<sha12>.json","sha256":...,"size":...}}}
+dist/mobile/v2/index.json.sig         signature over index.json (same key and format as manifest.json.sig)
+dist/mobile/v2/titles/<id>.<sha12>.json  {"titleId","revision","template","recipes":{"recipes":{"<aid>":[[{"target","value"}]]}}}
+```
+
+Clients verify the index signature, refuse an index whose revision is lower than the one they
+cached, and download a title's file only when it is opened, checking its `sha256` and `size`.
+Every event title is listed, with a `reason` when it has no mobile recipes. Recipes follow the
+legacy feed's rules, except that numeric and boolean `Replacement` values are carried as text and
+an achievement may have up to 1000 requests. Each title file stays within 4 MiB.
+
+`mobile/rules.json` holds the mobile-only rules: `blocked` maps a title ID to the reason shown in
+the apps, and `editions` lists reviewed editions whose catalog achievement IDs are remapped to Xbox
+IDs. A remap applies only when every rendered event matches its reviewed `Expected` signature.
 
 ### Offline pack parts
 
