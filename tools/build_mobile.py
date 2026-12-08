@@ -21,6 +21,20 @@ PART_LIMIT (30 MiB), otherwise a new part is opened. The builder writes newly as
 back to the file; commit it. Titles that leave the pack are removed from it. Every part file
 must also stay within the 32 MiB pack limit; the build fails rather than exceed it.
 
+mobile/v2 (clients from Android 0.8.0 / iOS 0.14.0 ship no event data and read only this):
+  dist/mobile/v2/index.json   {"schema":1,"revision":N,"generatedUtc":...,"titles":{"<id>":{"name":...,
+                              "classification":"Supported"|"Partially supported"|"Testing","count":K,
+                              "reason":null|"<why mobile cannot unlock it>", and when reason is null:
+                              "revision":R,"path":"titles/<id>.<sha12>.json","sha256":...,"size":...}}}
+                              publish.yml signs it as index.json.sig (same key and format as v1).
+  dist/mobile/v2/titles/<id>.<sha12>.json  {"titleId","revision","template","recipes":{"recipes":{...}}},
+                              fetched by a client only when that title is opened, checked against the
+                              signed index's sha256 and size.
+  Every event title is listed, so clients can explain why a title has no mobile actions. Mobile-only
+  rules live in mobile/rules.json: "blocked" titles (with the reason shown to users) and reviewed
+  "editions" whose catalog achievement IDs are remapped to Xbox IDs after each rendered event is
+  checked against its reviewed signature. Per-title files stay within TITLE_LIMIT.
+
 Differences from the legacy feed, which is built from release Events.zip assets:
   - the source is titles/ at the built commit, not a release archive;
   - upstreamRelease is "catalog-r<revision>" and archiveSHA256 is the SHA-256 of
@@ -42,7 +56,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from catalog import ROOT, TITLES, event_title_ids, is_stat_only, load_index, load_template, load_title, parse
+from catalog import ROOT, TITLES, dumps_compact, event_title_ids, is_stat_only, load_index, load_template, load_title, parse
 
 SCID = re.compile(r'[0-9a-fA-F]{8}(?:-[0-9a-fA-F]{4}){3}-[0-9a-fA-F]{12}')
 FEED_LIMIT = 64 * 1024 * 1024  # PublicSync.swift / Android public-feed download limit
@@ -50,10 +64,30 @@ PACK_LIMIT = 32 * 1024 * 1024  # Offline pack import limit on both mobile client
 PART_LIMIT = 30 * 1024 * 1024  # target size when assigning new titles to a pack part
 BUNDLED = ROOT / 'mobile' / 'bundled-titles.json'
 ASSIGNMENT = ROOT / 'mobile' / 'pack-assignment.json'
+RULES = ROOT / 'mobile' / 'rules.json'
+TITLE_LIMIT = 4 * 1024 * 1024  # per-title download limit on both mobile clients (mobile/v2)
+TITLE_REQUESTS = 1000  # request limit per achievement in the clients' payload builders
 
 
-def normalize(tid, block, template):
-    """Same rules as publish_events.normalize: Replace-only recipes that render with this title's identity."""
+def replacement_value(value):
+    """mobile/v2 only: scalar Replacement values as the text they put in the payload (numbers as written, JSON for booleans)."""
+    if isinstance(value, str):
+        return value
+    if isinstance(value, bool) or value is None:
+        return json.dumps(value)
+    if isinstance(value, (int, float)):
+        return repr(value) if isinstance(value, float) else str(value)
+    raise ValueError('Unsupported replacement')
+
+
+def normalize(tid, block, template, max_requests=100, bodies=None, coerce=False):
+    """Same rules as publish_events.normalize: Replace-only recipes that render with this title's identity.
+
+    max_requests: per-achievement request limit (100 for the legacy feed and packs, TITLE_REQUESTS for mobile/v2).
+    bodies: optional dict filled with the rendered sample payload of each accepted request, by achievement ID.
+    coerce: accept numeric and boolean Replacement values as text (mobile/v2). The legacy feed and packs keep
+    string-only values, which released clients require.
+    """
     if len(template.encode()) > 1024 * 1024:
         raise ValueError('Template limit')
     result = {}
@@ -66,9 +100,10 @@ def normalize(tid, block, template):
         try:
             first = next(iter(entry.values()))
             requests = [entry] if 'ReplacementType' in first else list(entry.values())
-            if not 0 < len(requests) <= 100:
+            if not 0 < len(requests) <= max_requests:
                 raise ValueError('Request limit')
             normalized = []
+            rendered = []
             for request in requests:
                 body = template
                 operations = []
@@ -76,6 +111,8 @@ def normalize(tid, block, template):
                     raise ValueError('Operation limit')
                 for op in request.values():
                     target, value = op['Target'], op['Replacement']
+                    if coerce:
+                        value = replacement_value(value)
                     if op['ReplacementType'] != 'Replace' or not isinstance(target, str) or not target or target not in body or not isinstance(value, str):
                         raise ValueError('Unsupported replacement')
                     if len(body) + body.count(target) * (len(value) - len(target)) > 2 * 1024 * 1024:
@@ -91,7 +128,10 @@ def normalize(tid, block, template):
                 if str(base['titleId']) != tid or not SCID.fullmatch(base['serviceConfigId']):
                     raise ValueError('Wrong identity')
                 normalized.append(operations)
+                rendered.append(body)
             result[aid] = normalized
+            if bodies is not None:
+                bodies[aid] = rendered
         except (KeyError, TypeError, ValueError, StopIteration, AttributeError):
             continue
     if not result:
@@ -248,10 +288,123 @@ def build(titles, out, manifest, reserved=None, assignment=ASSIGNMENT, part_limi
                         'titles': len(part)})
     index = {'schema': 1, 'revision': manifest['revision'], 'parts': entries}
     (mobile / 'EventPackIndex.json').write_bytes((json.dumps(index, indent=2) + '\n').encode('utf-8'))
+    build_titles(titles, out, manifest)
     print(f'mobile: catalogue.json {len(feed["titles"])} titles ({skipped} skipped); '
           f'EventPack {len(pack["titles"])} titles in {len(entries)} part(s) ({pack_skipped} dropped by pack limits): '
           + ', '.join(f'{e["file"]} {e["titles"]} titles {e["size"]} bytes' for e in entries))
     return feed, pack, index
+
+
+CLASSIFICATIONS = (('FullySupported', 'Supported'), ('PartiallySupported', 'Partially supported'))
+DISABLED = 'Event actions are disabled in the source catalogue.'
+NO_RECIPES = 'No deterministic recipes passed the mobile payload checks.'
+TOO_LARGE = 'This title\'s event data is too large for the mobile apps.'
+EDITION_CHANGED = 'Edition event data changed; the reviewed mobile mapping needs an update.'
+
+
+def load_rules(path=RULES):
+    if not path.exists():
+        return {'blocked': {}, 'editions': {}}
+    rules = parse(path.read_bytes())
+    blocked, editions = rules.get('blocked'), rules.get('editions')
+    if rules.get('schema') != 1 or not isinstance(blocked, dict) or not isinstance(editions, dict):
+        raise ValueError(f'{path.name}: expected {{"schema":1,"blocked":{{...}},"editions":{{...}}}}')
+    for tid, reason in blocked.items():
+        if not re.fullmatch(r'[0-9]{1,10}', tid) or not isinstance(reason, str) or not reason:
+            raise ValueError(f'{path.name}: blocked entries map a numeric title ID to a reason')
+    for tid, edition in editions.items():
+        entries = edition.get('Entries') if isinstance(edition, dict) else None
+        if not re.fullmatch(r'[0-9]{1,10}', tid) or not isinstance(entries, list) or not entries:
+            raise ValueError(f'{path.name}: edition {tid} needs Entries')
+        catalog_ids = {e['CatalogId'] for e in entries}
+        xbox_ids = {e['XboxId'] for e in entries}
+        if len(catalog_ids) != len(entries) or len(xbox_ids) != len(entries):
+            raise ValueError(f'{path.name}: edition {tid} has duplicate reviewed IDs')
+    return rules
+
+
+def signature(body):
+    """The reviewed identity of a rendered event (as in the app repo's mobile/tools/prepare_catalogue.py)."""
+    event = json.loads(body)
+    base = event['data']['baseData']
+    return {'Event': event['name'], 'BaseName': base.get('name'), 'TitleId': str(base['titleId']),
+            'Scid': base['serviceConfigId'], 'Properties': base.get('properties'), 'Measurements': base.get('measurements')}
+
+
+def route_edition(tid, block, recipes, bodies, edition):
+    """Key an edition's recipes by Xbox achievement ID once every rendered event matches its review."""
+    entries = edition['Entries']
+    actual = set(block.get('Achievements', {}))
+    legacy = {e['CatalogId']: e for e in entries}
+    corrected = {e['XboxId']: e for e in entries}
+    if actual == set(legacy):
+        routes = legacy
+    elif actual == set(corrected):
+        routes = corrected
+    else:
+        raise ValueError('Edition catalogue IDs changed; mapping needs review.')
+    if set(recipes) != set(routes):
+        raise ValueError(EDITION_CHANGED)
+    result = {}
+    for aid, requests in recipes.items():
+        if [signature(body) for body in bodies[aid]] != routes[aid]['Expected']:
+            raise ValueError('Edition event differs from reviewed mapping.')
+        result[routes[aid]['XboxId']] = requests
+    return result
+
+
+def classification(summary):
+    return next((label for key, label in CLASSIFICATIONS if summary.get(key) is True), 'Testing')
+
+
+def build_titles(titles, out, manifest, rules=None, title_limit=TITLE_LIMIT):
+    """Write dist/mobile/v2/ (index.json and one normalized file per title); returns the index."""
+    rules = load_rules() if rules is None else rules
+    index = load_index(titles)
+    supported = {str(t) for t in index['SupportedTitleIDs']}
+    v2 = out / 'mobile' / 'v2'
+    if v2.exists():
+        for stale in sorted(v2.rglob('*'), reverse=True):
+            stale.unlink() if stale.is_file() else stale.rmdir()
+    (v2 / 'titles').mkdir(parents=True, exist_ok=True)
+    entries = {}
+    for tid in sorted(event_title_ids(index), key=int):
+        summary = index[tid]
+        entry = {'name': summary.get('TitleName') or manifest['titles'].get(tid, {}).get('name') or '', 'classification': classification(summary), 'count': 0, 'reason': None}
+        entries[tid] = entry
+        if tid in rules['blocked']:
+            entry['reason'] = rules['blocked'][tid]
+            continue
+        if summary.get('Enabled') is False or tid not in supported:
+            entry['reason'] = DISABLED
+            continue
+        block = load_title(titles, tid)
+        bodies = {}
+        try:
+            normalized = normalize(tid, block, load_template(titles, tid), TITLE_REQUESTS, bodies, coerce=True)
+            recipes = normalized['recipes']['recipes']
+            if tid in rules['editions']:
+                recipes = route_edition(tid, block, recipes, bodies, rules['editions'][tid])
+        except (KeyError, TypeError, ValueError, UnicodeError, OSError) as error:
+            entry['reason'] = str(error) if str(error).startswith(('Edition', 'This edition')) else NO_RECIPES
+            continue
+        revision = manifest['titles'].get(tid, {}).get('revision', manifest['revision'])
+        data = dumps_compact({'titleId': tid, 'revision': revision, 'template': normalized['template'],
+                              'recipes': {'recipes': recipes}}) + b'\n'
+        if len(data) > title_limit:
+            entry['reason'] = TOO_LARGE
+            continue
+        digest = hashlib.sha256(data).hexdigest()
+        path = f'titles/{tid}.{digest[:12]}.json'
+        (v2 / path).write_bytes(data)
+        entry.update(count=len(recipes), revision=revision, path=path, sha256=digest, size=len(data))
+    result = {'schema': 1, 'revision': manifest['revision'], 'generatedUtc': manifest['generatedUtc'], 'titles': entries}
+    (v2 / 'index.json').write_bytes((json.dumps(result, indent=1, ensure_ascii=False) + '\n').encode('utf-8'))
+    ready = sum(1 for e in entries.values() if e['reason'] is None)
+    print(f'mobile/v2: {ready} of {len(entries)} titles with mobile recipes '
+          f'({sum(e["count"] for e in entries.values())} achievements); '
+          f'{sum(e.get("size", 0) for e in entries.values())} bytes of title files')
+    return result
 
 
 def main(argv=None):
