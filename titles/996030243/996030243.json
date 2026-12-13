@@ -8,24 +8,23 @@
       "shellId": 1,
       "eventFlags": 514,
       "pgName": "XBOX",
-      "flags": 1,
       "epoch": "1",
       "seq": REPLACESEQ
     },
     "privacy": {
+      "dataType": 33554432,
       "isRequired": false
     },
     "metadata": REPLACEMETADATA,
     "os": {
       "bootId": 1,
       "name": "Windows",
-      "ver": "1",
-      "expId": "1"
+      "ver": "10.0.18362.0.amd64fre"
     },
     "app": {
-      "id": "U:79ACB67D.5993561b-0f7f-4f86-a385-0bfdcfe22a01_yn88nk35a38zw!App",
-      "ver": "!App",
-      "is1P": 0,
+      "id": "U:79ACB67D.5993561b-0f7f-4f86-a385-0bfdcfe22a01_yn88nk35a38zw!Game",
+      "ver": "1",
+      "is1P": 1,
       "asId": 1
     },
     "device": {
@@ -33,8 +32,8 @@
       "deviceClass": "Windows.Desktop"
     },
     "protocol": {
-      "devMake": "1",
-      "devModel": "1",
+      "devMake": "ANONYMIZED",
+      "devModel": "ANONYMIZED",
       "ticketKeys": [
         "1"
       ]

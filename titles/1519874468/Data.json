@@ -15,6 +15,108 @@
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
+            "Replacement": "CarAddedToGarage"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"NumCarsInGarage\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"CarAddedToGarage\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2280,\"NumCarsInGarage\":1,\"Track\":551},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "CarAddedToGarage"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"Manufacturer\":4,\"NumCarsInGarage\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"CarAddedToGarage\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2280,\"Manufacturer\":11,\"NumCarsInGarage\":1,\"Track\":551},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "CarAddedToGarage"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"NumCarsInGarage\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"CarAddedToGarage\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2280,\"NumCarsInGarage\":1,\"Track\":550},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "CarAddedToGarage"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"Manufacturer\":4,\"NumCarsInGarage\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"CarAddedToGarage\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2280,\"Manufacturer\":11,\"NumCarsInGarage\":1,\"Track\":550},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "CarAddedToGarage"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"NumCarsInGarage\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"CarAddedToGarage\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2280,\"NumCarsInGarage\":1,\"Track\":954},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "CarAddedToGarage"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"Manufacturer\":4,\"NumCarsInGarage\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"CarAddedToGarage\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2280,\"Manufacturer\":11,\"NumCarsInGarage\":1,\"Track\":954},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
             "Replacement": "GarageCarReveal"
           },
           "MetaDataReplacement": {
@@ -210,12 +312,12 @@
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"BarnFindRestored\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2278},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"BarnFindRestored\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2278,\"Track\":551},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
           }
         },
         "Request2": {
@@ -232,12 +334,114 @@
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"BarnFindRestored\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2278,\"Track\":954},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"BarnFindRestored\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2278,\"Track\":550},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "BarnFindFound"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"BarnFindFound\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Track\":551},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "BarnFindFound"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"BarnFindFound\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Track\":550},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "CarAddedToGarage"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"NumCarsInGarage\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"CarAddedToGarage\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2278,\"NumCarsInGarage\":2,\"Track\":551},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "CarAddedToGarage"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"Manufacturer\":4,\"NumCarsInGarage\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"CarAddedToGarage\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarId\":2278,\"Manufacturer\":89,\"NumCarsInGarage\":2,\"Track\":551},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GarageCarReveal"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarModelId\":4,\"MissionId\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"GarageCarReveal\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"CarModelId\":2278,\"MissionId\":12},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
           }
         }
       },
       "12": {
         "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ShowcaseRaceStart"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"EventId\":4,\"VehicleType\":2}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ShowcaseRaceStart\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"EventId\":910,\"VehicleType\":\"RP_INVALID\"},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request2": {
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
@@ -251,7 +455,126 @@
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ShowcaseRaceEnd\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"EventId\":560,\"VehicleType\":\"RP_SHOWCASE_PLANE\"},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ShowcaseRaceEnd\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"EventId\":910,\"VehicleType\":\"RP_INVALID\"},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ShowcaseRaceStart"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"EventId\":4,\"VehicleType\":2}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ShowcaseRaceStart\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"EventId\":8004,\"VehicleType\":\"RP_INVALID\"},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ShowcaseRaceEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"EventId\":4,\"VehicleType\":2}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ShowcaseRaceEnd\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"EventId\":8004,\"VehicleType\":\"RP_INVALID\"},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ShowcaseRaceStart"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"EventId\":4,\"VehicleType\":2}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ShowcaseRaceStart\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"EventId\":560,\"VehicleType\":\"RP_INVALID\"},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ShowcaseRaceEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"EventId\":4,\"VehicleType\":2}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ShowcaseRaceEnd\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"EventId\":560,\"VehicleType\":\"RP_INVALID\"},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ShowcaseRaceStart"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"EventId\":4,\"VehicleType\":2}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ShowcaseRaceStart\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"EventId\":4,\"VehicleType\":\"RP_INVALID\"},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ShowcaseRaceEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"EventId\":4,\"VehicleType\":2}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ShowcaseRaceEnd\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"EventId\":4,\"VehicleType\":\"RP_INVALID\"},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ShowcaseRaceEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"EventId\":4,\"VehicleType\":2}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"ShowcaseRaceEnd\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"EventId\":910,\"VehicleType\":\"RP_SHOWCASE_PLANE\"},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
           }
         }
       },
@@ -301,15 +624,168 @@
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarId\":4,\"Count\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarId\":2280,\"Count\":10,\"Track\":954},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
           }
         },
         "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Burnout\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request11": {
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
@@ -337,12 +813,12 @@
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarId\":4,\"Count\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Drift\",\"CarId\":2280,\"Count\":20,\"Track\":954},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Drift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
           }
         },
         "Request2": {
@@ -354,12 +830,12 @@
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarId\":4,\"Count\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"EDrift\",\"CarId\":2280,\"Count\":20,\"Track\":954},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Drift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
           }
         },
         "Request3": {
@@ -380,6 +856,278 @@
           }
         },
         "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Drift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Drift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Drift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Drift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Drift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Drift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Drift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"EDrift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"EDrift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"EDrift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request14": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"EDrift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request15": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"EDrift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request16": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"EDrift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request17": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"EDrift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request18": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"EDrift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request19": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"EDrift\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request20": {
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
@@ -502,15 +1250,83 @@
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarId\":4,\"Count\":4,\"Track\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Draft\",\"CarId\":2280,\"Count\":5,\"Track\":954},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Draft\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
           }
         },
         "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Draft\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Draft\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Draft\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SkillAchieved"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":2,\"CarBucket\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Count\":4,\"Gradation\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"SkillAchieved\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"Type\":\"Draft\",\"CarBucket\":29,\"CarClass\":4,\"CarId\":2280,\"Combo\":1,\"Count\":1,\"Gradation\":3},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request6": {
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
@@ -610,12 +1426,12 @@
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":2,\"MissionEventId\":3,\"MissionEventType\":2,\"EventProgress\":0.1,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":true},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":2,\"MissionEventId\":3,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
           }
         },
         "Request2": {
@@ -627,12 +1443,199 @@
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{\"EventProgress\":0.1,\"NitrousUsed\":1.0},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":2,\"MissionEventId\":3,\"MissionEventType\":2,\"NitrousNowEmpty\":true},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":3,\"MissionEventId\":5,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":4,\"MissionEventId\":7,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":5,\"MissionEventId\":8,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":5,\"MissionEventId\":9,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":6,\"MissionEventId\":11,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":7,\"MissionEventId\":12,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":8,\"MissionEventId\":14,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":9,\"MissionEventId\":18,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":10,\"MissionEventId\":19,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":10,\"MissionEventId\":20,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":11,\"MissionEventId\":22,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":1.0,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NitrousUsed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"MissionId\":4,\"MissionEventId\":4,\"MissionEventType\":4,\"EventProgress\":6,\"NitrousUsed\":6,\"NitrousNowEmpty\":4}},\"ver\":2}}},\"privTags\":1,\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"NitrousUsed\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"properties\":{\"MissionId\":2,\"MissionEventId\":3,\"MissionEventType\":2,\"EventProgress\":0.3,\"NitrousUsed\":0.3,\"NitrousNowEmpty\":1},\"serviceConfigId\":\"1b180100-2e72-4297-a9e6-b79d5a9771a4\",\"titleId\":1519874468,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
           }
         }
       },
