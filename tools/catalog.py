@@ -21,7 +21,8 @@ INDEX_KEYS = TITLE_KEYS - {'Achievements'}
 # out of SupportedTitleIDs and of every event-title consumer (manifest titles, mobile feed).
 STAT_ONLY = 'StatOnly'
 STAT_ONLY_KEYS = {'TitleId', 'TitleName', STAT_ONLY}
-OP_TYPES = {'Replace', 'RangeInt', 'RangeFloat', 'StupidFuckingLDAPTimestamp'}
+OP_TYPES = {'Replace', 'RangeInt', 'RangeFloat', 'StupidFuckingLDAPTimestamp', 'Repeat'}
+MAX_EVENT_SENDS = 2000
 FORBIDDEN_OPS = {'RawBody', 'TemplateReplacement'}
 # Placeholders the app fills at send time, after the recipe operations run.
 RUNTIME_PLACEHOLDERS = ('REPLACESEQ', 'REPLACETIME', 'REPLACEXUID', 'REPLACESESSIONGUID')
@@ -91,6 +92,30 @@ def requests_of(entry):
     return [entry] if 'ReplacementType' in first else list(entry.values())
 
 
+def repeat_count(request):
+    """Return total sends for a request; Repeat is an operation object, never a scalar entry."""
+    repeats = [op for op in request.values() if isinstance(op, dict) and op.get('ReplacementType') == 'Repeat']
+    if len(repeats) > 1:
+        raise CatalogError('Only one Repeat operation is allowed per request')
+    if not repeats:
+        return 1
+    op = repeats[0]
+    count = op.get('Count')
+    if set(op) != {'ReplacementType', 'Count'} or isinstance(count, bool) or not isinstance(count, int) or not 1 <= count <= MAX_EVENT_SENDS:
+        raise CatalogError(f'Repeat Count must be an integer from 1 to {MAX_EVENT_SENDS}')
+    return count
+
+
+def total_sends(requests):
+    if any(len(request) <= sum(isinstance(op, dict) and op.get('ReplacementType') == 'Repeat' for op in request.values()) for request in requests):
+        raise CatalogError('A request needs a replacement operation')
+    count = sum(repeat_count(request) for request in requests)
+    if count > MAX_EVENT_SENDS and any(any(isinstance(op, dict) and op.get('ReplacementType') == 'Repeat'
+                                           for op in request.values()) for request in requests):
+        raise CatalogError(f'Achievement exceeds {MAX_EVENT_SENDS} sends')
+    return count
+
+
 def replacement_text(value):
     """JToken.ToString() for the scalar replacement values used in recipes."""
     if isinstance(value, bool) or value is None:
@@ -126,6 +151,8 @@ def render_request(template, request, tid, timestamp=SAMPLE_TIME, xuid='0', sess
     for op in request.values():
         if not isinstance(op, dict):
             raise CatalogError('Invalid replacement operation')
+        if op.get('ReplacementType') == 'Repeat':
+            continue
         target = op.get('Target')
         if not isinstance(target, str) or not target:
             raise CatalogError('Missing replacement target')
@@ -153,7 +180,10 @@ def render_request(template, request, tid, timestamp=SAMPLE_TIME, xuid='0', sess
 
 
 def render_achievement(template, entry, tid, warnings=None):
-    return [render_request(template, request, tid, warnings=warnings) for request in requests_of(entry)]
+    requests = requests_of(entry)
+    total_sends(requests)
+    return [render_request(template, request, tid, seq=seq, warnings=warnings)
+            for seq, request in enumerate((request for request in requests for _ in range(repeat_count(request))), 1)]
 
 
 def dumps_canonical(value):

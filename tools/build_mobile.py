@@ -80,7 +80,7 @@ def replacement_value(value):
     raise ValueError('Unsupported replacement')
 
 
-def normalize(tid, block, template, max_requests=100, bodies=None, coerce=False):
+def normalize(tid, block, template, max_requests=100, bodies=None, coerce=False, allow_repeat=False):
     """Same rules as publish_events.normalize: Replace-only recipes that render with this title's identity.
 
     max_requests: per-achievement request limit (100 for the legacy feed and packs, TITLE_REQUESTS for mobile/v2).
@@ -91,6 +91,7 @@ def normalize(tid, block, template, max_requests=100, bodies=None, coerce=False)
     if len(template.encode()) > 1024 * 1024:
         raise ValueError('Template limit')
     result = {}
+    repeat_counts = {}
     achievements = block.get('Achievements', {})
     if not isinstance(achievements, dict) or len(achievements) > 10000:
         raise ValueError('Achievement limit')
@@ -104,12 +105,22 @@ def normalize(tid, block, template, max_requests=100, bodies=None, coerce=False)
                 raise ValueError('Request limit')
             normalized = []
             rendered = []
+            counts = []
             for request in requests:
                 body = template
                 operations = []
+                repeat = 1
+                saw_repeat = False
                 if not 0 < len(request) <= 100:
                     raise ValueError('Operation limit')
                 for op in request.values():
+                    if op.get('ReplacementType') == 'Repeat':
+                        count = op.get('Count')
+                        if (not allow_repeat or saw_repeat or set(op) != {'ReplacementType', 'Count'}
+                                or isinstance(count, bool) or not isinstance(count, int) or not 1 <= count <= 2000):
+                            raise ValueError('Invalid Repeat operation')
+                        repeat, saw_repeat = count, True
+                        continue
                     target, value = op['Target'], op['Replacement']
                     if coerce:
                         value = replacement_value(value)
@@ -119,6 +130,8 @@ def normalize(tid, block, template, max_requests=100, bodies=None, coerce=False)
                         raise ValueError('Expansion limit')
                     body = body.replace(target, value)
                     operations.append({'target': target, 'value': value})
+                if not operations:
+                    raise ValueError('Empty replacement request')
                 for target, value in {'REPLACESEQ': '1', 'REPLACETIME': '2026-10-17T00:00:00.000Z', 'REPLACEXUID': '0',
                                       'REPLACESESSIONGUID': '00000000-0000-0000-0000-000000000001'}.items():
                     body = body.replace(target, value)
@@ -129,14 +142,22 @@ def normalize(tid, block, template, max_requests=100, bodies=None, coerce=False)
                     raise ValueError('Wrong identity')
                 normalized.append(operations)
                 rendered.append(body)
+                counts.append(repeat)
+            if sum(counts) > (2000 if allow_repeat else max_requests):
+                raise ValueError('Send limit')
             result[aid] = normalized
+            if any(count != 1 for count in counts):
+                repeat_counts[aid] = counts
             if bodies is not None:
                 bodies[aid] = rendered
         except (KeyError, TypeError, ValueError, StopIteration, AttributeError):
             continue
     if not result:
         raise ValueError('No supported recipes')
-    return {'template': template, 'recipes': {'recipes': result}}
+    normalized = {'template': template, 'recipes': {'recipes': result}}
+    if allow_repeat:
+        normalized['repeats'] = repeat_counts
+    return normalized
 
 
 def build_feed(titles, tag, digest, generated, reserved=frozenset()):
@@ -289,6 +310,7 @@ def build(titles, out, manifest, reserved=None, assignment=ASSIGNMENT, part_limi
     index = {'schema': 1, 'revision': manifest['revision'], 'parts': entries}
     (mobile / 'EventPackIndex.json').write_bytes((json.dumps(index, indent=2) + '\n').encode('utf-8'))
     build_titles(titles, out, manifest)
+    build_titles(titles, out, manifest, version=3)
     print(f'mobile: catalogue.json {len(feed["titles"])} titles ({skipped} skipped); '
           f'EventPack {len(pack["titles"])} titles in {len(entries)} part(s) ({pack_skipped} dropped by pack limits): '
           + ', '.join(f'{e["file"]} {e["titles"]} titles {e["size"]} bytes' for e in entries))
@@ -357,12 +379,12 @@ def classification(summary):
     return next((label for key, label in CLASSIFICATIONS if summary.get(key) is True), 'Testing')
 
 
-def build_titles(titles, out, manifest, rules=None, title_limit=TITLE_LIMIT):
-    """Write dist/mobile/v2/ (index.json and one normalized file per title); returns the index."""
+def build_titles(titles, out, manifest, rules=None, title_limit=TITLE_LIMIT, version=2):
+    """Write a signed per-title mobile feed; v3 adds per-request repeat counts."""
     rules = load_rules() if rules is None else rules
     index = load_index(titles)
     supported = {str(t) for t in index['SupportedTitleIDs']}
-    v2 = out / 'mobile' / 'v2'
+    v2 = out / 'mobile' / f'v{version}'
     if v2.exists():
         for stale in sorted(v2.rglob('*'), reverse=True):
             stale.unlink() if stale.is_file() else stale.rmdir()
@@ -381,16 +403,22 @@ def build_titles(titles, out, manifest, rules=None, title_limit=TITLE_LIMIT):
         block = load_title(titles, tid)
         bodies = {}
         try:
-            normalized = normalize(tid, block, load_template(titles, tid), TITLE_REQUESTS, bodies, coerce=True)
+            normalized = normalize(tid, block, load_template(titles, tid), TITLE_REQUESTS, bodies,
+                                   coerce=True, allow_repeat=version >= 3)
             recipes = normalized['recipes']['recipes']
             if tid in rules['editions']:
+                if version >= 3 and normalized['repeats']:
+                    raise ValueError('Edition repeat routing needs review')
                 recipes = route_edition(tid, block, recipes, bodies, rules['editions'][tid])
         except (KeyError, TypeError, ValueError, UnicodeError, OSError) as error:
             entry['reason'] = str(error) if str(error).startswith(('Edition', 'This edition')) else NO_RECIPES
             continue
         revision = manifest['titles'].get(tid, {}).get('revision', manifest['revision'])
-        data = dumps_compact({'titleId': tid, 'revision': revision, 'template': normalized['template'],
-                              'recipes': {'recipes': recipes}}) + b'\n'
+        title_file = {'titleId': tid, 'revision': revision, 'template': normalized['template'],
+                      'recipes': {'recipes': recipes}}
+        if version >= 3:
+            title_file['recipes']['repeats'] = normalized['repeats']
+        data = dumps_compact(title_file) + b'\n'
         if len(data) > title_limit:
             entry['reason'] = TOO_LARGE
             continue
@@ -398,10 +426,10 @@ def build_titles(titles, out, manifest, rules=None, title_limit=TITLE_LIMIT):
         path = f'titles/{tid}.{digest[:12]}.json'
         (v2 / path).write_bytes(data)
         entry.update(count=len(recipes), revision=revision, path=path, sha256=digest, size=len(data))
-    result = {'schema': 1, 'revision': manifest['revision'], 'generatedUtc': manifest['generatedUtc'], 'titles': entries}
+    result = {'schema': version - 1, 'revision': manifest['revision'], 'generatedUtc': manifest['generatedUtc'], 'titles': entries}
     (v2 / 'index.json').write_bytes((json.dumps(result, indent=1, ensure_ascii=False) + '\n').encode('utf-8'))
     ready = sum(1 for e in entries.values() if e['reason'] is None)
-    print(f'mobile/v2: {ready} of {len(entries)} titles with mobile recipes '
+    print(f'mobile/v{version}: {ready} of {len(entries)} titles with mobile recipes '
           f'({sum(e["count"] for e in entries.values())} achievements); '
           f'{sum(e.get("size", 0) for e in entries.values())} bytes of title files')
     return result

@@ -36,6 +36,16 @@ class RenderTests(unittest.TestCase):
         self.assertEqual(body['a'], 3)
         self.assertGreater(body['b'], 10 ** 17)
 
+    def test_repeat_count_is_total_sends(self):
+        entry = {'I': op('REPLACEID', '1'), 'E': op('REPLACEEVENTNAME', 'Unlock'),
+                 'Repeat': {'ReplacementType': 'Repeat', 'Count': 3}}
+        payloads = render_achievement(TEMPLATE, entry, '7')
+        self.assertEqual(len(payloads), 3)
+        for bad in (0, -1, 2001, True, 1.5, '3'):
+            entry['Repeat']['Count'] = bad
+            with self.assertRaises(CatalogError):
+                render_achievement(TEMPLATE, entry, '7')
+
 
 class ValidateTests(unittest.TestCase):
     def setUp(self):
@@ -51,6 +61,15 @@ class ValidateTests(unittest.TestCase):
     def test_valid_catalog(self):
         write_catalog(self.titles, stats={'Stats': {}})
         self.assertEqual(validate(self.titles), [])
+
+    def test_repeat_is_an_operation_object(self):
+        raw = block()
+        raw['Achievements']['1']['Request1']['Repeat'] = {'ReplacementType': 'Repeat', 'Count': 1323}
+        write_catalog(self.titles, raw)
+        self.assertEqual(validate(self.titles), [])
+        raw['Achievements']['1']['Request1']['Repeat'] = 1323
+        write_catalog(self.titles, raw)
+        self.assertIn('operation is not an object', self.errors())
 
     def test_supported_ids_must_be_last(self):
         write_catalog(self.titles)
