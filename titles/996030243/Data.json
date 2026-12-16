@@ -108,357 +108,119 @@
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
+            "Replacement": "Bio_WeaponUpgradeStation"
           },
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Count\":4,\"Level\":4}}}}},\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":0,\"Level\":1},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":0,\"Level\":1}}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgradeStation\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":2,\"Level\":0},\"measurements\":{}}}"
           }
         },
         "Request2": {
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
+            "Replacement": "Bio_WeaponUpgradeStation"
           },
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Count\":4,\"Level\":4}}}}},\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":0,\"Level\":2},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":0,\"Level\":2}}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgradeStation\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":3,\"Level\":1},\"measurements\":{}}}"
           }
         },
         "Request3": {
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
+            "Replacement": "Bio_WeaponUpgradeStation"
           },
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Count\":4,\"Level\":4}}}}},\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":0,\"Level\":3},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":0,\"Level\":3}}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgradeStation\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":2,\"Level\":2},\"measurements\":{}}}"
           }
         },
         "Request4": {
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
+            "Replacement": "Bio_WeaponUpgradeStation"
           },
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Count\":4,\"Level\":4}}}}},\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":1,\"Level\":1},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":1,\"Level\":1}}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgradeStation\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":2,\"Level\":3},\"measurements\":{}}}"
           }
         },
         "Request5": {
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
+            "Replacement": "Bio_WeaponUpgradeStation"
           },
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Count\":4,\"Level\":4}}}}},\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":1,\"Level\":2},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":1,\"Level\":2}}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgradeStation\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":2,\"Level\":4},\"measurements\":{}}}"
           }
         },
         "Request6": {
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
+            "Replacement": "Bio_WeaponUpgradeStation"
           },
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Count\":4,\"Level\":4}}}}},\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":1,\"Level\":3},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":1,\"Level\":3}}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgradeStation\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":1,\"Level\":5},\"measurements\":{}}}"
           }
         },
         "Request7": {
           "EventReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
+            "Replacement": "Bio_WeaponUpgradeStation"
           },
           "MetaDataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Count\":4,\"Level\":4}}}}},\"policies\":0}"
           },
           "DataReplacement": {
             "ReplacementType": "Replace",
             "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":2,\"Level\":1},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":2,\"Level\":1}}}"
-          }
-        },
-        "Request8": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":2,\"Level\":2},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":2,\"Level\":2}}}"
-          }
-        },
-        "Request9": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":2,\"Level\":3},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":2,\"Level\":3}}}"
-          }
-        },
-        "Request10": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":3,\"Level\":1},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":3,\"Level\":1}}}"
-          }
-        },
-        "Request11": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":3,\"Level\":2},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":3,\"Level\":2}}}"
-          }
-        },
-        "Request12": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":3,\"Level\":3},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":3,\"Level\":3}}}"
-          }
-        },
-        "Request13": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":4,\"Level\":1},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":4,\"Level\":1}}}"
-          }
-        },
-        "Request14": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":4,\"Level\":2},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":4,\"Level\":2}}}"
-          }
-        },
-        "Request15": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":4,\"Level\":3},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":4,\"Level\":3}}}"
-          }
-        },
-        "Request16": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":5,\"Level\":1},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":5,\"Level\":1}}}"
-          }
-        },
-        "Request17": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":5,\"Level\":2},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":5,\"Level\":2}}}"
-          }
-        },
-        "Request18": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":5,\"Level\":3},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":5,\"Level\":3}}}"
-          }
-        },
-        "Request19": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":6,\"Level\":1},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":6,\"Level\":1}}}"
-          }
-        },
-        "Request20": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":6,\"Level\":2},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":6,\"Level\":2}}}"
-          }
-        },
-        "Request21": {
-          "EventReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEEVENTNAME",
-            "Replacement": "Bio_WeaponUpgraded"
-          },
-          "MetaDataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEMETADATA",
-            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}},\"measurements\":{\"f\":{\"GameplayModeId\":4,\"DifficultyLevelId\":4,\"WeaponId\":4,\"Level\":4}}}}},\"policies\":0}"
-          },
-          "DataReplacement": {
-            "ReplacementType": "Replace",
-            "Target": "REPLACEDATA",
-            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgraded\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MultiplayerCorrelationId\":\"00000000-0000-0000-0000-000000000000\",\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":6,\"Level\":3},\"measurements\":{\"GameplayModeId\":0,\"DifficultyLevelId\":1,\"WeaponId\":6,\"Level\":3}}}"
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Bio_WeaponUpgradeStation\",\"serviceConfigId\":\"76390100-fd54-4d40-9f63-ae213b5e3723\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":996030243,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Count\":2,\"Level\":6},\"measurements\":{}}}"
           }
         }
       },
