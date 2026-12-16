@@ -27,6 +27,9 @@ user requirements, and `tools/validate.py` enforces them.
 
 ## Event recipes
 
+- Repeat sends use an operation object inside a flat request or RequestN:
+  `"Repeat": {"ReplacementType": "Repeat", "Count": N}`. Count is the total sends for
+  that request, from 1 through 2000. Never put a scalar `Loop` in an achievement entry.
 - Do not generate RawBody or TemplateReplacement operations, and do not embed full templates in
   achievement recipes.
 - Keep test patterns simple. Exclude randomized multi-stat patterns involving map IDs, kills,

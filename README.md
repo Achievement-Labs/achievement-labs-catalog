@@ -17,7 +17,7 @@ titles/
   <titleId>/Stats.json       stat recipes, where the title has them
 mobile/bundled-titles.json   title IDs in the mobile app snapshot (left out of mobile catalogue.json)
 mobile/pack-assignment.json  which offline pack part holds each title (kept stable; see Mobile feed)
-mobile/rules.json            mobile-only rules for mobile/v2: blocked titles and reviewed edition ID routes
+mobile/rules.json            mobile-only rules for mobile/v2 and v3: blocked titles and reviewed edition ID routes
 tools/                       validate, build, sign and verify scripts (Python 3.12)
 tests/                       unit tests
 dist/                        build output (not committed)
@@ -42,7 +42,8 @@ The data rules are in [AGENTS.md](AGENTS.md). `tools/validate.py` enforces them.
 3. Open a pull request. CI (`.github/workflows/ci.yml`) validates the catalog, renders every
    recipe, runs the unit tests and builds twice to prove the output is reproducible.
 4. Merge. `.github/workflows/publish.yml` validates, builds, signs the manifest and deploys
-   `dist/` to GitHub Pages. Clients pick up the new manifest within minutes, with no app release.
+   `dist/` to GitHub Pages. Ordinary recipe changes need no app release. New operation types
+   must be supported by released clients first.
 
 ## Validation
 
@@ -58,6 +59,11 @@ The data rules are in [AGENTS.md](AGENTS.md). `tools/validate.py` enforces them.
   REPLACESESSIONGUID are filled. No other `REPLACE*` placeholder may remain, the result must
   parse as strict JSON (no trailing commas, even though the app's Newtonsoft parser accepts
   them), and `data.baseData.titleId` must match the title.
+
+To repeat a request, add an object operation such as
+`"Repeat": {"ReplacementType": "Repeat", "Count": 10}`. Count means ten total sends of
+that request. A repeated achievement is limited to 2000 total sends. Scalar `Loop` fields are
+invalid. Desktop fills a new REPLACESEQ value for each send.
 
 ## Manifest format (v1)
 
@@ -143,6 +149,14 @@ cached, and download a title's file only when it is opened, checking its `sha256
 Every event title is listed, with a `reason` when it has no mobile recipes. Recipes follow the
 legacy feed's rules, except that numeric and boolean `Replacement` values are carried as text and
 an achievement may have up to 1000 requests. Each title file stays within 4 MiB.
+
+### Per-title feed (mobile/v3)
+
+The new Android and iOS clients read signed `dist/mobile/v3/` files. Its index has `schema:2`.
+Title files retain the v2 recipes and add `recipes.repeats`, a map from achievement ID to
+per-request counts, for example `"repeats":{"7":[10]}`. Each count is the total sends for
+that request. Repeated achievements are limited to 2000 sends and 64 MiB of rendered payloads.
+The v2 and legacy feeds omit repeat recipes for clients that cannot execute them.
 
 `mobile/rules.json` holds the mobile-only rules: `blocked` maps a title ID to the reason shown in
 the apps, and `editions` lists reviewed editions whose catalog achievement IDs are remapped to Xbox
