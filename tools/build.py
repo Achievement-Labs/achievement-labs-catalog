@@ -13,6 +13,7 @@ The output depends only on the checked-out commit, so two builds are byte-identi
 """
 import argparse
 import hashlib
+import os
 import shutil
 import subprocess
 import sys
@@ -26,7 +27,8 @@ SCHEMA = 1
 
 
 def git(root, *args):
-    return subprocess.run(['git', '-C', str(root), *args], check=True, capture_output=True, text=True).stdout.strip()
+    env = {key: value for key, value in os.environ.items() if not key.startswith('GIT_CONFIG_')}
+    return subprocess.run(['git', '-C', str(root), *args], check=True, capture_output=True, text=True, env=env).stdout.strip()
 
 
 def git_state(root, titles):

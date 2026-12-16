@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from catalog import (FORBIDDEN_OPS, ID, INDEX_KEYS, STAT_ONLY, STAT_ONLY_KEYS, is_stat_only, OP_TYPES, REQUEST, TITLE_KEYS, TITLES,
-                     CatalogError, parse, render_request, requests_of, title_ids)
+                     CatalogError, parse, render_request, requests_of, repeat_count, total_sends, title_ids)
 
 ALLOWED_FILES = {'Data.json', 'Stats.json'}
 
@@ -59,6 +59,11 @@ def check_operation(op, where, errors):
     kind = op.get('ReplacementType')
     if kind not in OP_TYPES:
         errors.append(f'{where}: unsupported ReplacementType {kind!r}')
+    if kind == 'Repeat':
+        count = op.get('Count')
+        if set(op) != {'ReplacementType', 'Count'} or isinstance(count, bool) or not isinstance(count, int) or not 1 <= count <= 2000:
+            errors.append(f'{where}: Repeat Count must be an integer from 1 to 2000')
+        return
     if not isinstance(op.get('Target'), str) or not op['Target']:
         errors.append(f'{where}: missing Target')
     if kind == 'Replace' and (isinstance(op.get('Replacement'), bool) or not isinstance(op.get('Replacement'), (str, int, float))):
@@ -80,6 +85,7 @@ def check_achievements(tid, block, template, errors, warnings):
             continue
         try:
             requests = requests_of(entry)
+            total_sends(requests)
         except CatalogError as error:
             errors.append(f'{where}: {error}')
             continue

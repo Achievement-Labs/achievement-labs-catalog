@@ -1,5 +1,6 @@
 import hashlib
 import json
+import os
 import subprocess
 import tempfile
 import unittest
@@ -11,8 +12,11 @@ import build_mobile
 
 
 def git(root, *args):
-    subprocess.run(['git', '-C', str(root), '-c', 'user.name=test', '-c', 'user.email=test@example.invalid',
-                    '-c', 'commit.gpgsign=false', *args], check=True, capture_output=True)
+    env = {key: value for key, value in os.environ.items() if not key.startswith('GIT_CONFIG_')}
+    result = subprocess.run(['git', '-C', str(root), '-c', 'user.name=test', '-c', 'user.email=test@example.invalid',
+                             '-c', 'commit.gpgsign=false', *args], capture_output=True, env=env)
+    if result.returncode:
+        raise AssertionError(f'git {args!r} failed: {result.stderr.decode(errors="replace")}')
 
 
 def record(root, message):
@@ -172,7 +176,8 @@ class BuildTests(unittest.TestCase):
         out = self.root / 'dist'
         manifest = self.run_build(out)
         rules = {'blocked': {}, 'editions': {}} if rules is None else rules
-        return out / 'mobile' / 'v2', build_mobile.build_titles(self.titles, out, manifest, rules, **kwargs)
+        version = kwargs.get('version', 2)
+        return out / 'mobile' / f'v{version}', build_mobile.build_titles(self.titles, out, manifest, rules, **kwargs)
 
     def test_mobile_v2_titles(self):
         v2, index = self.v2()
@@ -193,6 +198,21 @@ class BuildTests(unittest.TestCase):
         # Unlike the legacy feed, v2 carries numeric Replacement values as text.
         self.assertEqual(recipes['2'], [[{'target': 'REPLACEEVENTNAME', 'value': 'Unlock'}, {'target': 'REPLACEID', 'value': '2'}]])
         self.assertEqual(sorted(p.name for p in (v2 / 'titles').iterdir()), [seven['path'].split('/')[1]])
+
+    def test_repeat_stays_out_of_v2_and_is_encoded_in_v3(self):
+        path = self.titles / '7' / 'Data.json'
+        source = json.loads(path.read_text())
+        source['7']['Achievements']['1']['Request1']['Repeat'] = {'ReplacementType': 'Repeat', 'Count': 1323}
+        write_json(path, source)
+        record(self.root, 'repeat')
+        v2, old_index = self.v2()
+        old = json.loads((v2 / old_index['titles']['7']['path']).read_bytes())
+        self.assertNotIn('1', old['recipes']['recipes'])
+        v3, new_index = self.v2(version=3)
+        self.assertEqual(new_index['schema'], 2)
+        new = json.loads((v3 / new_index['titles']['7']['path']).read_bytes())
+        self.assertEqual(new['recipes']['repeats']['1'], [1323])
+        self.assertIn('1', new['recipes']['recipes'])
 
     def test_mobile_v2_rules(self):
         _, index = self.v2({'blocked': {'7': 'Not on mobile yet.'}, 'editions': {}})
