@@ -82,13 +82,36 @@ def load_stats(titles, tid):
 
 
 def requests_of(entry):
-    """Same rule as the app: an entry whose first value has ReplacementType is a single request."""
+    """Same rule as the app: an entry whose first non-Loop value has ReplacementType is a single request."""
     if not isinstance(entry, dict) or not entry:
         raise CatalogError('Empty event mapping')
-    first = next(iter(entry.values()))
+    items = [(key, value) for key, value in entry.items() if key != 'Loop']
+    if not items:
+        raise CatalogError('Empty event mapping')
+    first = items[0][1]
     if not isinstance(first, dict):
         raise CatalogError('Invalid event mapping')
-    return [entry] if 'ReplacementType' in first else list(entry.values())
+    if 'ReplacementType' in first:
+        return [{key: value for key, value in entry.items() if key != 'Loop'}]
+    return [value for _, value in items]
+
+
+def is_single_request(entry):
+    """True when requests_of treats the entry itself as one request (flat recipe)."""
+    if not isinstance(entry, dict) or not entry:
+        return False
+    first = next((value for key, value in entry.items() if key != 'Loop'), None)
+    return isinstance(first, dict) and 'ReplacementType' in first
+
+
+def loop_count(entry):
+    """The entry's Loop repetition count; absent means one."""
+    if not isinstance(entry, dict) or 'Loop' not in entry:
+        return 1
+    loop = entry['Loop']
+    if isinstance(loop, bool) or not isinstance(loop, int) or loop < 1:
+        raise CatalogError('Loop must be a positive integer')
+    return loop
 
 
 def replacement_text(value):

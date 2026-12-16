@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from catalog import (FORBIDDEN_OPS, ID, INDEX_KEYS, STAT_ONLY, STAT_ONLY_KEYS, is_stat_only, OP_TYPES, REQUEST, TITLE_KEYS, TITLES,
+from catalog import (FORBIDDEN_OPS, ID, INDEX_KEYS, STAT_ONLY, STAT_ONLY_KEYS, is_single_request, is_stat_only, loop_count, OP_TYPES, REQUEST, TITLE_KEYS, TITLES,
                      CatalogError, parse, render_request, requests_of, title_ids)
 
 ALLOWED_FILES = {'Data.json', 'Stats.json'}
@@ -80,11 +80,13 @@ def check_achievements(tid, block, template, errors, warnings):
             continue
         try:
             requests = requests_of(entry)
+            single = is_single_request(entry)
+            loop_count(entry)
         except CatalogError as error:
             errors.append(f'{where}: {error}')
             continue
-        if not (len(requests) == 1 and requests[0] is entry):
-            names = list(entry)
+        if not single:
+            names = [name for name in entry if name != 'Loop']
             if not all(REQUEST.fullmatch(n) for n in names) or names != ['Request' + str(i) for i in range(1, len(names) + 1)]:
                 errors.append(f'{where}: requests must be Request1..RequestN')
         before = len(errors)
