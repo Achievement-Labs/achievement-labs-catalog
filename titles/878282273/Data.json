@@ -1,0 +1,2436 @@
+{
+  "878282273": {
+    "TitleName": "NBA 2K17 - The Prelude",
+    "TitleId": "878282273",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "f2480100-009e-43b3-a39b-c37034598621",
+    "FullySupported": false,
+    "Enabled": true,
+    "Achievements": {
+      "1": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerPlayerCreated"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerPlayerCreated\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyPlayerCreated"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyPlayerCreated\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerCreatePlayer"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerCreatePlayer\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerFaceScan"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerFaceScan\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerScanFace"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerScanFace\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyPlayerFaceScan"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyPlayerFaceScan\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerLookCreated"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerLookCreated\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "CreatePlayer"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CreatePlayer\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludePlayerCreated"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludePlayerCreated\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeCreatePlayer"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeCreatePlayer\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeFaceScan"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeFaceScan\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeScanFace"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeScanFace\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeLookCreated"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeLookCreated\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Created\":1,\"FaceScan\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "2": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerPractice"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerPractice\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerPracticeComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerPracticeComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerPracticeCompleted"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerPracticeCompleted\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerDrill"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerDrill\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerDrillComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerDrillComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PracticeComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PracticeComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerWorkout"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerWorkout\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludePractice"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludePractice\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludePracticeComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludePracticeComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludePracticeCompleted"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludePracticeCompleted\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeDrill"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeDrill\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeDrillComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeDrillComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeWorkout"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeWorkout\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Practice\":1,\"Drill\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "3": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerStart"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerStart\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerStarted"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerStarted\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerBegin"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerBegin\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerNewCareer"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerNewCareer\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerFirstGame"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerFirstGame\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerGamePlayed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerGamePlayed\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerPreludeStart"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerPreludeStart\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerOffWeGo"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerOffWeGo\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeStart"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeStart\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeStarted"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeStarted\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeBegin"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeBegin\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeNewCareer"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeNewCareer\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeFirstGame"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeFirstGame\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request14": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeGamePlayed"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeGamePlayed\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request15": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludePreludeStart"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludePreludeStart\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request16": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeOffWeGo"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeOffWeGo\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Started\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "4": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerAttributeUpgrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerAttributeUpgrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerUpgrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerUpgrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerUpgradeAttribute"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerUpgradeAttribute\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyPlayerUpgrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyPlayerUpgrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerSkillUpgrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerSkillUpgrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerAssignUpgrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerAssignUpgrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerVCSpent"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerVCSpent\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeAttributeUpgrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeAttributeUpgrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeUpgrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeUpgrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeUpgradeAttribute"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeUpgradeAttribute\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeSkillUpgrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeSkillUpgrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeAssignUpgrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeAssignUpgrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeVCSpent"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeVCSpent\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Upgrades\":1,\"Attribute\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "5": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerCollege"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerCollege\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerCollegeChosen"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerCollegeChosen\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerChooseCollege"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerChooseCollege\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerCollegeSelected"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerCollegeSelected\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerCollegeGame"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerCollegeGame\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerCollegeCommit"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerCollegeCommit\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerHigherEducation"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerHigherEducation\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeCollege"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeCollege\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeCollegeChosen"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeCollegeChosen\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeChooseCollege"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeChooseCollege\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeCollegeSelected"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeCollegeSelected\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeCollegeGame"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeCollegeGame\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeCollegeCommit"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeCollegeCommit\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request14": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeHigherEducation"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeHigherEducation\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"College\":1,\"CollegeId\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "6": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerMidnightMadness"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerMidnightMadness\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MidnightMadness"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MidnightMadness\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerMidnightMadnessComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerMidnightMadnessComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerClockStrikesMidnight"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerClockStrikesMidnight\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerTournament"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerTournament\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerMarchMadness"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerMarchMadness\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeMidnightMadness"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeMidnightMadness\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeMidnightMadnessComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeMidnightMadnessComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeClockStrikesMidnight"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeClockStrikesMidnight\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeTournament"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeTournament\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeMarchMadness"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeMarchMadness\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Midnight\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "7": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerHometown"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerHometown\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerHomeTown"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerHomeTown\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerHometownChosen"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerHometownChosen\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerHighSchool"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerHighSchool\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerHomeGame"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerHomeGame\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerHomeSweetHome"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerHomeSweetHome\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerReturnHome"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerReturnHome\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeHometown"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeHometown\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeHomeTown"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeHomeTown\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeHometownChosen"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeHometownChosen\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeHighSchool"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeHighSchool\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeHomeGame"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeHomeGame\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeHomeSweetHome"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeHomeSweetHome\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request14": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeReturnHome"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeReturnHome\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Hometown\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "8": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerDraft"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerDraft\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerDrafted"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerDrafted\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerNBADraft"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerNBADraft\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerDraftComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerDraftComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerPreludeComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerPreludeComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerPreludeCompleted"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerPreludeCompleted\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerFutureIsBright"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerFutureIsBright\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerExport"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerExport\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeDraft"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeDraft\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeDrafted"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeDrafted\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeNBADraft"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeNBADraft\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeDraftComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeDraftComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludePreludeComplete"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludePreludeComplete\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request14": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludePreludeCompleted"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludePreludeCompleted\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request15": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeFutureIsBright"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeFutureIsBright\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request16": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeExport"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeExport\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Drafted\":1,\"DraftPick\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "9": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerTeammate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerTeammate\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerTeammateGrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerTeammateGrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerAssist"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerAssist\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerAssists"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerAssists\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GameAssist"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GameAssist\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerTeamwork"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerTeamwork\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerCantDoItAlone"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerCantDoItAlone\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerAlleyOop"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerAlleyOop\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeTeammate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeTeammate\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeTeammateGrade"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeTeammateGrade\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeAssist"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeAssist\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeAssists"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeAssists\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeTeamwork"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeTeamwork\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request14": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeCantDoItAlone"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeCantDoItAlone\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request15": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeAlleyOop"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeAlleyOop\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Assists\":1,\"TeammateGrade\":1},\"measurements\":{}}}"
+          }
+        }
+      },
+      "10": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerJersey"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerJersey\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerRepresent"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerRepresent\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerTeamSelected"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerTeamSelected\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerCollegeJersey"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerCollegeJersey\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerUniform"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerUniform\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerPickTeam"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerPickTeam\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerYouGottaRepresent"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerYouGottaRepresent\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyCareerNationalTeam"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyCareerNationalTeam\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeJersey"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeJersey\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeRepresent"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeRepresent\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeTeamSelected"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeTeamSelected\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeCollegeJersey"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeCollegeJersey\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeUniform"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeUniform\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request14": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludePickTeam"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludePickTeam\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request15": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeYouGottaRepresent"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeYouGottaRepresent\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request16": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PreludeNationalTeam"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PreludeNationalTeam\",\"serviceConfigId\":\"f2480100-009e-43b3-a39b-c37034598621\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":878282273,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Value\":1,\"Count\":1,\"StatValue\":1,\"StatValuePlayer\":1,\"StatValueTeam\":1,\"Amount\":1,\"Total\":1,\"Progress\":1,\"Jersey\":1,\"TeamId\":1},\"measurements\":{}}}"
+          }
+        }
+      }
+    },
+    "PartiallySupported": true
+  },
+  "SupportedTitleIDs": [
+    "878282273"
+  ]
+}

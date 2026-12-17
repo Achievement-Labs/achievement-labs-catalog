@@ -13,6 +13,7 @@ The output depends only on the checked-out commit, so two builds are byte-identi
 """
 import argparse
 import hashlib
+import json
 import shutil
 import subprocess
 import sys
@@ -64,12 +65,32 @@ def write_bundle(v1, tid, rev, block, template, stats):
     return {'sha256': digest, 'size': len(bundle), 'path': path}
 
 
+UNDER_CONSTRUCTION = Path(__file__).resolve().parent.parent / 'under-construction.json'
+
+
+def load_under_construction(index, path=UNDER_CONSTRUCTION):
+    """Titles shown with the "Under Construction" warning (manifest flag underConstruction; older apps ignore it)."""
+    if not path.exists():
+        return set()
+    value = json.loads(path.read_text(encoding='utf-8'))
+    ids = value.get('titleIds') if isinstance(value, dict) else None
+    if value.get('schema') != 1 or not isinstance(ids, list) or not all(isinstance(i, str) and i.isdigit() for i in ids):
+        raise ValueError('under-construction.json: expected {"schema":1,"label":...,"titleIds":["<id>", ...]}')
+    if len(set(ids)) != len(ids):
+        raise ValueError('under-construction.json: duplicate title IDs')
+    unknown = sorted(set(ids) - set(event_title_ids(index)), key=int)
+    if unknown:
+        raise ValueError('under-construction.json: not event titles in the catalog: ' + ', '.join(unknown))
+    return set(ids)
+
+
 def build_v1(titles, out, revision, commit, generated, title_revisions):
     v1 = out / 'v1'
     if v1.exists():
         shutil.rmtree(v1)
     (v1 / 'titles').mkdir(parents=True)
     index = load_index(titles)
+    under_construction = load_under_construction(index, Path(titles).parent / 'under-construction.json')
     entries = {}
     for tid in sorted(event_title_ids(index), key=int):
         block = load_title(titles, tid)
@@ -83,6 +104,8 @@ def build_v1(titles, out, revision, commit, generated, title_revisions):
             'partiallySupported': block.get('PartiallySupported') is True,
             'achievements': len(block.get('Achievements') or {}),
         }
+        if tid in under_construction:
+            entry['underConstruction'] = True
         if enabled:
             template = (titles / tid / (tid + '.json')).read_bytes().decode('utf-8')
             entry.update(write_bundle(v1, tid, rev, block, template, load_stats(titles, tid)))
