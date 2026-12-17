@@ -1926,7 +1926,7 @@
     "Devices": [
       "PC"
     ],
-    "ServiceConfigId": "685b0100-c29b-4e86-813b-6201389b44db",
+    "ServiceConfigId": "00000000-0000-0000-0000-00007fc6a739",
     "FullySupported": true,
     "Enabled": true
   },
@@ -9302,11 +9302,13 @@
   },
   "1820798557": {
     "TitleName": "Arkheron",
-    "TitleId": 1820798557,
+    "TitleId": "1820798557",
+    "Devices": [
+      "PC"
+    ],
     "ServiceConfigId": "00000000-0000-0000-0000-00006c872e5d",
-    "FullySupported": false,
-    "Enabled": true,
-    "PartiallySupported": true
+    "FullySupported": true,
+    "Enabled": true
   },
   "348018268": {
     "TitleName": "Pang Adventures",
