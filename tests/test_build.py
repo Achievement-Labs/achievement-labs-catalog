@@ -168,6 +168,19 @@ class BuildTests(unittest.TestCase):
         self.assertEqual(reserved['titles'], {})
         self.assertEqual(set(json.loads((out / 'mobile' / 'EventPack.json').read_bytes())['titles']), {'7'})
 
+    def test_under_construction_left_out_of_legacy_feed_and_pack(self):
+        out = self.root / 'dist'
+        manifest = self.run_build(out)
+        manifest['titles']['7']['underConstruction'] = True
+        assignment = self.root / 'pack-assignment.json'
+        write_json(assignment, {'schema': 1, 'parts': [['7']]})
+        feed, pack, _ = build_mobile.build(self.titles, out, manifest, reserved=frozenset(), assignment=assignment)
+        self.assertEqual(feed['titles'], {})
+        self.assertEqual(pack['titles'], {})
+        self.assertEqual(json.loads(assignment.read_bytes()), {'schema': 1, 'parts': []})
+        index = json.loads((out / 'mobile' / 'v2' / 'index.json').read_bytes())
+        self.assertIsNone(index['titles']['7']['reason'])  # still served per title through mobile/v2
+
     def v2(self, rules=None, **kwargs):
         out = self.root / 'dist'
         manifest = self.run_build(out)

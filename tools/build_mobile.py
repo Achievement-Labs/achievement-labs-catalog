@@ -43,6 +43,8 @@ Differences from the legacy feed, which is built from release Events.zip assets:
   - like the legacy feed, catalogue.json carries only additions: titles listed in
     mobile/bundled-titles.json (the titles bundled in the app, which clients already have)
     are left out. EventPack.json carries every title that fits the pack limits.
+  - titles flagged underConstruction in the manifest are left out of catalogue.json and every
+    pack part; mobile clients get them only from mobile/v2.
   - the additions feed stays within the new clients' 64 MiB download limit; pack parts keep
     the 32 MiB offline import limit.
 
@@ -257,8 +259,12 @@ def build(titles, out, manifest, reserved=None, assignment=ASSIGNMENT, part_limi
     digest = hashlib.sha256((out / 'v1' / 'manifest.json').read_bytes()).hexdigest()
     tag = 'catalog-r' + str(manifest['revision'])
     full, _ = build_feed(titles, tag, digest, manifest['generatedUtc'])
+    # Under Construction titles reach mobile only through the per-title v2 feed, never the
+    # legacy additions feed or the offline pack (their recipes are too large for both limits).
+    held = {tid for tid, entry in manifest.get('titles', {}).items() if entry.get('underConstruction')}
+    full = dict(full, titles={tid: value for tid, value in full['titles'].items() if tid not in held})
     feed = dict(full, titles={tid: value for tid, value in full['titles'].items() if tid not in reserved})
-    skipped = sum(1 for tid in event_title_ids(load_index(titles)) if tid not in reserved) - len(feed['titles'])
+    skipped = sum(1 for tid in event_title_ids(load_index(titles)) if tid not in reserved and tid not in held) - len(feed['titles'])
     # As in export_event_pack.py, the pack is built from every title, not only additions.
     pack, pack_skipped = event_pack(full)
     sizes = {tid: len(json.dumps(value, separators=(',', ':'), ensure_ascii=False).encode('utf-8'))

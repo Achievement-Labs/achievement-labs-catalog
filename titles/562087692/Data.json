@@ -1,0 +1,1228 @@
+{
+  "562087692": {
+    "TitleName": "In Between",
+    "TitleId": "562087692",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "e3760100-94e7-452b-b385-81182180c70c",
+    "FullySupported": true,
+    "Enabled": true,
+    "Achievements": {
+      "2": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":0,\"Levels\":71,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Chapters\":0,\"Levels\":71,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{\"Chapters\":0,\"Levels\":71,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}},\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":0,\"Levels\":71,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{\"Chapters\":0,\"Levels\":71,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Levels\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Levels\":71},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Levels\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Levels\":71}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":\"0\",\"Levels\":\"71\",\"MindImages\":\"0\",\"Deaths\":\"0\",\"Credits\":\"0\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "3": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":1,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Chapters\":1,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{\"Chapters\":1,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}},\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":1,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{\"Chapters\":1,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Chapters\":1}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":\"1\",\"Levels\":\"0\",\"MindImages\":\"0\",\"Deaths\":\"0\",\"Credits\":\"0\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "4": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":2,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Chapters\":2,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{\"Chapters\":2,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}},\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":2,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{\"Chapters\":2,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":2},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Chapters\":2}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":\"2\",\"Levels\":\"0\",\"MindImages\":\"0\",\"Deaths\":\"0\",\"Credits\":\"0\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "5": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":3,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Chapters\":3,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{\"Chapters\":3,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}},\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":3,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{\"Chapters\":3,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":3},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Chapters\":3}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":\"3\",\"Levels\":\"0\",\"MindImages\":\"0\",\"Deaths\":\"0\",\"Credits\":\"0\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "6": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":4,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Chapters\":4,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{\"Chapters\":4,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}},\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":4,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{\"Chapters\":4,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":4},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Chapters\":4}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":\"4\",\"Levels\":\"0\",\"MindImages\":\"0\",\"Deaths\":\"0\",\"Credits\":\"0\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "7": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":5,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Chapters\":5,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{\"Chapters\":5,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}},\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":5,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{\"Chapters\":5,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":5},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Chapters\":5}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":\"5\",\"Levels\":\"0\",\"MindImages\":\"0\",\"Deaths\":\"0\",\"Credits\":\"0\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "8": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":6,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Chapters\":6,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{\"Chapters\":6,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}},\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":6,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0},\"measurements\":{\"Chapters\":6,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":6},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Chapters\":6}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":\"6\",\"Levels\":\"0\",\"MindImages\":\"0\",\"Deaths\":\"0\",\"Credits\":\"0\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "9": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Chapters\":0,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}},\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":1},\"measurements\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":0,\"Deaths\":0,\"Credits\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Credits\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Credits\":1}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":\"0\",\"Levels\":\"0\",\"MindImages\":\"0\",\"Deaths\":\"0\",\"Credits\":\"1\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "10": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":0,\"Deaths\":100,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Chapters\":0,\"Levels\":0,\"MindImages\":0,\"Deaths\":100,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":0,\"Deaths\":100,\"Credits\":0}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}},\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":0,\"Deaths\":100,\"Credits\":0},\"measurements\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":0,\"Deaths\":100,\"Credits\":0}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":100},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":100}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":\"0\",\"Levels\":\"0\",\"MindImages\":\"0\",\"Deaths\":\"100\",\"Credits\":\"0\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "11": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":14,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"Chapters\":0,\"Levels\":0,\"MindImages\":14,\"Deaths\":0,\"Credits\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":14,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}},\"measurements\":{\"f\":{\"Chapters\":4,\"Levels\":4,\"MindImages\":4,\"Deaths\":4,\"Credits\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":14,\"Deaths\":0,\"Credits\":0},\"measurements\":{\"Chapters\":0,\"Levels\":0,\"MindImages\":14,\"Deaths\":0,\"Credits\":0}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MindImages\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MindImages\":14},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MindImages\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MindImages\":14}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MyProgress"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MyProgress\",\"serviceConfigId\":\"e3760100-94e7-452b-b385-81182180c70c\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"562087692\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Chapters\":\"0\",\"Levels\":\"0\",\"MindImages\":\"14\",\"Deaths\":\"0\",\"Credits\":\"0\"},\"measurements\":{}}}"
+          }
+        }
+      }
+    }
+  },
+  "SupportedTitleIDs": [
+    "562087692"
+  ]
+}

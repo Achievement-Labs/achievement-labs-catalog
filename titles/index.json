@@ -1299,7 +1299,8 @@
     ],
     "ServiceConfigId": "708b0100-eb12-48c4-96f2-9c554c2d3513",
     "FullySupported": false,
-    "Enabled": true
+    "Enabled": true,
+    "PartiallySupported": true
   },
   "1469186547": {
     "TitleId": "1469186547",
@@ -1310,7 +1311,8 @@
     ],
     "ServiceConfigId": "7c840100-30d0-40c7-b3e7-8da4579201f3",
     "Enabled": true,
-    "FullySupported": false
+    "FullySupported": false,
+    "PartiallySupported": true
   },
   "374621264": {
     "TitleName": "RESIDENT EVIL 2",
@@ -1355,7 +1357,8 @@
     ],
     "ServiceConfigId": "fba20100-fe6c-4d5d-8377-f8f831695244",
     "FullySupported": false,
-    "Enabled": true
+    "Enabled": true,
+    "PartiallySupported": true
   },
   "802418004": {
     "TitleName": "RESIDENT EVIL RESISTANCE",
@@ -1377,7 +1380,8 @@
     ],
     "ServiceConfigId": "b0e40100-e6d1-41c5-8fb1-695b3ba40297",
     "FullySupported": false,
-    "Enabled": true
+    "Enabled": true,
+    "PartiallySupported": true
   },
   "996030243": {
     "TitleName": "BioShock 2 Remastered",
@@ -3288,7 +3292,7 @@
       "XboxSeries"
     ],
     "ServiceConfigId": "20930100-c3af-46af-a64e-de781a506da9",
-    "FullySupported": false,
+    "FullySupported": true,
     "Enabled": true
   },
   "320506923": {
@@ -4320,7 +4324,7 @@
     "TitleName": "The Binding of Isaac: Rebirth",
     "ServiceConfigId": "13400100-a2c0-4962-824f-c7c92f5be6c1",
     "Enabled": true,
-    "FullySupported": false
+    "FullySupported": true
   },
   "122277778": {
     "TitleName": "Bastion",
@@ -4486,7 +4490,8 @@
     ],
     "ServiceConfigId": "37390100-2013-43fc-9614-6a701f7e47b8",
     "FullySupported": false,
-    "Enabled": true
+    "Enabled": true,
+    "PartiallySupported": true
   },
   "278981929": {
     "FullySupported": false,
@@ -9330,9 +9335,8 @@
       "XboxSeries"
     ],
     "ServiceConfigId": "b7f30100-ec11-47db-b121-1cb932bde14c",
-    "FullySupported": false,
-    "Enabled": true,
-    "PartiallySupported": true
+    "FullySupported": true,
+    "Enabled": true
   },
   "2047813877": {
     "TitleName": "Tetraminos - Xbox Series X|S",
@@ -9341,9 +9345,8 @@
       "XboxSeries"
     ],
     "ServiceConfigId": "00000000-0000-0000-0000-00007a0f28f5",
-    "FullySupported": false,
-    "Enabled": true,
-    "PartiallySupported": true
+    "FullySupported": true,
+    "Enabled": true
   },
   "1150103050": {
     "TitleName": "Mordheim: City of the Damned",
@@ -9403,6 +9406,1306 @@
     ],
     "ServiceConfigId": "24060100-adfd-4fcd-b5f2-ac7238ab5798",
     "FullySupported": true,
+    "Enabled": true
+  },
+  "895890707": {
+    "TitleName": "ULTIMATE MARVEL VS. CAPCOM 3",
+    "TitleId": "895890707",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "39c20100-9d28-4fde-97bd-0d0b35663513",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "435779585": {
+    "TitleName": "Capcom Beat 'Em Up Bundle",
+    "TitleId": "435779585",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "9b7d0100-16e2-4049-af3f-ac0519f97801",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "275132544": {
+    "TitleName": "SEGA® Genesis Classics™",
+    "TitleId": "275132544",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "79090100-6e6d-4ad9-aa75-439f10663080",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "364252200": {
+    "TitleName": "Broken Sword 5 - the Serpent’s Curse",
+    "TitleId": "364252200",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "c2340100-76ff-4b39-81c0-6c3f15b60c28",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1808667646": {
+    "TitleName": "Mighty No. 9",
+    "TitleId": "1808667646",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "aa100100-b38b-4a78-a856-ce6d6bce13fe",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "768615691": {
+    "TitleName": "Chess Ultra",
+    "TitleId": "768615691",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "013b0100-5776-4a6d-98f7-5ff72dd0250b",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "693693640": {
+    "TitleName": "NASCAR Heat Evolution",
+    "TitleId": "693693640",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "655a0100-6274-46d6-9a9f-77612958ecc8",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "498956148": {
+    "TitleName": "NASCAR Heat 2",
+    "TitleId": "498956148",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "c02b0100-56e4-4811-9162-61721dbd7774",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "37469967": {
+    "TitleName": "NBA Playgrounds",
+    "TitleId": "37469967",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "d85e0100-5f9b-4797-a576-7e6d023bbf0f",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1839786246": {
+    "TitleName": "Murdered: Soul Suspect",
+    "TitleId": "1839786246",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "e1610100-3804-4f0b-a29f-0c606da8e906",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "834721358": {
+    "TitleName": "PSYCHO-PASS: Mandatory Happiness",
+    "TitleId": "834721358",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "adbb0100-0a79-40bb-a256-101531c0d64e",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1198695408": {
+    "TitleName": "F1™ 2015",
+    "TitleId": "1198695408",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "47b20100-9275-493d-ba8f-83a54772a3f0",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "942676443": {
+    "TitleName": "F1™ 2016",
+    "TitleId": "942676443",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "75050100-0722-4f2f-9323-3876383019db",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "470697695": {
+    "TitleName": "Micro Machines World Series",
+    "TitleId": "470697695",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "f0390100-6f79-4807-8afd-e04a1c0e46df",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "405971334": {
+    "TitleName": "Super Hydorah",
+    "TitleId": "405971334",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "21530100-1199-4497-83c0-6ea51832a186",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "585159237": {
+    "TitleName": "Now That’s What I Call Sing",
+    "TitleId": "585159237",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "c4c60100-3338-4d6f-b855-ef9b22e0d245",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "730409919": {
+    "TitleName": "Now That's What I Call Sing 2",
+    "TitleId": "730409919",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "ed360100-e0ff-444a-9e4f-53132b892bbf",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "1042639594": {
+    "TitleName": "Let’s Sing 2016",
+    "TitleId": "1042639594",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "335a0100-1864-4915-aa62-f6973e256aea",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "286091657": {
+    "TitleName": "Let's Sing 2017",
+    "TitleId": "286091657",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "0c8e0100-b005-47fb-bf0c-f860110d6989",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "970068637": {
+    "TitleName": "Let's Sing 2017 Hits français et internationaux",
+    "TitleId": "970068637",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "ae9a0100-1466-47f3-a1c9-588039d2129d",
+    "FullySupported": false,
+    "Enabled": true
+  },
+  "411985913": {
+    "TitleName": "AFL Evolution",
+    "TitleId": "411985913",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "01730100-d249-4091-bd45-5fb5188e67f9",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "63299796": {
+    "TitleName": "The Voice",
+    "TitleId": "63299796",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "acbc0100-c453-497d-a45e-aec603c5e0d4",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "828303205": {
+    "TitleName": "The Voice of Germany - I want you",
+    "TitleId": "828303205",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "41040100-4190-4677-a0d4-ac93315ee765",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "1024049731": {
+    "TitleName": "The Voice, la plus belle voix",
+    "TitleId": "1024049731",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "da630100-9c72-45dd-b141-6f363d09c243",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "830704210": {
+    "TitleName": "La Voz - Quiero tu voz",
+    "TitleId": "830704210",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "442a0100-0c4b-4038-bac0-9bb631838a52",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "495096790": {
+    "TitleName": "Super Comboman: Smash Edition",
+    "TitleId": "495096790",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "61790100-6864-4d95-acf8-539a1d8293d6",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1152151422": {
+    "TitleName": "BADLAND: Game of the Year Edition",
+    "TitleId": "1152151422",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "9a8f0100-1917-4881-a723-ce0e44ac6f7e",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "422207632": {
+    "TitleName": "Castle Crashers Remastered",
+    "TitleId": "422207632",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "f5830100-ccca-4079-b49e-8e24192a6090",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "912254227": {
+    "TitleName": "Pit People",
+    "TitleId": "912254227",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "e8c60100-1ef2-4496-8fec-f105365fe513",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "2138535394": {
+    "TitleName": "Rugby League Live 3",
+    "TitleId": "2138535394",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "88ae0100-e664-4c44-8354-98747f7775e2",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "818066257": {
+    "TitleName": "Rugby League Live 4",
+    "TitleId": "818066257",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "43960100-41c4-484e-b16f-c21430c2b351",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "1696049385": {
+    "TitleName": "Carnivores: Dinosaur Hunt",
+    "TitleId": "1696049385",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "00000000-0000-0000-0000-00006517a8e9",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "720702755": {
+    "TitleName": "Hyper Light Drifter",
+    "TitleId": "720702755",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "36320100-4541-476c-9703-d47e2af50d23",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "269700535": {
+    "TitleName": "Sniper Elite 3",
+    "TitleId": "269700535",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "bfd50100-73e2-4d76-bba3-230210134db7",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "100764563": {
+    "TitleName": "Sniper Elite 4",
+    "TitleId": "100764563",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "69f70100-13a7-422d-8aa6-d92106018b93",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "583749034": {
+    "TitleName": "SOULCALIBUR VI",
+    "TitleId": "583749034",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "9e8d0100-e3e4-4a70-acb5-abe922cb4daa",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "647656873": {
+    "TitleName": "Skylar & Plux: Adventure on Clover Island",
+    "TitleId": "647656873",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "94ca0100-f792-4d8d-8040-6cd3269a75a9",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "695383702": {
+    "TitleName": "Outbreak",
+    "TitleId": "695383702",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "21820100-341a-448f-95d9-735c2972b696",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "955486227": {
+    "TitleName": "Outbreak: The New Nightmare",
+    "TitleId": "955486227",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "359a0100-2156-46f2-9b7e-73f038f39013",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "697063683": {
+    "TitleName": "Outbreak: The Nightmare Chronicles",
+    "TitleId": "697063683",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "3e590100-ef85-4d28-a9b3-9dc2298c5903",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "63111872": {
+    "TitleName": "Mahjong",
+    "TitleId": "63111872",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "1c6b0100-a06e-4ad7-848d-66b903c302c0",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1693779821": {
+    "TitleName": "Mahjong - Xbox Series X|S",
+    "TitleId": "1693779821",
+    "Devices": [
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "00000000-0000-0000-0000-000064f5076d",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "138528408": {
+    "TitleName": "Solitaire",
+    "TitleId": "138528408",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "70eb0100-1e92-4a82-99d4-a1dd0841c698",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "854374790": {
+    "TitleName": "Brick Breaker",
+    "TitleId": "854374790",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "fad10100-156a-411b-8d6f-9fef32ecb986",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "1747918619": {
+    "TitleName": "Brick Breaker - Xbox Series X|S",
+    "TitleId": "1747918619",
+    "Devices": [
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "00000000-0000-0000-0000-0000682f1f1b",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "481098309": {
+    "TitleName": "Pure Farming 2018",
+    "TitleId": "481098309",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "557e0100-4799-44f5-9854-de371cacfa45",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1743961068": {
+    "TitleName": "Race The Sun",
+    "TitleId": "1743961068",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "fbe80100-145c-4302-95d2-bc0567f2bbec",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "775457902": {
+    "TitleName": "WRC 5 FIA World Rally Championship",
+    "TitleId": "775457902",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "6e510100-62b0-4f21-aff1-1dc92e388c6e",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "25060965": {
+    "TitleName": "Energy Cycle",
+    "TitleId": "25060965",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "52190100-e545-4bf1-9ce1-8d45017e6665",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "951389707": {
+    "TitleName": "Anoxemia",
+    "TitleId": "951389707",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "6f7e0100-3529-4b66-bb5d-5c4a38b50e0b",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "1032556391": {
+    "TitleName": "Anode",
+    "TitleId": "1032556391",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "f67e0100-8043-436c-b839-f9593d8b8f67",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "2773676": {
+    "TitleName": "Bombing Busters",
+    "TitleId": "2773676",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "aef00100-9a0b-4447-b540-6038002a52ac",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "1520322998": {
+    "TitleName": "Zombie Army Trilogy",
+    "TitleId": "1520322998",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "c4c40100-7f21-44ec-b0c3-3b745a9e49b6",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "1900811986": {
+    "TitleName": "Kingdoms of Amalur: Re-Reckoning",
+    "TitleId": "1900811986",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "00000000-0000-0000-0000-0000714c16d2",
+    "FullySupported": false,
+    "Enabled": true
+  },
+  "496978826": {
+    "TitleName": "Binaries",
+    "TitleId": "496978826",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "64840100-b55f-4e68-aecb-97931d9f4b8a",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "317243501": {
+    "TitleName": "God's Trigger",
+    "TitleId": "317243501",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "35980100-983d-4c19-9d78-17dd12e8c06d",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "498017453": {
+    "TitleName": "HoPiKo",
+    "TitleId": "498017453",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "5d910100-db55-4309-8ce4-d98a1daf24ad",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "694833041": {
+    "TitleName": "Battle High 2 A+",
+    "TitleId": "694833041",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "2dea0100-b09b-43c1-8714-2dc0296a4f91",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "919003597": {
+    "TitleName": "Ethan: Meteor Hunter",
+    "TitleId": "919003597",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "833a0100-4db6-4dd7-93a7-faf936c6e1cd",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "435507461": {
+    "TitleName": "Dead Effect 2",
+    "TitleId": "435507461",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "861d0100-f5d8-48cd-862c-e3f319f55105",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "620831719": {
+    "TitleName": "GROW UP",
+    "TitleId": "620831719",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "6db20100-da0e-4a6d-9bc2-2103250123e7",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "817971709": {
+    "TitleName": "Shaq Fu: A Legend Reborn",
+    "TitleId": "817971709",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "48b10100-289f-408d-b627-3bcc30c141fd",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "192105768": {
+    "TitleName": "Lumo",
+    "TitleId": "192105768",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "9efe0100-6ab0-4cf7-8043-6d1d0b734d28",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "236834307": {
+    "TitleName": "I, Zombie",
+    "TitleId": "236834307",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "61aa0100-3cb3-406d-b3d8-0fba0e1dce03",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "576433659": {
+    "TitleName": "Moto Racer 4",
+    "TitleId": "576433659",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "c3a00100-c552-42ac-af8f-e73e225badfb",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "157756945": {
+    "TitleName": "MX Nitro",
+    "TitleId": "157756945",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "4c110100-f953-45bd-815b-28ef09672e11",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "475230186": {
+    "TitleName": "MX Nitro: Unleashed",
+    "TitleId": "475230186",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "a59a0100-701d-46a1-b598-cde31c536fea",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "2014058847": {
+    "TitleName": "Infinity Runner",
+    "TitleId": "2014058847",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "ab3c0100-1312-420e-9255-43a0780c195f",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "568569887": {
+    "TitleName": "Jump Stars",
+    "TitleId": "568569887",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "d56a0100-f742-4b69-82bc-059221e3b01f",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "2030752353": {
+    "TitleId": "2030752353",
+    "TitleName": "The Binding of Isaac: Repentance",
+    "ServiceConfigId": "00000000-0000-0000-0000-0000790ad261",
+    "Enabled": true,
+    "FullySupported": true,
+    "Devices": [
+      "XboxSeries"
+    ]
+  },
+  "1008687929": {
+    "TitleName": "Mortal Kombat X",
+    "TitleId": "1008687929",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "1a930100-429f-476c-bfaf-f01b3c1f5b39",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "1267471686": {
+    "TitleName": "DEAD OR ALIVE 5 Last Round: Core Fighters",
+    "TitleId": "1267471686",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "2b9a0100-ddfb-4790-a373-a1484b8c1546",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "401382509": {
+    "TitleName": "140",
+    "TitleId": "401382509",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "92040100-da9a-4ef8-81c1-346217ec9c6d",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "691691903": {
+    "TitleName": "Adam's Venture: Origins",
+    "TitleId": "691691903",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "0b290100-49a6-49f2-848a-1c8c293a617f",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1640203944": {
+    "TitleName": "AER - Memories of Old",
+    "TitleId": "1640203944",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "3dd90100-6640-4eeb-a3f7-e9bf61c386a8",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1278934710": {
+    "TitleName": "Albedo: Eyes From Outer Space",
+    "TitleId": "1278934710",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "dc780100-f177-4845-aadc-445c4c3afeb6",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "21478082": {
+    "TitleName": "Away: Journey to the Unexpected",
+    "TitleId": "21478082",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "b6fa0100-df39-473c-a7e4-9f100147bac2",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "565197018": {
+    "TitleName": "BLACKHOLE: Complete Edition",
+    "TitleId": "565197018",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "4de50100-afac-4264-8bce-e93e21b038da",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "94678632": {
+    "TitleName": "Blast Brawl 2",
+    "TitleId": "94678632",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "72e30100-b90e-48ef-bf86-16d205a4ae68",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "719645334": {
+    "TitleName": "Blue-Collar Astronaut",
+    "TitleId": "719645334",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "3de80100-6e99-491f-9d22-e23b2ae4ea96",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "465277350": {
+    "TitleName": "Bridge Constructor",
+    "TitleId": "465277350",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "23270100-f880-4f2b-a9af-06751bbb91a6",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "2143317425": {
+    "TitleName": "Bridge Constructor Studio",
+    "TitleId": "2143317425",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "00000000-0000-0000-0000-00007fc06db1",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "918727784": {
+    "TitleName": "Bridge Constructor Stunts",
+    "TitleId": "918727784",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "c84c0100-2e0d-4ec7-8532-97d436c2ac68",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "178624005": {
+    "TitleName": "Breach & Clear: Deadline",
+    "TitleId": "178624005",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "59710100-15c6-498a-beff-1b1b0aa59605",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1045880316": {
+    "TitleName": "Bulb Boy",
+    "TitleId": "1045880316",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "95320100-0634-42ca-80c9-61e43e56ddfc",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "310521611": {
+    "TitleName": "Cast of the Seven Godsends - Redux",
+    "TitleId": "310521611",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "b5770100-83a9-44d8-8eb2-9ec912822f0b",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "482947130": {
+    "TitleName": "Clicker Heroes",
+    "TitleId": "482947130",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "03910100-d10e-4e5a-9444-2f9f1cc9303a",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "921016611": {
+    "TitleName": "Crossout",
+    "TitleId": "921016611",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "002f0100-132d-409a-8fa9-eb6136e59923",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "439107693": {
+    "TitleName": "Dungeon Defenders II",
+    "TitleId": "439107693",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "e7130100-9d94-4c62-a671-bace1a2c406d",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "762175748": {
+    "TitleName": "Circuits",
+    "TitleId": "762175748",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "a8390100-d91f-4050-90e1-759a2d6de104",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "622616436": {
+    "TitleName": "Circuit Breakers",
+    "TitleId": "622616436",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "7ba40100-f368-4ae8-84a0-74c7251c5f74",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "788891130": {
+    "TitleName": "Conga Master",
+    "TitleId": "788891130",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "17050100-54fb-4d4a-abf3-21bc2f0585fa",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "989689010": {
+    "TitleName": "Crypt of the Serpent King",
+    "TitleId": "989689010",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "c5130100-b01c-405e-95f8-56ee3afd74b2",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "429288038": {
+    "TitleName": "Crypt of the NecroDancer",
+    "TitleId": "429288038",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "110f0100-9e23-4e09-9cab-7f8119966a66",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1036815571": {
+    "TitleName": "Drift Zone",
+    "TitleId": "1036815571",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "9f230100-01c8-4d0b-8872-f4573dcc8cd3",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "515485260": {
+    "TitleName": "Earth Atlantis",
+    "TitleId": "515485260",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "d4f20100-f449-415f-b9e1-2fa01eb9ae4c",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "332298530": {
+    "TitleName": "EARTH'S DAWN",
+    "TitleId": "332298530",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "c74a0100-9db3-4b09-b7a0-af7013ce7922",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "619521674": {
+    "TitleName": "Four Sided Fantasy",
+    "TitleId": "619521674",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "b1f60100-3acf-4ac6-a1c5-397b24ed268a",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "597672449": {
+    "TitleName": "Funk of Titans",
+    "TitleId": "597672449",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "7a060100-fa41-4581-8de2-229b239fc201",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "873668700": {
+    "TitleName": "Gnomes Garden",
+    "TitleId": "873668700",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "161e0100-dc26-4d4c-9878-368e3413205c",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "951744180": {
+    "ServiceConfigId": "3a170100-1e9b-4d3e-a49c-ac2a38ba76b4",
+    "FullySupported": true,
+    "Enabled": true,
+    "TitleId": "951744180",
+    "TitleName": "Gnomes Garden 2"
+  },
+  "388095533": {
+    "TitleName": "Gnomes Garden 3: The thief of castles",
+    "TitleId": "388095533",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "e13f0100-9e85-4941-87ab-255c1721de2d",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "76776365": {
+    "TitleName": "Gnomes Garden: New Home",
+    "TitleId": "76776365",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "2d230100-8381-45de-8c1e-7775049383ad",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "789671262": {
+    "TitleName": "GRIDD: Retroenhanced",
+    "TitleId": "789671262",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "a7f90100-187c-4ad5-8dac-c28c2f116d5e",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "147852436": {
+    "TitleName": "Hunter's Legacy",
+    "TitleId": "147852436",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "894a0100-4e9f-447c-b89e-3c8d08d00c94",
+    "FullySupported": false,
+    "Enabled": true,
+    "PartiallySupported": true
+  },
+  "562087692": {
+    "TitleName": "In Between",
+    "TitleId": "562087692",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "e3760100-94e7-452b-b385-81182180c70c",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "668950127": {
+    "TitleName": "Joe Dever’s Lone Wolf Console Edition",
+    "TitleId": "668950127",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "cdca0100-7550-470d-af05-f8b127df5e6f",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "1039363526": {
+    "TitleName": "Kona",
+    "TitleId": "1039363526",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "dd750100-c02f-4f62-b9f1-26ef3df36dc6",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "160191041": {
+    "TitleName": "Krinkle Krusher",
+    "TitleId": "160191041",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "60280100-c595-4cf6-9e6a-681b098c5241",
+    "FullySupported": true,
+    "Enabled": true
+  },
+  "256913032": {
+    "TitleName": "TEKKEN 7",
+    "TitleId": "256913032",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "bc670100-2465-4ca9-a3fb-a5dc0f502e88",
+    "FullySupported": false,
+    "Enabled": true
+  },
+  "1087781956": {
+    "TitleName": "Don Bradman Cricket",
+    "TitleId": "1087781956",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "8d1c0100-3354-4919-8238-a3f740d63c44",
+    "FullySupported": false,
+    "Enabled": true
+  },
+  "607497985": {
+    "TitleName": "Don Bradman Cricket 17",
+    "TitleId": "607497985",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "f0540100-61c1-421f-9c1f-a3e32435af01",
+    "FullySupported": false,
+    "Enabled": true
+  },
+  "1991083049": {
+    "TitleName": "2064: Read Only Memories",
+    "TitleId": "1991083049",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "d0700100-3a37-4e00-b99b-f66976ad8429",
+    "FullySupported": false,
+    "Enabled": true
+  },
+  "370169912": {
+    "TitleName": "Contrast",
+    "TitleId": "370169912",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "62c70100-ddf6-4a48-8aa0-aa0816105838",
+    "FullySupported": false,
+    "Enabled": true
+  },
+  "748750780": {
+    "TitleName": "In Space We Brawl: Full Arsenal Edition",
+    "TitleId": "748750780",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "a4270100-bd5c-4533-9deb-68082ca107bc",
+    "FullySupported": false,
+    "Enabled": true
+  },
+  "521255269": {
+    "TitleName": "Casey Powell Lacrosse 16",
+    "TitleId": "521255269",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "ffd50100-3106-4867-98ca-53bd1f11b965",
+    "FullySupported": false,
     "Enabled": true
   },
   "SupportedTitleIDs": [
@@ -10212,6 +11515,122 @@
     "1882598345",
     "2003514545",
     "2047813877",
-    "950753176"
+    "950753176",
+    "895890707",
+    "435779585",
+    "275132544",
+    "364252200",
+    "1808667646",
+    "768615691",
+    "693693640",
+    "498956148",
+    "37469967",
+    "1839786246",
+    "834721358",
+    "1198695408",
+    "942676443",
+    "470697695",
+    "405971334",
+    "585159237",
+    "730409919",
+    "1042639594",
+    "286091657",
+    "970068637",
+    "411985913",
+    "63299796",
+    "828303205",
+    "1024049731",
+    "830704210",
+    "495096790",
+    "1152151422",
+    "422207632",
+    "912254227",
+    "2138535394",
+    "818066257",
+    "1696049385",
+    "720702755",
+    "269700535",
+    "100764563",
+    "583749034",
+    "647656873",
+    "695383702",
+    "955486227",
+    "697063683",
+    "63111872",
+    "1693779821",
+    "138528408",
+    "854374790",
+    "1747918619",
+    "481098309",
+    "1743961068",
+    "775457902",
+    "25060965",
+    "951389707",
+    "1032556391",
+    "2773676",
+    "1520322998",
+    "1900811986",
+    "496978826",
+    "317243501",
+    "498017453",
+    "694833041",
+    "919003597",
+    "435507461",
+    "620831719",
+    "817971709",
+    "192105768",
+    "236834307",
+    "576433659",
+    "157756945",
+    "475230186",
+    "2014058847",
+    "568569887",
+    "2030752353",
+    "1008687929",
+    "1267471686",
+    "401382509",
+    "691691903",
+    "1640203944",
+    "1278934710",
+    "21478082",
+    "565197018",
+    "94678632",
+    "719645334",
+    "465277350",
+    "2143317425",
+    "918727784",
+    "178624005",
+    "1045880316",
+    "310521611",
+    "482947130",
+    "921016611",
+    "439107693",
+    "762175748",
+    "622616436",
+    "788891130",
+    "989689010",
+    "429288038",
+    "1036815571",
+    "515485260",
+    "332298530",
+    "619521674",
+    "597672449",
+    "873668700",
+    "951744180",
+    "388095533",
+    "76776365",
+    "789671262",
+    "147852436",
+    "562087692",
+    "668950127",
+    "1039363526",
+    "160191041",
+    "256913032",
+    "1087781956",
+    "607497985",
+    "1991083049",
+    "370169912",
+    "748750780",
+    "521255269"
   ]
 }

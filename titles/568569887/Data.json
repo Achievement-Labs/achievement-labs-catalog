@@ -1,0 +1,2557 @@
+{
+  "568569887": {
+    "TitleName": "Jump Stars",
+    "TitleId": "568569887",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "d56a0100-f742-4b69-82bc-059221e3b01f",
+    "FullySupported": true,
+    "Enabled": true,
+    "Achievements": {
+      "1": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":10000,\"TimesPunched\":0},\"measurements\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":10000,\"TimesPunched\":0}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":10000,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":10000,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":10000,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":10000,\"TotalTeamScore\":0},\"measurements\":{\"TeamScore\":0,\"NumJump\":10000,\"TotalTeamScore\":0}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":10000,\"TotalTeamScore\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":19},\"measurements\":{\"AchievementIndex\":19}}}"
+          }
+        }
+      },
+      "2": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":5000},\"measurements\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":5000}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":5000},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":5000},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":5000},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":15},\"measurements\":{\"AchievementIndex\":15}}}"
+          }
+        }
+      },
+      "3": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":50000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{\"AddedTeamScore\":50000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":50000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":50000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":50000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":50000},\"measurements\":{\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":50000}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":50000},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":21},\"measurements\":{\"AchievementIndex\":21}}}"
+          }
+        }
+      },
+      "4": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}},\"measurements\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":false,\"TimesPlayed\":0,\"WasAchievedExtraMaps\":true},\"measurements\":{\"WasAchieved\":false,\"TimesPlayed\":0,\"WasAchievedExtraMaps\":true}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":false,\"TimesPlayed\":0,\"WasAchievedExtraMaps\":true},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WasAchieved\":false,\"TimesPlayed\":0,\"WasAchievedExtraMaps\":true},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"WasAchieved\":false,\"TimesPlayed\":0,\"WasAchievedExtraMaps\":true},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":4,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":4}},\"measurements\":{\"f\":{\"WasAchieved\":4,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":0,\"TimesPlayed\":0,\"WasAchievedExtraMaps\":1},\"measurements\":{\"WasAchieved\":0,\"TimesPlayed\":0,\"WasAchievedExtraMaps\":1}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}},\"measurements\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":true,\"TimesPlayed\":9,\"WasAchievedExtraMaps\":true},\"measurements\":{\"WasAchieved\":true,\"TimesPlayed\":9,\"WasAchievedExtraMaps\":true}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":true,\"TimesPlayed\":9,\"WasAchievedExtraMaps\":true},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":13},\"measurements\":{\"AchievementIndex\":13}}}"
+          }
+        }
+      },
+      "5": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnDropEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"BarriersBroken\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"BarriersBroken\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnDropEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"BarriersBroken\":1000},\"measurements\":{\"TeamScore\":0,\"BarriersBroken\":1000}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnDropEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"BarriersBroken\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnDropEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"BarriersBroken\":1000},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnDropEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"BarriersBroken\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnDropEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"TeamScore\":0,\"BarriersBroken\":1000},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnDropEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"BarriersBroken\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnDropEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"TeamScore\":0,\"BarriersBroken\":1000},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":26},\"measurements\":{\"AchievementIndex\":26}}}"
+          }
+        }
+      },
+      "6": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":100000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{\"AddedTeamScore\":100000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":100000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":100000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":100000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":100000},\"measurements\":{\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":100000}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":100000},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":22},\"measurements\":{\"AchievementIndex\":22}}}"
+          }
+        }
+      },
+      "7": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"MaxGauntletPlayers\":2},\"measurements\":{\"TeamScore\":0,\"MaxGauntletPlayers\":2}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"MaxGauntletPlayers\":2},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"TeamScore\":0,\"MaxGauntletPlayers\":2},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"TeamScore\":0,\"MaxGauntletPlayers\":2},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":28},\"measurements\":{\"AchievementIndex\":28}}}"
+          }
+        }
+      },
+      "8": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":10000},\"measurements\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":10000}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":10000},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":10000},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":10000},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":16},\"measurements\":{\"AchievementIndex\":16}}}"
+          }
+        }
+      },
+      "9": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":1000,\"TimesPunched\":0},\"measurements\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":1000,\"TimesPunched\":0}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":1000,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":1000,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":1000,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":1000,\"TotalTeamScore\":0},\"measurements\":{\"TeamScore\":0,\"NumJump\":1000,\"TotalTeamScore\":0}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":1000,\"TotalTeamScore\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":17},\"measurements\":{\"AchievementIndex\":17}}}"
+          }
+        }
+      },
+      "10": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":1000000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{\"AddedTeamScore\":1000000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":1000000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":1000000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":1000000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":1000000},\"measurements\":{\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":1000000}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":1000000},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":24},\"measurements\":{\"AchievementIndex\":24}}}"
+          }
+        }
+      },
+      "11": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"MaxGauntletPlayers\":3},\"measurements\":{\"TeamScore\":0,\"MaxGauntletPlayers\":3}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"MaxGauntletPlayers\":3},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"TeamScore\":0,\"MaxGauntletPlayers\":3},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"TeamScore\":0,\"MaxGauntletPlayers\":3},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":29},\"measurements\":{\"AchievementIndex\":29}}}"
+          }
+        }
+      },
+      "12": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}},\"measurements\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":true,\"TimesPlayed\":1,\"WasAchievedExtraMaps\":false},\"measurements\":{\"WasAchieved\":true,\"TimesPlayed\":1,\"WasAchievedExtraMaps\":false}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":true,\"TimesPlayed\":1,\"WasAchievedExtraMaps\":false},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WasAchieved\":true,\"TimesPlayed\":1,\"WasAchievedExtraMaps\":false},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":7}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"WasAchieved\":true,\"TimesPlayed\":1,\"WasAchievedExtraMaps\":false},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayCustom"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":4,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":4}},\"measurements\":{\"f\":{\"WasAchieved\":4,\"TimesPlayed\":4,\"WasAchievedExtraMaps\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayCustom\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":1,\"TimesPlayed\":1,\"WasAchievedExtraMaps\":0},\"measurements\":{\"WasAchieved\":1,\"TimesPlayed\":1,\"WasAchievedExtraMaps\":0}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":12},\"measurements\":{\"AchievementIndex\":12}}}"
+          }
+        }
+      },
+      "13": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":250000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{\"AddedTeamScore\":250000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":250000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":250000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":250000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":250000},\"measurements\":{\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":250000}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":250000},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":23},\"measurements\":{\"AchievementIndex\":23}}}"
+          }
+        }
+      },
+      "14": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":3000,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":3000,\"TimesJumped\":0,\"TimesPunched\":0}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":3000,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":3000,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":3000,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000,\"NumJump\":0,\"TotalTeamScore\":0},\"measurements\":{\"TeamScore\":3000,\"NumJump\":0,\"TotalTeamScore\":0}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000,\"NumJump\":0,\"TotalTeamScore\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000,\"MaxGauntletPlayers\":0},\"measurements\":{\"TeamScore\":3000,\"MaxGauntletPlayers\":0}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000,\"MaxGauntletPlayers\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnCollectEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"PiesEatten\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"PiesEatten\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnCollectEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000,\"PiesEatten\":0},\"measurements\":{\"TeamScore\":3000,\"PiesEatten\":0}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnCollectEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"PiesEatten\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnCollectEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000,\"PiesEatten\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request11": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnCoolAidEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnCoolAidEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{\"TeamScore\":3000}}}"
+          }
+        },
+        "Request12": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnCoolAidEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnCoolAidEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{}}}"
+          }
+        },
+        "Request13": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnDropEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"BarriersBroken\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"BarriersBroken\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnDropEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000,\"BarriersBroken\":0},\"measurements\":{\"TeamScore\":3000,\"BarriersBroken\":0}}}"
+          }
+        },
+        "Request14": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnDropEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"BarriersBroken\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnDropEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000,\"BarriersBroken\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request15": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGatesEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGatesEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{\"TeamScore\":3000}}}"
+          }
+        },
+        "Request16": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGatesEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGatesEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{}}}"
+          }
+        },
+        "Request17": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnHopScotchEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnHopScotchEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{\"TeamScore\":3000}}}"
+          }
+        },
+        "Request18": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnHopScotchEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnHopScotchEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{}}}"
+          }
+        },
+        "Request19": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnPodiumEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnPodiumEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{\"TeamScore\":3000}}}"
+          }
+        },
+        "Request20": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnPodiumEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnPodiumEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{}}}"
+          }
+        },
+        "Request21": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnQuickDrawEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnQuickDrawEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{\"TeamScore\":3000}}}"
+          }
+        },
+        "Request22": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnQuickDrawEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnQuickDrawEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{}}}"
+          }
+        },
+        "Request23": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnStompEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnStompEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{\"TeamScore\":3000}}}"
+          }
+        },
+        "Request24": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnStompEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnStompEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{}}}"
+          }
+        },
+        "Request25": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnTNTEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnTNTEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{\"TeamScore\":3000}}}"
+          }
+        },
+        "Request26": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnTNTEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnTNTEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{}}}"
+          }
+        },
+        "Request27": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnUpEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnUpEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{\"TeamScore\":3000}}}"
+          }
+        },
+        "Request28": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnUpEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnUpEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":3000},\"measurements\":{}}}"
+          }
+        },
+        "Request29": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":27},\"measurements\":{\"AchievementIndex\":27}}}"
+          }
+        }
+      },
+      "15": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":1000},\"measurements\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":1000}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":1000},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":1000},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":1000},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":14},\"measurements\":{\"AchievementIndex\":14}}}"
+          }
+        }
+      },
+      "16": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":25000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{\"AddedTeamScore\":25000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":25000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":25000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":25000,\"MaxSingleTeamScore\":0,\"TimesJumped\":0,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":25000},\"measurements\":{\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":25000}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":0,\"TotalTeamScore\":25000},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":20},\"measurements\":{\"AchievementIndex\":20}}}"
+          }
+        }
+      },
+      "17": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnCollectEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"PiesEatten\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"PiesEatten\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnCollectEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"PiesEatten\":1000},\"measurements\":{\"TeamScore\":0,\"PiesEatten\":1000}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnCollectEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"PiesEatten\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnCollectEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"PiesEatten\":1000},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnCollectEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"PiesEatten\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnCollectEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"TeamScore\":0,\"PiesEatten\":1000},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnCollectEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"PiesEatten\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnCollectEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"TeamScore\":0,\"PiesEatten\":1000},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":25},\"measurements\":{\"AchievementIndex\":25}}}"
+          }
+        }
+      },
+      "18": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}},\"measurements\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":5000,\"TimesPunched\":0},\"measurements\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":5000,\"TimesPunched\":0}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":5000,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":5000,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnRoundEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AddedTeamScore\":4,\"MaxSingleTeamScore\":4,\"TimesJumped\":4,\"TimesPunched\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnRoundEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"AddedTeamScore\":0,\"MaxSingleTeamScore\":0,\"TimesJumped\":5000,\"TimesPunched\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":5000,\"TotalTeamScore\":0},\"measurements\":{\"TeamScore\":0,\"NumJump\":5000,\"TotalTeamScore\":0}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnGameEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"NumJump\":4,\"TotalTeamScore\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnGameEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"NumJump\":5000,\"TotalTeamScore\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":18},\"measurements\":{\"AchievementIndex\":18}}}"
+          }
+        }
+      },
+      "19": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayTournament"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4}},\"measurements\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayTournament\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":true,\"TimesPlayed\":1},\"measurements\":{\"WasAchieved\":true,\"TimesPlayed\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayTournament"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayTournament\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":true,\"TimesPlayed\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayTournament"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayTournament\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WasAchieved\":true,\"TimesPlayed\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayTournament"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesPlayed\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayTournament\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"WasAchieved\":true,\"TimesPlayed\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayTournament"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":4,\"TimesPlayed\":4}},\"measurements\":{\"f\":{\"WasAchieved\":4,\"TimesPlayed\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayTournament\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":1,\"TimesPlayed\":1},\"measurements\":{\"WasAchieved\":1,\"TimesPlayed\":1}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":11},\"measurements\":{\"AchievementIndex\":11}}}"
+          }
+        }
+      },
+      "20": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}},\"measurements\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"MaxGauntletPlayers\":4},\"measurements\":{\"TeamScore\":0,\"MaxGauntletPlayers\":4}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"TeamScore\":0,\"MaxGauntletPlayers\":4},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"TeamScore\":0,\"MaxGauntletPlayers\":4},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "OnAssaultEnd"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TeamScore\":4,\"MaxGauntletPlayers\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"OnAssaultEnd\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"{REPLACESESSIONGUID}\",\"TeamScore\":0,\"MaxGauntletPlayers\":4},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FourPlayerSession"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesDone\":4}},\"measurements\":{\"f\":{\"WasAchieved\":7,\"TimesDone\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FourPlayerSession\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":true,\"TimesDone\":4},\"measurements\":{\"WasAchieved\":true,\"TimesDone\":4}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FourPlayerSession"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WasAchieved\":7,\"TimesDone\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FourPlayerSession\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"WasAchieved\":true,\"TimesDone\":4},\"measurements\":{}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TempActivateAchiement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementIndex\":4}},\"measurements\":{\"f\":{\"AchievementIndex\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TempActivateAchiement\",\"serviceConfigId\":\"d56a0100-f742-4b69-82bc-059221e3b01f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"568569887\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"AchievementIndex\":30},\"measurements\":{\"AchievementIndex\":30}}}"
+          }
+        }
+      }
+    }
+  },
+  "SupportedTitleIDs": [
+    "568569887"
+  ]
+}
