@@ -4,8 +4,9 @@ from pathlib import Path
 
 
 TITLES = Path(__file__).resolve().parents[1] / "titles"
-# Series X|S was live-tested; the Xbox One edition has the same event layout.
-TITLE_IDS = ("1778348973", "972249091")
+# Series X|S uses IDs 1-77 (live-tested). The Xbox One edition (972249091) has its own
+# numbering, 1-80 without 50, 60 and 78, and must keep it.
+TITLE_IDS = ("1778348973",)
 
 # Live-tested: each event unlocks the Xbox ID it is keyed under.
 TESTED = {"1": "ACH01", "50": "ACH51", "60": "ACHH11", "68": "ACHR9",
@@ -35,6 +36,12 @@ class GtaOnlineSeriesIds(unittest.TestCase):
         for achievements in self.each():
             for n in range(1, 9):
                 self.assertEqual(event(achievements[str(69 + n)]), f"ACHGO{n}")
+
+    def test_xbox_one_keeps_its_own_numbering(self):
+        achievements = json.loads((TITLES / "972249091" / "Data.json").read_text(encoding="utf-8"))["972249091"]["Achievements"]
+        self.assertEqual(sorted(map(int, achievements)), [i for i in range(1, 81) if i not in (50, 60, 78)])
+        self.assertEqual(event(achievements["51"]), "ACH51")
+        self.assertEqual(event(achievements["79"]), "ACHGO7")
 
 
 if __name__ == "__main__":
