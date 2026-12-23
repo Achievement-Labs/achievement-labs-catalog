@@ -1,0 +1,733 @@
+{
+  "834721358": {
+    "TitleName": "PSYCHO-PASS: Mandatory Happiness",
+    "TitleId": "834721358",
+    "Devices": [
+      "XboxOne"
+    ],
+    "ServiceConfigId": "adbb0100-0a79-40bb-a256-101531c0d64e",
+    "FullySupported": true,
+    "Enabled": true,
+    "Achievements": {
+      "15": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":3,\"ID\":3,\"Id\":3,\"id\":3,\"No\":3,\"Num\":3,\"Number\":3,\"Index\":3,\"Kind\":3,\"Flag\":3,\"Progress\":3,\"EndingID\":3,\"EndingId\":3,\"EndingNo\":3,\"EndingNum\":3,\"EndingType\":3,\"EndID\":3,\"EndId\":3,\"EndNo\":3,\"EndType\":3,\"RouteID\":3,\"RouteId\":3,\"RouteNo\":3,\"RouteType\":3,\"ScenarioID\":3,\"ScenarioId\":3,\"ScenarioNo\":3,\"ScenarioType\":3,\"StoryID\":3,\"StoryId\":3,\"ChapterID\":3,\"ChapterId\":3,\"ChapterNo\":3,\"SectionID\":3,\"SectionId\":3,\"EpisodeID\":3,\"EpisodeId\":3,\"StageID\":3,\"StageId\":3,\"TrophyID\":3,\"TrophyId\":3,\"AchivementID\":3,\"AchievementID\":3,\"UnlockID\":3,\"FlagID\":3,\"FlagNo\":3,\"PageID\":3,\"CharaID\":3,\"CharacterID\":3,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":3},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "20": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":8,\"ID\":8,\"Id\":8,\"id\":8,\"No\":8,\"Num\":8,\"Number\":8,\"Index\":8,\"Kind\":8,\"Flag\":8,\"Progress\":8,\"EndingID\":8,\"EndingId\":8,\"EndingNo\":8,\"EndingNum\":8,\"EndingType\":8,\"EndID\":8,\"EndId\":8,\"EndNo\":8,\"EndType\":8,\"RouteID\":8,\"RouteId\":8,\"RouteNo\":8,\"RouteType\":8,\"ScenarioID\":8,\"ScenarioId\":8,\"ScenarioNo\":8,\"ScenarioType\":8,\"StoryID\":8,\"StoryId\":8,\"ChapterID\":8,\"ChapterId\":8,\"ChapterNo\":8,\"SectionID\":8,\"SectionId\":8,\"EpisodeID\":8,\"EpisodeId\":8,\"StageID\":8,\"StageId\":8,\"TrophyID\":8,\"TrophyId\":8,\"AchivementID\":8,\"AchievementID\":8,\"UnlockID\":8,\"FlagID\":8,\"FlagNo\":8,\"PageID\":8,\"CharaID\":8,\"CharacterID\":8,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":8},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "22": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "Point"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"Kind\":4,\"StageId\":4,\"Level\":4,\"AchievementId\":4,\"TrophyId\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Delta\":4,\"Increment\":4,\"Clear\":4,\"Unlocked\":4,\"Complete\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"NumPoint\":4,\"MiniGamePoint\":4,\"GamePoint\":4,\"GameScore\":4,\"Num\":4,\"Number\":4,\"Progress\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Delta\":4,\"Increment\":4,\"Clear\":4,\"Unlocked\":4,\"Complete\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"NumPoint\":4,\"MiniGamePoint\":4,\"GamePoint\":4,\"GameScore\":4,\"Num\":4,\"Number\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Point\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":0,\"ID\":0,\"Id\":0,\"Kind\":0,\"StageId\":0,\"Level\":0,\"AchievementId\":34,\"TrophyId\":34,\"Value\":100000,\"Count\":100000,\"Total\":100000,\"Amount\":100000,\"Delta\":100000,\"Increment\":100000,\"Clear\":100000,\"Unlocked\":100000,\"Complete\":100000,\"Point\":100000,\"Points\":100000,\"Score\":100000,\"GetPoint\":100000,\"AddPoint\":100000,\"PointCount\":100000,\"TotalPoint\":100000,\"NumPoint\":100000,\"MiniGamePoint\":100000,\"GamePoint\":100000,\"GameScore\":100000,\"Num\":100000,\"Number\":100000,\"Progress\":100000},\"measurements\":{\"Value\":100000,\"Count\":100000,\"Total\":100000,\"Amount\":100000,\"Delta\":100000,\"Increment\":100000,\"Clear\":100000,\"Unlocked\":100000,\"Complete\":100000,\"Point\":100000,\"Points\":100000,\"Score\":100000,\"GetPoint\":100000,\"AddPoint\":100000,\"PointCount\":100000,\"TotalPoint\":100000,\"NumPoint\":100000,\"MiniGamePoint\":100000,\"GamePoint\":100000,\"GameScore\":100000,\"Num\":100000,\"Number\":100000,\"Progress\":100000}}}"
+          }
+        }
+      },
+      "23": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "Collection"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"Kind\":4,\"ID\":4,\"Id\":4,\"ReleaseNum\":4}},\"measurements\":{\"f\":{\"ReleaseNum\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Collection\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":0,\"Kind\":0,\"ID\":0,\"Id\":0,\"ReleaseNum\":110},\"measurements\":{\"ReleaseNum\":110}}}"
+          }
+        }
+      },
+      "25": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":1,\"ID\":1,\"Id\":1,\"id\":1,\"No\":1,\"Num\":1,\"Number\":1,\"Index\":1,\"Kind\":1,\"Flag\":1,\"Progress\":1,\"EndingID\":1,\"EndingId\":1,\"EndingNo\":1,\"EndingNum\":1,\"EndingType\":1,\"EndID\":1,\"EndId\":1,\"EndNo\":1,\"EndType\":1,\"RouteID\":1,\"RouteId\":1,\"RouteNo\":1,\"RouteType\":1,\"ScenarioID\":1,\"ScenarioId\":1,\"ScenarioNo\":1,\"ScenarioType\":1,\"StoryID\":1,\"StoryId\":1,\"ChapterID\":1,\"ChapterId\":1,\"ChapterNo\":1,\"SectionID\":1,\"SectionId\":1,\"EpisodeID\":1,\"EpisodeId\":1,\"StageID\":1,\"StageId\":1,\"TrophyID\":1,\"TrophyId\":1,\"AchivementID\":1,\"AchievementID\":1,\"UnlockID\":1,\"FlagID\":1,\"FlagNo\":1,\"PageID\":1,\"CharaID\":1,\"CharacterID\":1,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":1},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "26": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":2,\"ID\":2,\"Id\":2,\"id\":2,\"No\":2,\"Num\":2,\"Number\":2,\"Index\":2,\"Kind\":2,\"Flag\":2,\"Progress\":2,\"EndingID\":2,\"EndingId\":2,\"EndingNo\":2,\"EndingNum\":2,\"EndingType\":2,\"EndID\":2,\"EndId\":2,\"EndNo\":2,\"EndType\":2,\"RouteID\":2,\"RouteId\":2,\"RouteNo\":2,\"RouteType\":2,\"ScenarioID\":2,\"ScenarioId\":2,\"ScenarioNo\":2,\"ScenarioType\":2,\"StoryID\":2,\"StoryId\":2,\"ChapterID\":2,\"ChapterId\":2,\"ChapterNo\":2,\"SectionID\":2,\"SectionId\":2,\"EpisodeID\":2,\"EpisodeId\":2,\"StageID\":2,\"StageId\":2,\"TrophyID\":2,\"TrophyId\":2,\"AchivementID\":2,\"AchievementID\":2,\"UnlockID\":2,\"FlagID\":2,\"FlagNo\":2,\"PageID\":2,\"CharaID\":2,\"CharacterID\":2,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":2},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "27": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":4},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "28": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":5,\"ID\":5,\"Id\":5,\"id\":5,\"No\":5,\"Num\":5,\"Number\":5,\"Index\":5,\"Kind\":5,\"Flag\":5,\"Progress\":5,\"EndingID\":5,\"EndingId\":5,\"EndingNo\":5,\"EndingNum\":5,\"EndingType\":5,\"EndID\":5,\"EndId\":5,\"EndNo\":5,\"EndType\":5,\"RouteID\":5,\"RouteId\":5,\"RouteNo\":5,\"RouteType\":5,\"ScenarioID\":5,\"ScenarioId\":5,\"ScenarioNo\":5,\"ScenarioType\":5,\"StoryID\":5,\"StoryId\":5,\"ChapterID\":5,\"ChapterId\":5,\"ChapterNo\":5,\"SectionID\":5,\"SectionId\":5,\"EpisodeID\":5,\"EpisodeId\":5,\"StageID\":5,\"StageId\":5,\"TrophyID\":5,\"TrophyId\":5,\"AchivementID\":5,\"AchievementID\":5,\"UnlockID\":5,\"FlagID\":5,\"FlagNo\":5,\"PageID\":5,\"CharaID\":5,\"CharacterID\":5,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":5},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "29": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":6,\"ID\":6,\"Id\":6,\"id\":6,\"No\":6,\"Num\":6,\"Number\":6,\"Index\":6,\"Kind\":6,\"Flag\":6,\"Progress\":6,\"EndingID\":6,\"EndingId\":6,\"EndingNo\":6,\"EndingNum\":6,\"EndingType\":6,\"EndID\":6,\"EndId\":6,\"EndNo\":6,\"EndType\":6,\"RouteID\":6,\"RouteId\":6,\"RouteNo\":6,\"RouteType\":6,\"ScenarioID\":6,\"ScenarioId\":6,\"ScenarioNo\":6,\"ScenarioType\":6,\"StoryID\":6,\"StoryId\":6,\"ChapterID\":6,\"ChapterId\":6,\"ChapterNo\":6,\"SectionID\":6,\"SectionId\":6,\"EpisodeID\":6,\"EpisodeId\":6,\"StageID\":6,\"StageId\":6,\"TrophyID\":6,\"TrophyId\":6,\"AchivementID\":6,\"AchievementID\":6,\"UnlockID\":6,\"FlagID\":6,\"FlagNo\":6,\"PageID\":6,\"CharaID\":6,\"CharacterID\":6,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":6},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "30": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":7,\"ID\":7,\"Id\":7,\"id\":7,\"No\":7,\"Num\":7,\"Number\":7,\"Index\":7,\"Kind\":7,\"Flag\":7,\"Progress\":7,\"EndingID\":7,\"EndingId\":7,\"EndingNo\":7,\"EndingNum\":7,\"EndingType\":7,\"EndID\":7,\"EndId\":7,\"EndNo\":7,\"EndType\":7,\"RouteID\":7,\"RouteId\":7,\"RouteNo\":7,\"RouteType\":7,\"ScenarioID\":7,\"ScenarioId\":7,\"ScenarioNo\":7,\"ScenarioType\":7,\"StoryID\":7,\"StoryId\":7,\"ChapterID\":7,\"ChapterId\":7,\"ChapterNo\":7,\"SectionID\":7,\"SectionId\":7,\"EpisodeID\":7,\"EpisodeId\":7,\"StageID\":7,\"StageId\":7,\"TrophyID\":7,\"TrophyId\":7,\"AchivementID\":7,\"AchievementID\":7,\"UnlockID\":7,\"FlagID\":7,\"FlagNo\":7,\"PageID\":7,\"CharaID\":7,\"CharacterID\":7,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":7},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "31": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":9,\"ID\":9,\"Id\":9,\"id\":9,\"No\":9,\"Num\":9,\"Number\":9,\"Index\":9,\"Kind\":9,\"Flag\":9,\"Progress\":9,\"EndingID\":9,\"EndingId\":9,\"EndingNo\":9,\"EndingNum\":9,\"EndingType\":9,\"EndID\":9,\"EndId\":9,\"EndNo\":9,\"EndType\":9,\"RouteID\":9,\"RouteId\":9,\"RouteNo\":9,\"RouteType\":9,\"ScenarioID\":9,\"ScenarioId\":9,\"ScenarioNo\":9,\"ScenarioType\":9,\"StoryID\":9,\"StoryId\":9,\"ChapterID\":9,\"ChapterId\":9,\"ChapterNo\":9,\"SectionID\":9,\"SectionId\":9,\"EpisodeID\":9,\"EpisodeId\":9,\"StageID\":9,\"StageId\":9,\"TrophyID\":9,\"TrophyId\":9,\"AchivementID\":9,\"AchievementID\":9,\"UnlockID\":9,\"FlagID\":9,\"FlagNo\":9,\"PageID\":9,\"CharaID\":9,\"CharacterID\":9,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":9},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "32": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":10,\"ID\":10,\"Id\":10,\"id\":10,\"No\":10,\"Num\":10,\"Number\":10,\"Index\":10,\"Kind\":10,\"Flag\":10,\"Progress\":10,\"EndingID\":10,\"EndingId\":10,\"EndingNo\":10,\"EndingNum\":10,\"EndingType\":10,\"EndID\":10,\"EndId\":10,\"EndNo\":10,\"EndType\":10,\"RouteID\":10,\"RouteId\":10,\"RouteNo\":10,\"RouteType\":10,\"ScenarioID\":10,\"ScenarioId\":10,\"ScenarioNo\":10,\"ScenarioType\":10,\"StoryID\":10,\"StoryId\":10,\"ChapterID\":10,\"ChapterId\":10,\"ChapterNo\":10,\"SectionID\":10,\"SectionId\":10,\"EpisodeID\":10,\"EpisodeId\":10,\"StageID\":10,\"StageId\":10,\"TrophyID\":10,\"TrophyId\":10,\"AchivementID\":10,\"AchievementID\":10,\"UnlockID\":10,\"FlagID\":10,\"FlagNo\":10,\"PageID\":10,\"CharaID\":10,\"CharacterID\":10,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":10},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "33": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":11,\"ID\":11,\"Id\":11,\"id\":11,\"No\":11,\"Num\":11,\"Number\":11,\"Index\":11,\"Kind\":11,\"Flag\":11,\"Progress\":11,\"EndingID\":11,\"EndingId\":11,\"EndingNo\":11,\"EndingNum\":11,\"EndingType\":11,\"EndID\":11,\"EndId\":11,\"EndNo\":11,\"EndType\":11,\"RouteID\":11,\"RouteId\":11,\"RouteNo\":11,\"RouteType\":11,\"ScenarioID\":11,\"ScenarioId\":11,\"ScenarioNo\":11,\"ScenarioType\":11,\"StoryID\":11,\"StoryId\":11,\"ChapterID\":11,\"ChapterId\":11,\"ChapterNo\":11,\"SectionID\":11,\"SectionId\":11,\"EpisodeID\":11,\"EpisodeId\":11,\"StageID\":11,\"StageId\":11,\"TrophyID\":11,\"TrophyId\":11,\"AchivementID\":11,\"AchievementID\":11,\"UnlockID\":11,\"FlagID\":11,\"FlagNo\":11,\"PageID\":11,\"CharaID\":11,\"CharacterID\":11,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":11},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "34": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":12,\"ID\":12,\"Id\":12,\"id\":12,\"No\":12,\"Num\":12,\"Number\":12,\"Index\":12,\"Kind\":12,\"Flag\":12,\"Progress\":12,\"EndingID\":12,\"EndingId\":12,\"EndingNo\":12,\"EndingNum\":12,\"EndingType\":12,\"EndID\":12,\"EndId\":12,\"EndNo\":12,\"EndType\":12,\"RouteID\":12,\"RouteId\":12,\"RouteNo\":12,\"RouteType\":12,\"ScenarioID\":12,\"ScenarioId\":12,\"ScenarioNo\":12,\"ScenarioType\":12,\"StoryID\":12,\"StoryId\":12,\"ChapterID\":12,\"ChapterId\":12,\"ChapterNo\":12,\"SectionID\":12,\"SectionId\":12,\"EpisodeID\":12,\"EpisodeId\":12,\"StageID\":12,\"StageId\":12,\"TrophyID\":12,\"TrophyId\":12,\"AchivementID\":12,\"AchievementID\":12,\"UnlockID\":12,\"FlagID\":12,\"FlagNo\":12,\"PageID\":12,\"CharaID\":12,\"CharacterID\":12,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":12},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "35": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":13,\"ID\":13,\"Id\":13,\"id\":13,\"No\":13,\"Num\":13,\"Number\":13,\"Index\":13,\"Kind\":13,\"Flag\":13,\"Progress\":13,\"EndingID\":13,\"EndingId\":13,\"EndingNo\":13,\"EndingNum\":13,\"EndingType\":13,\"EndID\":13,\"EndId\":13,\"EndNo\":13,\"EndType\":13,\"RouteID\":13,\"RouteId\":13,\"RouteNo\":13,\"RouteType\":13,\"ScenarioID\":13,\"ScenarioId\":13,\"ScenarioNo\":13,\"ScenarioType\":13,\"StoryID\":13,\"StoryId\":13,\"ChapterID\":13,\"ChapterId\":13,\"ChapterNo\":13,\"SectionID\":13,\"SectionId\":13,\"EpisodeID\":13,\"EpisodeId\":13,\"StageID\":13,\"StageId\":13,\"TrophyID\":13,\"TrophyId\":13,\"AchivementID\":13,\"AchievementID\":13,\"UnlockID\":13,\"FlagID\":13,\"FlagNo\":13,\"PageID\":13,\"CharaID\":13,\"CharacterID\":13,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":13},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "36": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":14,\"ID\":14,\"Id\":14,\"id\":14,\"No\":14,\"Num\":14,\"Number\":14,\"Index\":14,\"Kind\":14,\"Flag\":14,\"Progress\":14,\"EndingID\":14,\"EndingId\":14,\"EndingNo\":14,\"EndingNum\":14,\"EndingType\":14,\"EndID\":14,\"EndId\":14,\"EndNo\":14,\"EndType\":14,\"RouteID\":14,\"RouteId\":14,\"RouteNo\":14,\"RouteType\":14,\"ScenarioID\":14,\"ScenarioId\":14,\"ScenarioNo\":14,\"ScenarioType\":14,\"StoryID\":14,\"StoryId\":14,\"ChapterID\":14,\"ChapterId\":14,\"ChapterNo\":14,\"SectionID\":14,\"SectionId\":14,\"EpisodeID\":14,\"EpisodeId\":14,\"StageID\":14,\"StageId\":14,\"TrophyID\":14,\"TrophyId\":14,\"AchivementID\":14,\"AchievementID\":14,\"UnlockID\":14,\"FlagID\":14,\"FlagNo\":14,\"PageID\":14,\"CharaID\":14,\"CharacterID\":14,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":14},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "37": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":15,\"ID\":15,\"Id\":15,\"id\":15,\"No\":15,\"Num\":15,\"Number\":15,\"Index\":15,\"Kind\":15,\"Flag\":15,\"Progress\":15,\"EndingID\":15,\"EndingId\":15,\"EndingNo\":15,\"EndingNum\":15,\"EndingType\":15,\"EndID\":15,\"EndId\":15,\"EndNo\":15,\"EndType\":15,\"RouteID\":15,\"RouteId\":15,\"RouteNo\":15,\"RouteType\":15,\"ScenarioID\":15,\"ScenarioId\":15,\"ScenarioNo\":15,\"ScenarioType\":15,\"StoryID\":15,\"StoryId\":15,\"ChapterID\":15,\"ChapterId\":15,\"ChapterNo\":15,\"SectionID\":15,\"SectionId\":15,\"EpisodeID\":15,\"EpisodeId\":15,\"StageID\":15,\"StageId\":15,\"TrophyID\":15,\"TrophyId\":15,\"AchivementID\":15,\"AchievementID\":15,\"UnlockID\":15,\"FlagID\":15,\"FlagNo\":15,\"PageID\":15,\"CharaID\":15,\"CharacterID\":15,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":15},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "38": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":16,\"ID\":16,\"Id\":16,\"id\":16,\"No\":16,\"Num\":16,\"Number\":16,\"Index\":16,\"Kind\":16,\"Flag\":16,\"Progress\":16,\"EndingID\":16,\"EndingId\":16,\"EndingNo\":16,\"EndingNum\":16,\"EndingType\":16,\"EndID\":16,\"EndId\":16,\"EndNo\":16,\"EndType\":16,\"RouteID\":16,\"RouteId\":16,\"RouteNo\":16,\"RouteType\":16,\"ScenarioID\":16,\"ScenarioId\":16,\"ScenarioNo\":16,\"ScenarioType\":16,\"StoryID\":16,\"StoryId\":16,\"ChapterID\":16,\"ChapterId\":16,\"ChapterNo\":16,\"SectionID\":16,\"SectionId\":16,\"EpisodeID\":16,\"EpisodeId\":16,\"StageID\":16,\"StageId\":16,\"TrophyID\":16,\"TrophyId\":16,\"AchivementID\":16,\"AchievementID\":16,\"UnlockID\":16,\"FlagID\":16,\"FlagNo\":16,\"PageID\":16,\"CharaID\":16,\"CharacterID\":16,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":16},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "39": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":17,\"ID\":17,\"Id\":17,\"id\":17,\"No\":17,\"Num\":17,\"Number\":17,\"Index\":17,\"Kind\":17,\"Flag\":17,\"Progress\":17,\"EndingID\":17,\"EndingId\":17,\"EndingNo\":17,\"EndingNum\":17,\"EndingType\":17,\"EndID\":17,\"EndId\":17,\"EndNo\":17,\"EndType\":17,\"RouteID\":17,\"RouteId\":17,\"RouteNo\":17,\"RouteType\":17,\"ScenarioID\":17,\"ScenarioId\":17,\"ScenarioNo\":17,\"ScenarioType\":17,\"StoryID\":17,\"StoryId\":17,\"ChapterID\":17,\"ChapterId\":17,\"ChapterNo\":17,\"SectionID\":17,\"SectionId\":17,\"EpisodeID\":17,\"EpisodeId\":17,\"StageID\":17,\"StageId\":17,\"TrophyID\":17,\"TrophyId\":17,\"AchivementID\":17,\"AchievementID\":17,\"UnlockID\":17,\"FlagID\":17,\"FlagNo\":17,\"PageID\":17,\"CharaID\":17,\"CharacterID\":17,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":17},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "40": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":18,\"ID\":18,\"Id\":18,\"id\":18,\"No\":18,\"Num\":18,\"Number\":18,\"Index\":18,\"Kind\":18,\"Flag\":18,\"Progress\":18,\"EndingID\":18,\"EndingId\":18,\"EndingNo\":18,\"EndingNum\":18,\"EndingType\":18,\"EndID\":18,\"EndId\":18,\"EndNo\":18,\"EndType\":18,\"RouteID\":18,\"RouteId\":18,\"RouteNo\":18,\"RouteType\":18,\"ScenarioID\":18,\"ScenarioId\":18,\"ScenarioNo\":18,\"ScenarioType\":18,\"StoryID\":18,\"StoryId\":18,\"ChapterID\":18,\"ChapterId\":18,\"ChapterNo\":18,\"SectionID\":18,\"SectionId\":18,\"EpisodeID\":18,\"EpisodeId\":18,\"StageID\":18,\"StageId\":18,\"TrophyID\":18,\"TrophyId\":18,\"AchivementID\":18,\"AchievementID\":18,\"UnlockID\":18,\"FlagID\":18,\"FlagNo\":18,\"PageID\":18,\"CharaID\":18,\"CharacterID\":18,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":18},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "41": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":19,\"ID\":19,\"Id\":19,\"id\":19,\"No\":19,\"Num\":19,\"Number\":19,\"Index\":19,\"Kind\":19,\"Flag\":19,\"Progress\":19,\"EndingID\":19,\"EndingId\":19,\"EndingNo\":19,\"EndingNum\":19,\"EndingType\":19,\"EndID\":19,\"EndId\":19,\"EndNo\":19,\"EndType\":19,\"RouteID\":19,\"RouteId\":19,\"RouteNo\":19,\"RouteType\":19,\"ScenarioID\":19,\"ScenarioId\":19,\"ScenarioNo\":19,\"ScenarioType\":19,\"StoryID\":19,\"StoryId\":19,\"ChapterID\":19,\"ChapterId\":19,\"ChapterNo\":19,\"SectionID\":19,\"SectionId\":19,\"EpisodeID\":19,\"EpisodeId\":19,\"StageID\":19,\"StageId\":19,\"TrophyID\":19,\"TrophyId\":19,\"AchivementID\":19,\"AchievementID\":19,\"UnlockID\":19,\"FlagID\":19,\"FlagNo\":19,\"PageID\":19,\"CharaID\":19,\"CharacterID\":19,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":19},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "42": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":20,\"ID\":20,\"Id\":20,\"id\":20,\"No\":20,\"Num\":20,\"Number\":20,\"Index\":20,\"Kind\":20,\"Flag\":20,\"Progress\":20,\"EndingID\":20,\"EndingId\":20,\"EndingNo\":20,\"EndingNum\":20,\"EndingType\":20,\"EndID\":20,\"EndId\":20,\"EndNo\":20,\"EndType\":20,\"RouteID\":20,\"RouteId\":20,\"RouteNo\":20,\"RouteType\":20,\"ScenarioID\":20,\"ScenarioId\":20,\"ScenarioNo\":20,\"ScenarioType\":20,\"StoryID\":20,\"StoryId\":20,\"ChapterID\":20,\"ChapterId\":20,\"ChapterNo\":20,\"SectionID\":20,\"SectionId\":20,\"EpisodeID\":20,\"EpisodeId\":20,\"StageID\":20,\"StageId\":20,\"TrophyID\":20,\"TrophyId\":20,\"AchivementID\":20,\"AchievementID\":20,\"UnlockID\":20,\"FlagID\":20,\"FlagNo\":20,\"PageID\":20,\"CharaID\":20,\"CharacterID\":20,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":20},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "43": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":21,\"ID\":21,\"Id\":21,\"id\":21,\"No\":21,\"Num\":21,\"Number\":21,\"Index\":21,\"Kind\":21,\"Flag\":21,\"Progress\":21,\"EndingID\":21,\"EndingId\":21,\"EndingNo\":21,\"EndingNum\":21,\"EndingType\":21,\"EndID\":21,\"EndId\":21,\"EndNo\":21,\"EndType\":21,\"RouteID\":21,\"RouteId\":21,\"RouteNo\":21,\"RouteType\":21,\"ScenarioID\":21,\"ScenarioId\":21,\"ScenarioNo\":21,\"ScenarioType\":21,\"StoryID\":21,\"StoryId\":21,\"ChapterID\":21,\"ChapterId\":21,\"ChapterNo\":21,\"SectionID\":21,\"SectionId\":21,\"EpisodeID\":21,\"EpisodeId\":21,\"StageID\":21,\"StageId\":21,\"TrophyID\":21,\"TrophyId\":21,\"AchivementID\":21,\"AchievementID\":21,\"UnlockID\":21,\"FlagID\":21,\"FlagNo\":21,\"PageID\":21,\"CharaID\":21,\"CharacterID\":21,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":21},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "44": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":22,\"ID\":22,\"Id\":22,\"id\":22,\"No\":22,\"Num\":22,\"Number\":22,\"Index\":22,\"Kind\":22,\"Flag\":22,\"Progress\":22,\"EndingID\":22,\"EndingId\":22,\"EndingNo\":22,\"EndingNum\":22,\"EndingType\":22,\"EndID\":22,\"EndId\":22,\"EndNo\":22,\"EndType\":22,\"RouteID\":22,\"RouteId\":22,\"RouteNo\":22,\"RouteType\":22,\"ScenarioID\":22,\"ScenarioId\":22,\"ScenarioNo\":22,\"ScenarioType\":22,\"StoryID\":22,\"StoryId\":22,\"ChapterID\":22,\"ChapterId\":22,\"ChapterNo\":22,\"SectionID\":22,\"SectionId\":22,\"EpisodeID\":22,\"EpisodeId\":22,\"StageID\":22,\"StageId\":22,\"TrophyID\":22,\"TrophyId\":22,\"AchivementID\":22,\"AchievementID\":22,\"UnlockID\":22,\"FlagID\":22,\"FlagNo\":22,\"PageID\":22,\"CharaID\":22,\"CharacterID\":22,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":22},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "45": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":23,\"ID\":23,\"Id\":23,\"id\":23,\"No\":23,\"Num\":23,\"Number\":23,\"Index\":23,\"Kind\":23,\"Flag\":23,\"Progress\":23,\"EndingID\":23,\"EndingId\":23,\"EndingNo\":23,\"EndingNum\":23,\"EndingType\":23,\"EndID\":23,\"EndId\":23,\"EndNo\":23,\"EndType\":23,\"RouteID\":23,\"RouteId\":23,\"RouteNo\":23,\"RouteType\":23,\"ScenarioID\":23,\"ScenarioId\":23,\"ScenarioNo\":23,\"ScenarioType\":23,\"StoryID\":23,\"StoryId\":23,\"ChapterID\":23,\"ChapterId\":23,\"ChapterNo\":23,\"SectionID\":23,\"SectionId\":23,\"EpisodeID\":23,\"EpisodeId\":23,\"StageID\":23,\"StageId\":23,\"TrophyID\":23,\"TrophyId\":23,\"AchivementID\":23,\"AchievementID\":23,\"UnlockID\":23,\"FlagID\":23,\"FlagNo\":23,\"PageID\":23,\"CharaID\":23,\"CharacterID\":23,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":23},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "46": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":24,\"ID\":24,\"Id\":24,\"id\":24,\"No\":24,\"Num\":24,\"Number\":24,\"Index\":24,\"Kind\":24,\"Flag\":24,\"Progress\":24,\"EndingID\":24,\"EndingId\":24,\"EndingNo\":24,\"EndingNum\":24,\"EndingType\":24,\"EndID\":24,\"EndId\":24,\"EndNo\":24,\"EndType\":24,\"RouteID\":24,\"RouteId\":24,\"RouteNo\":24,\"RouteType\":24,\"ScenarioID\":24,\"ScenarioId\":24,\"ScenarioNo\":24,\"ScenarioType\":24,\"StoryID\":24,\"StoryId\":24,\"ChapterID\":24,\"ChapterId\":24,\"ChapterNo\":24,\"SectionID\":24,\"SectionId\":24,\"EpisodeID\":24,\"EpisodeId\":24,\"StageID\":24,\"StageId\":24,\"TrophyID\":24,\"TrophyId\":24,\"AchivementID\":24,\"AchievementID\":24,\"UnlockID\":24,\"FlagID\":24,\"FlagNo\":24,\"PageID\":24,\"CharaID\":24,\"CharacterID\":24,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":24},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "47": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":25,\"ID\":25,\"Id\":25,\"id\":25,\"No\":25,\"Num\":25,\"Number\":25,\"Index\":25,\"Kind\":25,\"Flag\":25,\"Progress\":25,\"EndingID\":25,\"EndingId\":25,\"EndingNo\":25,\"EndingNum\":25,\"EndingType\":25,\"EndID\":25,\"EndId\":25,\"EndNo\":25,\"EndType\":25,\"RouteID\":25,\"RouteId\":25,\"RouteNo\":25,\"RouteType\":25,\"ScenarioID\":25,\"ScenarioId\":25,\"ScenarioNo\":25,\"ScenarioType\":25,\"StoryID\":25,\"StoryId\":25,\"ChapterID\":25,\"ChapterId\":25,\"ChapterNo\":25,\"SectionID\":25,\"SectionId\":25,\"EpisodeID\":25,\"EpisodeId\":25,\"StageID\":25,\"StageId\":25,\"TrophyID\":25,\"TrophyId\":25,\"AchivementID\":25,\"AchievementID\":25,\"UnlockID\":25,\"FlagID\":25,\"FlagNo\":25,\"PageID\":25,\"CharaID\":25,\"CharacterID\":25,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":25},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "48": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":26,\"ID\":26,\"Id\":26,\"id\":26,\"No\":26,\"Num\":26,\"Number\":26,\"Index\":26,\"Kind\":26,\"Flag\":26,\"Progress\":26,\"EndingID\":26,\"EndingId\":26,\"EndingNo\":26,\"EndingNum\":26,\"EndingType\":26,\"EndID\":26,\"EndId\":26,\"EndNo\":26,\"EndType\":26,\"RouteID\":26,\"RouteId\":26,\"RouteNo\":26,\"RouteType\":26,\"ScenarioID\":26,\"ScenarioId\":26,\"ScenarioNo\":26,\"ScenarioType\":26,\"StoryID\":26,\"StoryId\":26,\"ChapterID\":26,\"ChapterId\":26,\"ChapterNo\":26,\"SectionID\":26,\"SectionId\":26,\"EpisodeID\":26,\"EpisodeId\":26,\"StageID\":26,\"StageId\":26,\"TrophyID\":26,\"TrophyId\":26,\"AchivementID\":26,\"AchievementID\":26,\"UnlockID\":26,\"FlagID\":26,\"FlagNo\":26,\"PageID\":26,\"CharaID\":26,\"CharacterID\":26,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":26},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "49": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":27,\"ID\":27,\"Id\":27,\"id\":27,\"No\":27,\"Num\":27,\"Number\":27,\"Index\":27,\"Kind\":27,\"Flag\":27,\"Progress\":27,\"EndingID\":27,\"EndingId\":27,\"EndingNo\":27,\"EndingNum\":27,\"EndingType\":27,\"EndID\":27,\"EndId\":27,\"EndNo\":27,\"EndType\":27,\"RouteID\":27,\"RouteId\":27,\"RouteNo\":27,\"RouteType\":27,\"ScenarioID\":27,\"ScenarioId\":27,\"ScenarioNo\":27,\"ScenarioType\":27,\"StoryID\":27,\"StoryId\":27,\"ChapterID\":27,\"ChapterId\":27,\"ChapterNo\":27,\"SectionID\":27,\"SectionId\":27,\"EpisodeID\":27,\"EpisodeId\":27,\"StageID\":27,\"StageId\":27,\"TrophyID\":27,\"TrophyId\":27,\"AchivementID\":27,\"AchievementID\":27,\"UnlockID\":27,\"FlagID\":27,\"FlagNo\":27,\"PageID\":27,\"CharaID\":27,\"CharacterID\":27,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":27},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "50": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":28,\"ID\":28,\"Id\":28,\"id\":28,\"No\":28,\"Num\":28,\"Number\":28,\"Index\":28,\"Kind\":28,\"Flag\":28,\"Progress\":28,\"EndingID\":28,\"EndingId\":28,\"EndingNo\":28,\"EndingNum\":28,\"EndingType\":28,\"EndID\":28,\"EndId\":28,\"EndNo\":28,\"EndType\":28,\"RouteID\":28,\"RouteId\":28,\"RouteNo\":28,\"RouteType\":28,\"ScenarioID\":28,\"ScenarioId\":28,\"ScenarioNo\":28,\"ScenarioType\":28,\"StoryID\":28,\"StoryId\":28,\"ChapterID\":28,\"ChapterId\":28,\"ChapterNo\":28,\"SectionID\":28,\"SectionId\":28,\"EpisodeID\":28,\"EpisodeId\":28,\"StageID\":28,\"StageId\":28,\"TrophyID\":28,\"TrophyId\":28,\"AchivementID\":28,\"AchievementID\":28,\"UnlockID\":28,\"FlagID\":28,\"FlagNo\":28,\"PageID\":28,\"CharaID\":28,\"CharacterID\":28,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":28},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "51": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":29,\"ID\":29,\"Id\":29,\"id\":29,\"No\":29,\"Num\":29,\"Number\":29,\"Index\":29,\"Kind\":29,\"Flag\":29,\"Progress\":29,\"EndingID\":29,\"EndingId\":29,\"EndingNo\":29,\"EndingNum\":29,\"EndingType\":29,\"EndID\":29,\"EndId\":29,\"EndNo\":29,\"EndType\":29,\"RouteID\":29,\"RouteId\":29,\"RouteNo\":29,\"RouteType\":29,\"ScenarioID\":29,\"ScenarioId\":29,\"ScenarioNo\":29,\"ScenarioType\":29,\"StoryID\":29,\"StoryId\":29,\"ChapterID\":29,\"ChapterId\":29,\"ChapterNo\":29,\"SectionID\":29,\"SectionId\":29,\"EpisodeID\":29,\"EpisodeId\":29,\"StageID\":29,\"StageId\":29,\"TrophyID\":29,\"TrophyId\":29,\"AchivementID\":29,\"AchievementID\":29,\"UnlockID\":29,\"FlagID\":29,\"FlagNo\":29,\"PageID\":29,\"CharaID\":29,\"CharacterID\":29,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":29},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "52": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":30,\"ID\":30,\"Id\":30,\"id\":30,\"No\":30,\"Num\":30,\"Number\":30,\"Index\":30,\"Kind\":30,\"Flag\":30,\"Progress\":30,\"EndingID\":30,\"EndingId\":30,\"EndingNo\":30,\"EndingNum\":30,\"EndingType\":30,\"EndID\":30,\"EndId\":30,\"EndNo\":30,\"EndType\":30,\"RouteID\":30,\"RouteId\":30,\"RouteNo\":30,\"RouteType\":30,\"ScenarioID\":30,\"ScenarioId\":30,\"ScenarioNo\":30,\"ScenarioType\":30,\"StoryID\":30,\"StoryId\":30,\"ChapterID\":30,\"ChapterId\":30,\"ChapterNo\":30,\"SectionID\":30,\"SectionId\":30,\"EpisodeID\":30,\"EpisodeId\":30,\"StageID\":30,\"StageId\":30,\"TrophyID\":30,\"TrophyId\":30,\"AchivementID\":30,\"AchievementID\":30,\"UnlockID\":30,\"FlagID\":30,\"FlagNo\":30,\"PageID\":30,\"CharaID\":30,\"CharacterID\":30,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":30},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "53": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "Collection"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"Kind\":4,\"ID\":4,\"Id\":4,\"ReleaseNum\":4}},\"measurements\":{\"f\":{\"ReleaseNum\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Collection\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":3,\"Kind\":3,\"ID\":3,\"Id\":3,\"ReleaseNum\":82},\"measurements\":{\"ReleaseNum\":82}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "Collection"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"Kind\":4,\"ID\":4,\"Id\":4,\"ReleaseNum\":4}},\"measurements\":{\"f\":{\"ReleaseNum\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Collection\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":4,\"Kind\":4,\"ID\":4,\"Id\":4,\"ReleaseNum\":82},\"measurements\":{\"ReleaseNum\":82}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "Collection"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"Kind\":4,\"ID\":4,\"Id\":4,\"ReleaseNum\":4}},\"measurements\":{\"f\":{\"ReleaseNum\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Collection\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":5,\"Kind\":5,\"ID\":5,\"Id\":5,\"ReleaseNum\":82},\"measurements\":{\"ReleaseNum\":82}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ChapterRead"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"ID\":4,\"Id\":4,\"id\":4,\"No\":4,\"Num\":4,\"Number\":4,\"Index\":4,\"Kind\":4,\"Flag\":4,\"Progress\":4,\"EndingID\":4,\"EndingId\":4,\"EndingNo\":4,\"EndingNum\":4,\"EndingType\":4,\"EndID\":4,\"EndId\":4,\"EndNo\":4,\"EndType\":4,\"RouteID\":4,\"RouteId\":4,\"RouteNo\":4,\"RouteType\":4,\"ScenarioID\":4,\"ScenarioId\":4,\"ScenarioNo\":4,\"ScenarioType\":4,\"StoryID\":4,\"StoryId\":4,\"ChapterID\":4,\"ChapterId\":4,\"ChapterNo\":4,\"SectionID\":4,\"SectionId\":4,\"EpisodeID\":4,\"EpisodeId\":4,\"StageID\":4,\"StageId\":4,\"TrophyID\":4,\"TrophyId\":4,\"AchivementID\":4,\"AchievementID\":4,\"UnlockID\":4,\"FlagID\":4,\"FlagNo\":4,\"PageID\":4,\"CharaID\":4,\"CharacterID\":4,\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4,\"ChapterRead\":4}},\"measurements\":{\"f\":{\"Value\":4,\"Count\":4,\"Total\":4,\"Amount\":4,\"Clear\":4,\"Complete\":4,\"Unlocked\":4,\"Point\":4,\"Points\":4,\"Score\":4,\"GetPoint\":4,\"AddPoint\":4,\"PointCount\":4,\"TotalPoint\":4,\"Read\":4,\"Reach\":4,\"Get\":4,\"Open\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ChapterRead\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":18,\"ID\":18,\"Id\":18,\"id\":18,\"No\":18,\"Num\":18,\"Number\":18,\"Index\":18,\"Kind\":18,\"Flag\":18,\"Progress\":18,\"EndingID\":18,\"EndingId\":18,\"EndingNo\":18,\"EndingNum\":18,\"EndingType\":18,\"EndID\":18,\"EndId\":18,\"EndNo\":18,\"EndType\":18,\"RouteID\":18,\"RouteId\":18,\"RouteNo\":18,\"RouteType\":18,\"ScenarioID\":18,\"ScenarioId\":18,\"ScenarioNo\":18,\"ScenarioType\":18,\"StoryID\":18,\"StoryId\":18,\"ChapterID\":18,\"ChapterId\":18,\"ChapterNo\":18,\"SectionID\":18,\"SectionId\":18,\"EpisodeID\":18,\"EpisodeId\":18,\"StageID\":18,\"StageId\":18,\"TrophyID\":18,\"TrophyId\":18,\"AchivementID\":18,\"AchievementID\":18,\"UnlockID\":18,\"FlagID\":18,\"FlagNo\":18,\"PageID\":18,\"CharaID\":18,\"CharacterID\":18,\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1,\"ChapterRead\":18},\"measurements\":{\"Value\":1,\"Count\":1,\"Total\":1,\"Amount\":1,\"Clear\":1,\"Complete\":1,\"Unlocked\":1,\"Point\":1,\"Points\":1,\"Score\":1,\"GetPoint\":1,\"AddPoint\":1,\"PointCount\":1,\"TotalPoint\":1,\"Read\":1,\"Reach\":1,\"Get\":1,\"Open\":1}}}"
+          }
+        }
+      },
+      "54": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "Collection"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"Kind\":4,\"ID\":4,\"Id\":4,\"ReleaseNum\":4}},\"measurements\":{\"f\":{\"ReleaseNum\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Collection\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":2,\"Kind\":2,\"ID\":2,\"Id\":2,\"ReleaseNum\":77},\"measurements\":{\"ReleaseNum\":77}}}"
+          }
+        }
+      },
+      "55": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "Collection"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Type\":4,\"Kind\":4,\"ID\":4,\"Id\":4,\"ReleaseNum\":4}},\"measurements\":{\"f\":{\"ReleaseNum\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Collection\",\"serviceConfigId\":\"adbb0100-0a79-40bb-a256-101531c0d64e\",\"playerSessionId\":\"REPLACESESSIONGUID\",\"titleId\":834721358,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Type\":1,\"Kind\":1,\"ID\":1,\"Id\":1,\"ReleaseNum\":48},\"measurements\":{\"ReleaseNum\":48}}}"
+          }
+        }
+      }
+    }
+  },
+  "SupportedTitleIDs": [
+    "834721358"
+  ]
+}

@@ -1,0 +1,968 @@
+{
+  "411985913": {
+    "TitleName": "AFL Evolution",
+    "TitleId": "411985913",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "01730100-d249-4091-bd45-5fb5188e67f9",
+    "FullySupported": true,
+    "Enabled": true,
+    "Achievements": {
+      "39": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":0,\"AchievementID\":0,\"Achievement\":0,\"Id\":0,\"ID\":0,\"AchievementIndex\":0,\"AchievementNumber\":0,\"AchievementIdentifier\":0,\"Index\":0,\"TrophyId\":0,\"UnlockId\":0,\"StatId\":0,\"AchievementEnum\":0,\"AchievementType\":0,\"achievementId\":0,\"achievement_id\":0,\"id\":0,\"AchievementName\":\"ACH_DRAW_MATCH\",\"AchievementKey\":\"ACH_DRAW_MATCH\",\"AchievementApiName\":\"ACH_DRAW_MATCH\",\"Name\":\"ACH_DRAW_MATCH\",\"Identifier\":\"ACH_DRAW_MATCH\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "40": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":1,\"AchievementID\":1,\"Achievement\":1,\"Id\":1,\"ID\":1,\"AchievementIndex\":1,\"AchievementNumber\":1,\"AchievementIdentifier\":1,\"Index\":1,\"TrophyId\":1,\"UnlockId\":1,\"StatId\":1,\"AchievementEnum\":1,\"AchievementType\":1,\"achievementId\":1,\"achievement_id\":1,\"id\":1,\"AchievementName\":\"ACH_COME_FROM_BEHIND_N_POINTS\",\"AchievementKey\":\"ACH_COME_FROM_BEHIND_N_POINTS\",\"AchievementApiName\":\"ACH_COME_FROM_BEHIND_N_POINTS\",\"Name\":\"ACH_COME_FROM_BEHIND_N_POINTS\",\"Identifier\":\"ACH_COME_FROM_BEHIND_N_POINTS\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "41": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":2,\"AchievementID\":2,\"Achievement\":2,\"Id\":2,\"ID\":2,\"AchievementIndex\":2,\"AchievementNumber\":2,\"AchievementIdentifier\":2,\"Index\":2,\"TrophyId\":2,\"UnlockId\":2,\"StatId\":2,\"AchievementEnum\":2,\"AchievementType\":2,\"achievementId\":2,\"achievement_id\":2,\"id\":2,\"AchievementName\":\"ACH_N_DISPOSALS_WITH_PLAYER\",\"AchievementKey\":\"ACH_N_DISPOSALS_WITH_PLAYER\",\"AchievementApiName\":\"ACH_N_DISPOSALS_WITH_PLAYER\",\"Name\":\"ACH_N_DISPOSALS_WITH_PLAYER\",\"Identifier\":\"ACH_N_DISPOSALS_WITH_PLAYER\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "42": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":3,\"AchievementID\":3,\"Achievement\":3,\"Id\":3,\"ID\":3,\"AchievementIndex\":3,\"AchievementNumber\":3,\"AchievementIdentifier\":3,\"Index\":3,\"TrophyId\":3,\"UnlockId\":3,\"StatId\":3,\"AchievementEnum\":3,\"AchievementType\":3,\"achievementId\":3,\"achievement_id\":3,\"id\":3,\"AchievementName\":\"ACH_N_GOAL_SCORERS\",\"AchievementKey\":\"ACH_N_GOAL_SCORERS\",\"AchievementApiName\":\"ACH_N_GOAL_SCORERS\",\"Name\":\"ACH_N_GOAL_SCORERS\",\"Identifier\":\"ACH_N_GOAL_SCORERS\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "43": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"AchievementName\":\"ACH_WIN_AFTER_SIREN\",\"AchievementKey\":\"ACH_WIN_AFTER_SIREN\",\"AchievementApiName\":\"ACH_WIN_AFTER_SIREN\",\"Name\":\"ACH_WIN_AFTER_SIREN\",\"Identifier\":\"ACH_WIN_AFTER_SIREN\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "44": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":5,\"AchievementID\":5,\"Achievement\":5,\"Id\":5,\"ID\":5,\"AchievementIndex\":5,\"AchievementNumber\":5,\"AchievementIdentifier\":5,\"Index\":5,\"TrophyId\":5,\"UnlockId\":5,\"StatId\":5,\"AchievementEnum\":5,\"AchievementType\":5,\"achievementId\":5,\"achievement_id\":5,\"id\":5,\"AchievementName\":\"ACH_OUT_ON_THE_FULL\",\"AchievementKey\":\"ACH_OUT_ON_THE_FULL\",\"AchievementApiName\":\"ACH_OUT_ON_THE_FULL\",\"Name\":\"ACH_OUT_ON_THE_FULL\",\"Identifier\":\"ACH_OUT_ON_THE_FULL\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "45": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":6,\"AchievementID\":6,\"Achievement\":6,\"Id\":6,\"ID\":6,\"AchievementIndex\":6,\"AchievementNumber\":6,\"AchievementIdentifier\":6,\"Index\":6,\"TrophyId\":6,\"UnlockId\":6,\"StatId\":6,\"AchievementEnum\":6,\"AchievementType\":6,\"achievementId\":6,\"achievement_id\":6,\"id\":6,\"AchievementName\":\"ACH_N_TACKLES_IN_MATCH\",\"AchievementKey\":\"ACH_N_TACKLES_IN_MATCH\",\"AchievementApiName\":\"ACH_N_TACKLES_IN_MATCH\",\"Name\":\"ACH_N_TACKLES_IN_MATCH\",\"Identifier\":\"ACH_N_TACKLES_IN_MATCH\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "46": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":7,\"AchievementID\":7,\"Achievement\":7,\"Id\":7,\"ID\":7,\"AchievementIndex\":7,\"AchievementNumber\":7,\"AchievementIdentifier\":7,\"Index\":7,\"TrophyId\":7,\"UnlockId\":7,\"StatId\":7,\"AchievementEnum\":7,\"AchievementType\":7,\"achievementId\":7,\"achievement_id\":7,\"id\":7,\"AchievementName\":\"ACH_TAKE_SPECKIE\",\"AchievementKey\":\"ACH_TAKE_SPECKIE\",\"AchievementApiName\":\"ACH_TAKE_SPECKIE\",\"Name\":\"ACH_TAKE_SPECKIE\",\"Identifier\":\"ACH_TAKE_SPECKIE\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "47": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":8,\"AchievementID\":8,\"Achievement\":8,\"Id\":8,\"ID\":8,\"AchievementIndex\":8,\"AchievementNumber\":8,\"AchievementIdentifier\":8,\"Index\":8,\"TrophyId\":8,\"UnlockId\":8,\"StatId\":8,\"AchievementEnum\":8,\"AchievementType\":8,\"achievementId\":8,\"achievement_id\":8,\"id\":8,\"AchievementName\":\"ACH_TORPEDO_GOAL\",\"AchievementKey\":\"ACH_TORPEDO_GOAL\",\"AchievementApiName\":\"ACH_TORPEDO_GOAL\",\"Name\":\"ACH_TORPEDO_GOAL\",\"Identifier\":\"ACH_TORPEDO_GOAL\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "48": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":9,\"AchievementID\":9,\"Achievement\":9,\"Id\":9,\"ID\":9,\"AchievementIndex\":9,\"AchievementNumber\":9,\"AchievementIdentifier\":9,\"Index\":9,\"TrophyId\":9,\"UnlockId\":9,\"StatId\":9,\"AchievementEnum\":9,\"AchievementType\":9,\"achievementId\":9,\"achievement_id\":9,\"id\":9,\"AchievementName\":\"ACH_N_GOALS_WITH_PLAYER\",\"AchievementKey\":\"ACH_N_GOALS_WITH_PLAYER\",\"AchievementApiName\":\"ACH_N_GOALS_WITH_PLAYER\",\"Name\":\"ACH_N_GOALS_WITH_PLAYER\",\"Identifier\":\"ACH_N_GOALS_WITH_PLAYER\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "49": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":10,\"AchievementID\":10,\"Achievement\":10,\"Id\":10,\"ID\":10,\"AchievementIndex\":10,\"AchievementNumber\":10,\"AchievementIdentifier\":10,\"Index\":10,\"TrophyId\":10,\"UnlockId\":10,\"StatId\":10,\"AchievementEnum\":10,\"AchievementType\":10,\"achievementId\":10,\"achievement_id\":10,\"id\":10,\"AchievementName\":\"ACH_HIT_POST\",\"AchievementKey\":\"ACH_HIT_POST\",\"AchievementApiName\":\"ACH_HIT_POST\",\"Name\":\"ACH_HIT_POST\",\"Identifier\":\"ACH_HIT_POST\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "50": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":11,\"AchievementID\":11,\"Achievement\":11,\"Id\":11,\"ID\":11,\"AchievementIndex\":11,\"AchievementNumber\":11,\"AchievementIdentifier\":11,\"Index\":11,\"TrophyId\":11,\"UnlockId\":11,\"StatId\":11,\"AchievementEnum\":11,\"AchievementType\":11,\"achievementId\":11,\"achievement_id\":11,\"id\":11,\"AchievementName\":\"ACH_GRUBBER_GOAL\",\"AchievementKey\":\"ACH_GRUBBER_GOAL\",\"AchievementApiName\":\"ACH_GRUBBER_GOAL\",\"Name\":\"ACH_GRUBBER_GOAL\",\"Identifier\":\"ACH_GRUBBER_GOAL\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "51": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":12,\"AchievementID\":12,\"Achievement\":12,\"Id\":12,\"ID\":12,\"AchievementIndex\":12,\"AchievementNumber\":12,\"AchievementIdentifier\":12,\"Index\":12,\"TrophyId\":12,\"UnlockId\":12,\"StatId\":12,\"AchievementEnum\":12,\"AchievementType\":12,\"achievementId\":12,\"achievement_id\":12,\"id\":12,\"AchievementName\":\"ACH_TOTAL_GOALS\",\"AchievementKey\":\"ACH_TOTAL_GOALS\",\"AchievementApiName\":\"ACH_TOTAL_GOALS\",\"Name\":\"ACH_TOTAL_GOALS\",\"Identifier\":\"ACH_TOTAL_GOALS\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "52": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":13,\"AchievementID\":13,\"Achievement\":13,\"Id\":13,\"ID\":13,\"AchievementIndex\":13,\"AchievementNumber\":13,\"AchievementIdentifier\":13,\"Index\":13,\"TrophyId\":13,\"UnlockId\":13,\"StatId\":13,\"AchievementEnum\":13,\"AchievementType\":13,\"achievementId\":13,\"achievement_id\":13,\"id\":13,\"AchievementName\":\"ACH_INDIGENOUS_GUERNSEYS\",\"AchievementKey\":\"ACH_INDIGENOUS_GUERNSEYS\",\"AchievementApiName\":\"ACH_INDIGENOUS_GUERNSEYS\",\"Name\":\"ACH_INDIGENOUS_GUERNSEYS\",\"Identifier\":\"ACH_INDIGENOUS_GUERNSEYS\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "53": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":14,\"AchievementID\":14,\"Achievement\":14,\"Id\":14,\"ID\":14,\"AchievementIndex\":14,\"AchievementNumber\":14,\"AchievementIdentifier\":14,\"Index\":14,\"TrophyId\":14,\"UnlockId\":14,\"StatId\":14,\"AchievementEnum\":14,\"AchievementType\":14,\"achievementId\":14,\"achievement_id\":14,\"id\":14,\"AchievementName\":\"ACH_GOAL_FROM_KICK_IN\",\"AchievementKey\":\"ACH_GOAL_FROM_KICK_IN\",\"AchievementApiName\":\"ACH_GOAL_FROM_KICK_IN\",\"Name\":\"ACH_GOAL_FROM_KICK_IN\",\"Identifier\":\"ACH_GOAL_FROM_KICK_IN\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "54": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":15,\"AchievementID\":15,\"Achievement\":15,\"Id\":15,\"ID\":15,\"AchievementIndex\":15,\"AchievementNumber\":15,\"AchievementIdentifier\":15,\"Index\":15,\"TrophyId\":15,\"UnlockId\":15,\"StatId\":15,\"AchievementEnum\":15,\"AchievementType\":15,\"achievementId\":15,\"achievement_id\":15,\"id\":15,\"AchievementName\":\"ACH_COMPLETE_N_MATCH_OBJECTIVES\",\"AchievementKey\":\"ACH_COMPLETE_N_MATCH_OBJECTIVES\",\"AchievementApiName\":\"ACH_COMPLETE_N_MATCH_OBJECTIVES\",\"Name\":\"ACH_COMPLETE_N_MATCH_OBJECTIVES\",\"Identifier\":\"ACH_COMPLETE_N_MATCH_OBJECTIVES\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "55": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":16,\"AchievementID\":16,\"Achievement\":16,\"Id\":16,\"ID\":16,\"AchievementIndex\":16,\"AchievementNumber\":16,\"AchievementIdentifier\":16,\"Index\":16,\"TrophyId\":16,\"UnlockId\":16,\"StatId\":16,\"AchievementEnum\":16,\"AchievementType\":16,\"achievementId\":16,\"achievement_id\":16,\"id\":16,\"AchievementName\":\"ACH_COMPLETE_ALL_MATCH_OBJECTIVES\",\"AchievementKey\":\"ACH_COMPLETE_ALL_MATCH_OBJECTIVES\",\"AchievementApiName\":\"ACH_COMPLETE_ALL_MATCH_OBJECTIVES\",\"Name\":\"ACH_COMPLETE_ALL_MATCH_OBJECTIVES\",\"Identifier\":\"ACH_COMPLETE_ALL_MATCH_OBJECTIVES\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "56": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":17,\"AchievementID\":17,\"Achievement\":17,\"Id\":17,\"ID\":17,\"AchievementIndex\":17,\"AchievementNumber\":17,\"AchievementIdentifier\":17,\"Index\":17,\"TrophyId\":17,\"UnlockId\":17,\"StatId\":17,\"AchievementEnum\":17,\"AchievementType\":17,\"achievementId\":17,\"achievement_id\":17,\"id\":17,\"AchievementName\":\"ACH_GRAND_FINAL_THIRD_QUARTER_COMEBACK\",\"AchievementKey\":\"ACH_GRAND_FINAL_THIRD_QUARTER_COMEBACK\",\"AchievementApiName\":\"ACH_GRAND_FINAL_THIRD_QUARTER_COMEBACK\",\"Name\":\"ACH_GRAND_FINAL_THIRD_QUARTER_COMEBACK\",\"Identifier\":\"ACH_GRAND_FINAL_THIRD_QUARTER_COMEBACK\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "57": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":18,\"AchievementID\":18,\"Achievement\":18,\"Id\":18,\"ID\":18,\"AchievementIndex\":18,\"AchievementNumber\":18,\"AchievementIdentifier\":18,\"Index\":18,\"TrophyId\":18,\"UnlockId\":18,\"StatId\":18,\"AchievementEnum\":18,\"AchievementType\":18,\"achievementId\":18,\"achievement_id\":18,\"id\":18,\"AchievementName\":\"ACH_WIN_VFL_PREMIERSHIP\",\"AchievementKey\":\"ACH_WIN_VFL_PREMIERSHIP\",\"AchievementApiName\":\"ACH_WIN_VFL_PREMIERSHIP\",\"Name\":\"ACH_WIN_VFL_PREMIERSHIP\",\"Identifier\":\"ACH_WIN_VFL_PREMIERSHIP\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "58": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":19,\"AchievementID\":19,\"Achievement\":19,\"Id\":19,\"ID\":19,\"AchievementIndex\":19,\"AchievementNumber\":19,\"AchievementIdentifier\":19,\"Index\":19,\"TrophyId\":19,\"UnlockId\":19,\"StatId\":19,\"AchievementEnum\":19,\"AchievementType\":19,\"achievementId\":19,\"achievement_id\":19,\"id\":19,\"AchievementName\":\"ACH_COMPLETE_JLT_SERIES\",\"AchievementKey\":\"ACH_COMPLETE_JLT_SERIES\",\"AchievementApiName\":\"ACH_COMPLETE_JLT_SERIES\",\"Name\":\"ACH_COMPLETE_JLT_SERIES\",\"Identifier\":\"ACH_COMPLETE_JLT_SERIES\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "59": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":20,\"AchievementID\":20,\"Achievement\":20,\"Id\":20,\"ID\":20,\"AchievementIndex\":20,\"AchievementNumber\":20,\"AchievementIdentifier\":20,\"Index\":20,\"TrophyId\":20,\"UnlockId\":20,\"StatId\":20,\"AchievementEnum\":20,\"AchievementType\":20,\"achievementId\":20,\"achievement_id\":20,\"id\":20,\"AchievementName\":\"ACH_WIN_AFL_PREMIERSHIP\",\"AchievementKey\":\"ACH_WIN_AFL_PREMIERSHIP\",\"AchievementApiName\":\"ACH_WIN_AFL_PREMIERSHIP\",\"Name\":\"ACH_WIN_AFL_PREMIERSHIP\",\"Identifier\":\"ACH_WIN_AFL_PREMIERSHIP\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "60": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":21,\"AchievementID\":21,\"Achievement\":21,\"Id\":21,\"ID\":21,\"AchievementIndex\":21,\"AchievementNumber\":21,\"AchievementIdentifier\":21,\"Index\":21,\"TrophyId\":21,\"UnlockId\":21,\"StatId\":21,\"AchievementEnum\":21,\"AchievementType\":21,\"achievementId\":21,\"achievement_id\":21,\"id\":21,\"AchievementName\":\"ACH_LOSE_GRAND_FINAL\",\"AchievementKey\":\"ACH_LOSE_GRAND_FINAL\",\"AchievementApiName\":\"ACH_LOSE_GRAND_FINAL\",\"Name\":\"ACH_LOSE_GRAND_FINAL\",\"Identifier\":\"ACH_LOSE_GRAND_FINAL\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "61": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":22,\"AchievementID\":22,\"Achievement\":22,\"Id\":22,\"ID\":22,\"AchievementIndex\":22,\"AchievementNumber\":22,\"AchievementIdentifier\":22,\"Index\":22,\"TrophyId\":22,\"UnlockId\":22,\"StatId\":22,\"AchievementEnum\":22,\"AchievementType\":22,\"achievementId\":22,\"achievement_id\":22,\"id\":22,\"AchievementName\":\"ACH_WIN_ALL_COMPETITIONS\",\"AchievementKey\":\"ACH_WIN_ALL_COMPETITIONS\",\"AchievementApiName\":\"ACH_WIN_ALL_COMPETITIONS\",\"Name\":\"ACH_WIN_ALL_COMPETITIONS\",\"Identifier\":\"ACH_WIN_ALL_COMPETITIONS\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "62": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":23,\"AchievementID\":23,\"Achievement\":23,\"Id\":23,\"ID\":23,\"AchievementIndex\":23,\"AchievementNumber\":23,\"AchievementIdentifier\":23,\"Index\":23,\"TrophyId\":23,\"UnlockId\":23,\"StatId\":23,\"AchievementEnum\":23,\"AchievementType\":23,\"achievementId\":23,\"achievement_id\":23,\"id\":23,\"AchievementName\":\"ACH_UNDEFEATED_SEASON\",\"AchievementKey\":\"ACH_UNDEFEATED_SEASON\",\"AchievementApiName\":\"ACH_UNDEFEATED_SEASON\",\"Name\":\"ACH_UNDEFEATED_SEASON\",\"Identifier\":\"ACH_UNDEFEATED_SEASON\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "63": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":24,\"AchievementID\":24,\"Achievement\":24,\"Id\":24,\"ID\":24,\"AchievementIndex\":24,\"AchievementNumber\":24,\"AchievementIdentifier\":24,\"Index\":24,\"TrophyId\":24,\"UnlockId\":24,\"StatId\":24,\"AchievementEnum\":24,\"AchievementType\":24,\"achievementId\":24,\"achievement_id\":24,\"id\":24,\"AchievementName\":\"ACH_FINISH_TOP_4\",\"AchievementKey\":\"ACH_FINISH_TOP_4\",\"AchievementApiName\":\"ACH_FINISH_TOP_4\",\"Name\":\"ACH_FINISH_TOP_4\",\"Identifier\":\"ACH_FINISH_TOP_4\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "64": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":25,\"AchievementID\":25,\"Achievement\":25,\"Id\":25,\"ID\":25,\"AchievementIndex\":25,\"AchievementNumber\":25,\"AchievementIdentifier\":25,\"Index\":25,\"TrophyId\":25,\"UnlockId\":25,\"StatId\":25,\"AchievementEnum\":25,\"AchievementType\":25,\"achievementId\":25,\"achievement_id\":25,\"id\":25,\"AchievementName\":\"ACH_COMPLETE_CAREER\",\"AchievementKey\":\"ACH_COMPLETE_CAREER\",\"AchievementApiName\":\"ACH_COMPLETE_CAREER\",\"Name\":\"ACH_COMPLETE_CAREER\",\"Identifier\":\"ACH_COMPLETE_CAREER\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "65": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":26,\"AchievementID\":26,\"Achievement\":26,\"Id\":26,\"ID\":26,\"AchievementIndex\":26,\"AchievementNumber\":26,\"AchievementIdentifier\":26,\"Index\":26,\"TrophyId\":26,\"UnlockId\":26,\"StatId\":26,\"AchievementEnum\":26,\"AchievementType\":26,\"achievementId\":26,\"achievement_id\":26,\"id\":26,\"AchievementName\":\"ACH_WIN_N_PREMIERSHIPS_IN_A_ROW\",\"AchievementKey\":\"ACH_WIN_N_PREMIERSHIPS_IN_A_ROW\",\"AchievementApiName\":\"ACH_WIN_N_PREMIERSHIPS_IN_A_ROW\",\"Name\":\"ACH_WIN_N_PREMIERSHIPS_IN_A_ROW\",\"Identifier\":\"ACH_WIN_N_PREMIERSHIPS_IN_A_ROW\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "66": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":27,\"AchievementID\":27,\"Achievement\":27,\"Id\":27,\"ID\":27,\"AchievementIndex\":27,\"AchievementNumber\":27,\"AchievementIdentifier\":27,\"Index\":27,\"TrophyId\":27,\"UnlockId\":27,\"StatId\":27,\"AchievementEnum\":27,\"AchievementType\":27,\"achievementId\":27,\"achievement_id\":27,\"id\":27,\"AchievementName\":\"ACH_N_GOALS_WITHOUT_MISS\",\"AchievementKey\":\"ACH_N_GOALS_WITHOUT_MISS\",\"AchievementApiName\":\"ACH_N_GOALS_WITHOUT_MISS\",\"Name\":\"ACH_N_GOALS_WITHOUT_MISS\",\"Identifier\":\"ACH_N_GOALS_WITHOUT_MISS\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "67": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":28,\"AchievementID\":28,\"Achievement\":28,\"Id\":28,\"ID\":28,\"AchievementIndex\":28,\"AchievementNumber\":28,\"AchievementIdentifier\":28,\"Index\":28,\"TrophyId\":28,\"UnlockId\":28,\"StatId\":28,\"AchievementEnum\":28,\"AchievementType\":28,\"achievementId\":28,\"achievement_id\":28,\"id\":28,\"AchievementName\":\"ACH_COMPLETE_N_SEASON_OBJECTIVES\",\"AchievementKey\":\"ACH_COMPLETE_N_SEASON_OBJECTIVES\",\"AchievementApiName\":\"ACH_COMPLETE_N_SEASON_OBJECTIVES\",\"Name\":\"ACH_COMPLETE_N_SEASON_OBJECTIVES\",\"Identifier\":\"ACH_COMPLETE_N_SEASON_OBJECTIVES\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "68": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":29,\"AchievementID\":29,\"Achievement\":29,\"Id\":29,\"ID\":29,\"AchievementIndex\":29,\"AchievementNumber\":29,\"AchievementIdentifier\":29,\"Index\":29,\"TrophyId\":29,\"UnlockId\":29,\"StatId\":29,\"AchievementEnum\":29,\"AchievementType\":29,\"achievementId\":29,\"achievement_id\":29,\"id\":29,\"AchievementName\":\"ACH_COACH_PLAYER_RATED_AT_LEAST_N\",\"AchievementKey\":\"ACH_COACH_PLAYER_RATED_AT_LEAST_N\",\"AchievementApiName\":\"ACH_COACH_PLAYER_RATED_AT_LEAST_N\",\"Name\":\"ACH_COACH_PLAYER_RATED_AT_LEAST_N\",\"Identifier\":\"ACH_COACH_PLAYER_RATED_AT_LEAST_N\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "69": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":30,\"AchievementID\":30,\"Achievement\":30,\"Id\":30,\"ID\":30,\"AchievementIndex\":30,\"AchievementNumber\":30,\"AchievementIdentifier\":30,\"Index\":30,\"TrophyId\":30,\"UnlockId\":30,\"StatId\":30,\"AchievementEnum\":30,\"AchievementType\":30,\"achievementId\":30,\"achievement_id\":30,\"id\":30,\"AchievementName\":\"ACH_COACH_BROWNLOW_MEDAL\",\"AchievementKey\":\"ACH_COACH_BROWNLOW_MEDAL\",\"AchievementApiName\":\"ACH_COACH_BROWNLOW_MEDAL\",\"Name\":\"ACH_COACH_BROWNLOW_MEDAL\",\"Identifier\":\"ACH_COACH_BROWNLOW_MEDAL\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "70": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":31,\"AchievementID\":31,\"Achievement\":31,\"Id\":31,\"ID\":31,\"AchievementIndex\":31,\"AchievementNumber\":31,\"AchievementIdentifier\":31,\"Index\":31,\"TrophyId\":31,\"UnlockId\":31,\"StatId\":31,\"AchievementEnum\":31,\"AchievementType\":31,\"achievementId\":31,\"achievement_id\":31,\"id\":31,\"AchievementName\":\"ACH_PRO_CAREER_SAME_CLUB\",\"AchievementKey\":\"ACH_PRO_CAREER_SAME_CLUB\",\"AchievementApiName\":\"ACH_PRO_CAREER_SAME_CLUB\",\"Name\":\"ACH_PRO_CAREER_SAME_CLUB\",\"Identifier\":\"ACH_PRO_CAREER_SAME_CLUB\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "71": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":32,\"AchievementID\":32,\"Achievement\":32,\"Id\":32,\"ID\":32,\"AchievementIndex\":32,\"AchievementNumber\":32,\"AchievementIdentifier\":32,\"Index\":32,\"TrophyId\":32,\"UnlockId\":32,\"StatId\":32,\"AchievementEnum\":32,\"AchievementType\":32,\"achievementId\":32,\"achievement_id\":32,\"id\":32,\"AchievementName\":\"ACH_PRO_RISING_STAR\",\"AchievementKey\":\"ACH_PRO_RISING_STAR\",\"AchievementApiName\":\"ACH_PRO_RISING_STAR\",\"Name\":\"ACH_PRO_RISING_STAR\",\"Identifier\":\"ACH_PRO_RISING_STAR\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "72": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":33,\"AchievementID\":33,\"Achievement\":33,\"Id\":33,\"ID\":33,\"AchievementIndex\":33,\"AchievementNumber\":33,\"AchievementIdentifier\":33,\"Index\":33,\"TrophyId\":33,\"UnlockId\":33,\"StatId\":33,\"AchievementEnum\":33,\"AchievementType\":33,\"achievementId\":33,\"achievement_id\":33,\"id\":33,\"AchievementName\":\"ACH_PRO_NORM_SMITH_MEDAL\",\"AchievementKey\":\"ACH_PRO_NORM_SMITH_MEDAL\",\"AchievementApiName\":\"ACH_PRO_NORM_SMITH_MEDAL\",\"Name\":\"ACH_PRO_NORM_SMITH_MEDAL\",\"Identifier\":\"ACH_PRO_NORM_SMITH_MEDAL\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "73": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":34,\"AchievementID\":34,\"Achievement\":34,\"Id\":34,\"ID\":34,\"AchievementIndex\":34,\"AchievementNumber\":34,\"AchievementIdentifier\":34,\"Index\":34,\"TrophyId\":34,\"UnlockId\":34,\"StatId\":34,\"AchievementEnum\":34,\"AchievementType\":34,\"achievementId\":34,\"achievement_id\":34,\"id\":34,\"AchievementName\":\"ACH_PRO_CREATE_ROOKIE\",\"AchievementKey\":\"ACH_PRO_CREATE_ROOKIE\",\"AchievementApiName\":\"ACH_PRO_CREATE_ROOKIE\",\"Name\":\"ACH_PRO_CREATE_ROOKIE\",\"Identifier\":\"ACH_PRO_CREATE_ROOKIE\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "74": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":35,\"AchievementID\":35,\"Achievement\":35,\"Id\":35,\"ID\":35,\"AchievementIndex\":35,\"AchievementNumber\":35,\"AchievementIdentifier\":35,\"Index\":35,\"TrophyId\":35,\"UnlockId\":35,\"StatId\":35,\"AchievementEnum\":35,\"AchievementType\":35,\"achievementId\":35,\"achievement_id\":35,\"id\":35,\"AchievementName\":\"ACH_PRO_PLAY_MATCH_AS_LISTED\",\"AchievementKey\":\"ACH_PRO_PLAY_MATCH_AS_LISTED\",\"AchievementApiName\":\"ACH_PRO_PLAY_MATCH_AS_LISTED\",\"Name\":\"ACH_PRO_PLAY_MATCH_AS_LISTED\",\"Identifier\":\"ACH_PRO_PLAY_MATCH_AS_LISTED\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "75": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":36,\"AchievementID\":36,\"Achievement\":36,\"Id\":36,\"ID\":36,\"AchievementIndex\":36,\"AchievementNumber\":36,\"AchievementIdentifier\":36,\"Index\":36,\"TrophyId\":36,\"UnlockId\":36,\"StatId\":36,\"AchievementEnum\":36,\"AchievementType\":36,\"achievementId\":36,\"achievement_id\":36,\"id\":36,\"AchievementName\":\"ACH_PRO_ACCEPT_AFL_CONTRACT\",\"AchievementKey\":\"ACH_PRO_ACCEPT_AFL_CONTRACT\",\"AchievementApiName\":\"ACH_PRO_ACCEPT_AFL_CONTRACT\",\"Name\":\"ACH_PRO_ACCEPT_AFL_CONTRACT\",\"Identifier\":\"ACH_PRO_ACCEPT_AFL_CONTRACT\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "76": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":37,\"AchievementID\":37,\"Achievement\":37,\"Id\":37,\"ID\":37,\"AchievementIndex\":37,\"AchievementNumber\":37,\"AchievementIdentifier\":37,\"Index\":37,\"TrophyId\":37,\"UnlockId\":37,\"StatId\":37,\"AchievementEnum\":37,\"AchievementType\":37,\"achievementId\":37,\"achievement_id\":37,\"id\":37,\"AchievementName\":\"ACH_PRO_PROMOTION_CAPTAIN\",\"AchievementKey\":\"ACH_PRO_PROMOTION_CAPTAIN\",\"AchievementApiName\":\"ACH_PRO_PROMOTION_CAPTAIN\",\"Name\":\"ACH_PRO_PROMOTION_CAPTAIN\",\"Identifier\":\"ACH_PRO_PROMOTION_CAPTAIN\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "77": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":38,\"AchievementID\":38,\"Achievement\":38,\"Id\":38,\"ID\":38,\"AchievementIndex\":38,\"AchievementNumber\":38,\"AchievementIdentifier\":38,\"Index\":38,\"TrophyId\":38,\"UnlockId\":38,\"StatId\":38,\"AchievementEnum\":38,\"AchievementType\":38,\"achievementId\":38,\"achievement_id\":38,\"id\":38,\"AchievementName\":\"ACH_PRO_REACH_LEVEL_5\",\"AchievementKey\":\"ACH_PRO_REACH_LEVEL_5\",\"AchievementApiName\":\"ACH_PRO_REACH_LEVEL_5\",\"Name\":\"ACH_PRO_REACH_LEVEL_5\",\"Identifier\":\"ACH_PRO_REACH_LEVEL_5\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "78": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":39,\"AchievementID\":39,\"Achievement\":39,\"Id\":39,\"ID\":39,\"AchievementIndex\":39,\"AchievementNumber\":39,\"AchievementIdentifier\":39,\"Index\":39,\"TrophyId\":39,\"UnlockId\":39,\"StatId\":39,\"AchievementEnum\":39,\"AchievementType\":39,\"achievementId\":39,\"achievement_id\":39,\"id\":39,\"AchievementName\":\"ACH_PRO_REACH_LEVEL_15\",\"AchievementKey\":\"ACH_PRO_REACH_LEVEL_15\",\"AchievementApiName\":\"ACH_PRO_REACH_LEVEL_15\",\"Name\":\"ACH_PRO_REACH_LEVEL_15\",\"Identifier\":\"ACH_PRO_REACH_LEVEL_15\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "79": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":40,\"AchievementID\":40,\"Achievement\":40,\"Id\":40,\"ID\":40,\"AchievementIndex\":40,\"AchievementNumber\":40,\"AchievementIdentifier\":40,\"Index\":40,\"TrophyId\":40,\"UnlockId\":40,\"StatId\":40,\"AchievementEnum\":40,\"AchievementType\":40,\"achievementId\":40,\"achievement_id\":40,\"id\":40,\"AchievementName\":\"ACH_PRO_REACH_LEVEL_30\",\"AchievementKey\":\"ACH_PRO_REACH_LEVEL_30\",\"AchievementApiName\":\"ACH_PRO_REACH_LEVEL_30\",\"Name\":\"ACH_PRO_REACH_LEVEL_30\",\"Identifier\":\"ACH_PRO_REACH_LEVEL_30\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "80": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":41,\"AchievementID\":41,\"Achievement\":41,\"Id\":41,\"ID\":41,\"AchievementIndex\":41,\"AchievementNumber\":41,\"AchievementIdentifier\":41,\"Index\":41,\"TrophyId\":41,\"UnlockId\":41,\"StatId\":41,\"AchievementEnum\":41,\"AchievementType\":41,\"achievementId\":41,\"achievement_id\":41,\"id\":41,\"AchievementName\":\"ACH_PRO_REACH_LEVEL_50\",\"AchievementKey\":\"ACH_PRO_REACH_LEVEL_50\",\"AchievementApiName\":\"ACH_PRO_REACH_LEVEL_50\",\"Name\":\"ACH_PRO_REACH_LEVEL_50\",\"Identifier\":\"ACH_PRO_REACH_LEVEL_50\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "81": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":42,\"AchievementID\":42,\"Achievement\":42,\"Id\":42,\"ID\":42,\"AchievementIndex\":42,\"AchievementNumber\":42,\"AchievementIdentifier\":42,\"Index\":42,\"TrophyId\":42,\"UnlockId\":42,\"StatId\":42,\"AchievementEnum\":42,\"AchievementType\":42,\"achievementId\":42,\"achievement_id\":42,\"id\":42,\"AchievementName\":\"ACH_PROFILE_REACH_LEVEL_5\",\"AchievementKey\":\"ACH_PROFILE_REACH_LEVEL_5\",\"AchievementApiName\":\"ACH_PROFILE_REACH_LEVEL_5\",\"Name\":\"ACH_PROFILE_REACH_LEVEL_5\",\"Identifier\":\"ACH_PROFILE_REACH_LEVEL_5\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "82": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":43,\"AchievementID\":43,\"Achievement\":43,\"Id\":43,\"ID\":43,\"AchievementIndex\":43,\"AchievementNumber\":43,\"AchievementIdentifier\":43,\"Index\":43,\"TrophyId\":43,\"UnlockId\":43,\"StatId\":43,\"AchievementEnum\":43,\"AchievementType\":43,\"achievementId\":43,\"achievement_id\":43,\"id\":43,\"AchievementName\":\"ACH_PROFILE_REACH_LEVEL_15\",\"AchievementKey\":\"ACH_PROFILE_REACH_LEVEL_15\",\"AchievementApiName\":\"ACH_PROFILE_REACH_LEVEL_15\",\"Name\":\"ACH_PROFILE_REACH_LEVEL_15\",\"Identifier\":\"ACH_PROFILE_REACH_LEVEL_15\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "83": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":44,\"AchievementID\":44,\"Achievement\":44,\"Id\":44,\"ID\":44,\"AchievementIndex\":44,\"AchievementNumber\":44,\"AchievementIdentifier\":44,\"Index\":44,\"TrophyId\":44,\"UnlockId\":44,\"StatId\":44,\"AchievementEnum\":44,\"AchievementType\":44,\"achievementId\":44,\"achievement_id\":44,\"id\":44,\"AchievementName\":\"ACH_PROFILE_REACH_LEVEL_30\",\"AchievementKey\":\"ACH_PROFILE_REACH_LEVEL_30\",\"AchievementApiName\":\"ACH_PROFILE_REACH_LEVEL_30\",\"Name\":\"ACH_PROFILE_REACH_LEVEL_30\",\"Identifier\":\"ACH_PROFILE_REACH_LEVEL_30\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "84": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":45,\"AchievementID\":45,\"Achievement\":45,\"Id\":45,\"ID\":45,\"AchievementIndex\":45,\"AchievementNumber\":45,\"AchievementIdentifier\":45,\"Index\":45,\"TrophyId\":45,\"UnlockId\":45,\"StatId\":45,\"AchievementEnum\":45,\"AchievementType\":45,\"achievementId\":45,\"achievement_id\":45,\"id\":45,\"AchievementName\":\"ACH_PROFILE_REACH_LEVEL_50\",\"AchievementKey\":\"ACH_PROFILE_REACH_LEVEL_50\",\"AchievementApiName\":\"ACH_PROFILE_REACH_LEVEL_50\",\"Name\":\"ACH_PROFILE_REACH_LEVEL_50\",\"Identifier\":\"ACH_PROFILE_REACH_LEVEL_50\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "85": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":46,\"AchievementID\":46,\"Achievement\":46,\"Id\":46,\"ID\":46,\"AchievementIndex\":46,\"AchievementNumber\":46,\"AchievementIdentifier\":46,\"Index\":46,\"TrophyId\":46,\"UnlockId\":46,\"StatId\":46,\"AchievementEnum\":46,\"AchievementType\":46,\"achievementId\":46,\"achievement_id\":46,\"id\":46,\"AchievementName\":\"ACH_COMPLETE_ONLINE_MATCHES\",\"AchievementKey\":\"ACH_COMPLETE_ONLINE_MATCHES\",\"AchievementApiName\":\"ACH_COMPLETE_ONLINE_MATCHES\",\"Name\":\"ACH_COMPLETE_ONLINE_MATCHES\",\"Identifier\":\"ACH_COMPLETE_ONLINE_MATCHES\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "86": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":47,\"AchievementID\":47,\"Achievement\":47,\"Id\":47,\"ID\":47,\"AchievementIndex\":47,\"AchievementNumber\":47,\"AchievementIdentifier\":47,\"Index\":47,\"TrophyId\":47,\"UnlockId\":47,\"StatId\":47,\"AchievementEnum\":47,\"AchievementType\":47,\"achievementId\":47,\"achievement_id\":47,\"id\":47,\"AchievementName\":\"ACH_WIN_N_ONLINE_MATCHES_IN_A_ROW\",\"AchievementKey\":\"ACH_WIN_N_ONLINE_MATCHES_IN_A_ROW\",\"AchievementApiName\":\"ACH_WIN_N_ONLINE_MATCHES_IN_A_ROW\",\"Name\":\"ACH_WIN_N_ONLINE_MATCHES_IN_A_ROW\",\"Identifier\":\"ACH_WIN_N_ONLINE_MATCHES_IN_A_ROW\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "87": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":48,\"AchievementID\":48,\"Achievement\":48,\"Id\":48,\"ID\":48,\"AchievementIndex\":48,\"AchievementNumber\":48,\"AchievementIdentifier\":48,\"Index\":48,\"TrophyId\":48,\"UnlockId\":48,\"StatId\":48,\"AchievementEnum\":48,\"AchievementType\":48,\"achievementId\":48,\"achievement_id\":48,\"id\":48,\"AchievementName\":\"ACH_PLAY_CUSTOM_PLAYER\",\"AchievementKey\":\"ACH_PLAY_CUSTOM_PLAYER\",\"AchievementApiName\":\"ACH_PLAY_CUSTOM_PLAYER\",\"Name\":\"ACH_PLAY_CUSTOM_PLAYER\",\"Identifier\":\"ACH_PLAY_CUSTOM_PLAYER\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "88": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "UnlockAchievement"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"AchievementID\":4,\"Achievement\":4,\"Id\":4,\"ID\":4,\"AchievementIndex\":4,\"AchievementNumber\":4,\"AchievementIdentifier\":4,\"Index\":4,\"TrophyId\":4,\"UnlockId\":4,\"StatId\":4,\"AchievementEnum\":4,\"AchievementType\":4,\"achievementId\":4,\"achievement_id\":4,\"id\":4,\"Count\":4,\"Value\":4,\"Amount\":4,\"Total\":4,\"Increment\":4,\"Delta\":4,\"ProgressCount\":4,\"StatValue\":4,\"value\":4,\"Unlock\":4,\"Unlocked\":4,\"Achieved\":4,\"Awarded\":4,\"Completed\":4,\"Earned\":4,\"Progress\":4,\"Percent\":4,\"PercentComplete\":4,\"PercentageComplete\":4,\"CompletionPercent\":4,\"Completion\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"UnlockAchievement\",\"serviceConfigId\":\"01730100-d249-4091-bd45-5fb5188e67f9\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"411985913\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":49,\"AchievementID\":49,\"Achievement\":49,\"Id\":49,\"ID\":49,\"AchievementIndex\":49,\"AchievementNumber\":49,\"AchievementIdentifier\":49,\"Index\":49,\"TrophyId\":49,\"UnlockId\":49,\"StatId\":49,\"AchievementEnum\":49,\"AchievementType\":49,\"achievementId\":49,\"achievement_id\":49,\"id\":49,\"AchievementName\":\"ACH_PLAY_CUSTOM_TEAM\",\"AchievementKey\":\"ACH_PLAY_CUSTOM_TEAM\",\"AchievementApiName\":\"ACH_PLAY_CUSTOM_TEAM\",\"Name\":\"ACH_PLAY_CUSTOM_TEAM\",\"Identifier\":\"ACH_PLAY_CUSTOM_TEAM\",\"Count\":1,\"Value\":1,\"Amount\":1,\"Total\":1,\"Increment\":1,\"Delta\":1,\"ProgressCount\":1,\"StatValue\":1,\"value\":1,\"Unlock\":1,\"Unlocked\":1,\"Achieved\":1,\"Awarded\":1,\"Completed\":1,\"Earned\":1,\"Progress\":100,\"Percent\":100,\"PercentComplete\":100,\"PercentageComplete\":100,\"CompletionPercent\":100,\"Completion\":100,\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\"},\"measurements\":{}}}"
+          }
+        }
+      }
+    }
+  },
+  "SupportedTitleIDs": [
+    "411985913"
+  ]
+}

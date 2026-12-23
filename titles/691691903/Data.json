@@ -1,0 +1,1136 @@
+{
+  "691691903": {
+    "TitleName": "Adam's Venture: Origins",
+    "TitleId": "691691903",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "0b290100-49a6-49f2-848a-1c8c293a617f",
+    "FullySupported": true,
+    "Enabled": true,
+    "Achievements": {
+      "1": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":0,\"LevelID\":\"The_End\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":0,\"LevelID\":\"The_End\"},\"measurements\":{\"EpisodeMarkerID\":0}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"The_End\"},\"measurements\":{\"EpisodeMarkerID\":0}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"0\",\"LevelID\":\"The_End\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "2": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":1,\"LevelID\":\"Oxford\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":1,\"LevelID\":\"Oxford\"},\"measurements\":{\"EpisodeMarkerID\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Oxford\"},\"measurements\":{\"EpisodeMarkerID\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"1\",\"LevelID\":\"Oxford\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "3": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":2,\"LevelID\":\"Oxford\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":2,\"LevelID\":\"Oxford\"},\"measurements\":{\"EpisodeMarkerID\":2}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Oxford\"},\"measurements\":{\"EpisodeMarkerID\":2}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"2\",\"LevelID\":\"Oxford\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "4": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":3,\"LevelID\":\"Oxford_Dungeon\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":3,\"LevelID\":\"Oxford_Dungeon\"},\"measurements\":{\"EpisodeMarkerID\":3}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Oxford_Dungeon\"},\"measurements\":{\"EpisodeMarkerID\":3}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"3\",\"LevelID\":\"Oxford_Dungeon\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "5": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":4,\"LevelID\":\"Leap_of_faith\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":4,\"LevelID\":\"Leap_of_faith\"},\"measurements\":{\"EpisodeMarkerID\":4}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Leap_of_faith\"},\"measurements\":{\"EpisodeMarkerID\":4}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"4\",\"LevelID\":\"Leap_of_faith\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "6": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":5,\"LevelID\":\"Eden\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":5,\"LevelID\":\"Eden\"},\"measurements\":{\"EpisodeMarkerID\":5}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Eden\"},\"measurements\":{\"EpisodeMarkerID\":5}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"5\",\"LevelID\":\"Eden\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "7": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":6,\"LevelID\":\"Eden\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":6,\"LevelID\":\"Eden\"},\"measurements\":{\"EpisodeMarkerID\":6}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Eden\"},\"measurements\":{\"EpisodeMarkerID\":6}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"6\",\"LevelID\":\"Eden\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "8": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":7,\"LevelID\":\"Airport\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":7,\"LevelID\":\"Airport\"},\"measurements\":{\"EpisodeMarkerID\":7}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Airport\"},\"measurements\":{\"EpisodeMarkerID\":7}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"7\",\"LevelID\":\"Airport\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "9": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":8,\"LevelID\":\"Jerusalem\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":8,\"LevelID\":\"Jerusalem\"},\"measurements\":{\"EpisodeMarkerID\":8}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Jerusalem\"},\"measurements\":{\"EpisodeMarkerID\":8}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"8\",\"LevelID\":\"Jerusalem\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "10": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":9,\"LevelID\":\"Throne_Room\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":9,\"LevelID\":\"Throne_Room\"},\"measurements\":{\"EpisodeMarkerID\":9}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Throne_Room\"},\"measurements\":{\"EpisodeMarkerID\":9}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"9\",\"LevelID\":\"Throne_Room\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "11": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":10,\"LevelID\":\"Mine\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":10,\"LevelID\":\"Mine\"},\"measurements\":{\"EpisodeMarkerID\":10}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Mine\"},\"measurements\":{\"EpisodeMarkerID\":10}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"10\",\"LevelID\":\"Mine\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "12": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":11,\"LevelID\":\"Church\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":11,\"LevelID\":\"Church\"},\"measurements\":{\"EpisodeMarkerID\":11}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Church\"},\"measurements\":{\"EpisodeMarkerID\":11}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"11\",\"LevelID\":\"Church\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "13": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":12,\"LevelID\":\"Church\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":12,\"LevelID\":\"Church\"},\"measurements\":{\"EpisodeMarkerID\":12}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Church\"},\"measurements\":{\"EpisodeMarkerID\":12}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"12\",\"LevelID\":\"Church\"},\"measurements\":{}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":12,\"LevelID\":\"Oxford\"},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":12,\"LevelID\":\"Oxford\"},\"measurements\":{\"EpisodeMarkerID\":12}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Oxford\"},\"measurements\":{\"EpisodeMarkerID\":12}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"12\",\"LevelID\":\"Oxford\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "14": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":13,\"LevelID\":\"Luz_Road\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":13,\"LevelID\":\"Luz_Road\"},\"measurements\":{\"EpisodeMarkerID\":13}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Luz_Road\"},\"measurements\":{\"EpisodeMarkerID\":13}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"13\",\"LevelID\":\"Luz_Road\"},\"measurements\":{}}}"
+          }
+        }
+      },
+      "15": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":14,\"LevelID\":\"Ending\"},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EpisodeMarkerID\":4}},\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"UserId\":\"REPLACEXUID\",\"PlayerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"EpisodeMarkerID\":14,\"LevelID\":\"Ending\"},\"measurements\":{\"EpisodeMarkerID\":14}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"EpisodeMarkerID\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LevelID\":\"Ending\"},\"measurements\":{\"EpisodeMarkerID\":14}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "EpisodeMarker"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"EpisodeMarker\",\"serviceConfigId\":\"0b290100-49a6-49f2-848a-1c8c293a617f\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"691691903\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EpisodeMarkerID\":\"14\",\"LevelID\":\"Ending\"},\"measurements\":{}}}"
+          }
+        }
+      }
+    }
+  },
+  "SupportedTitleIDs": [
+    "691691903"
+  ]
+}

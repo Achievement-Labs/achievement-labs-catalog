@@ -1,0 +1,904 @@
+{
+  "439107693": {
+    "TitleName": "Dungeon Defenders II",
+    "TitleId": "439107693",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "e7130100-9d94-4c62-a671-bace1a2c406d",
+    "FullySupported": true,
+    "Enabled": true,
+    "Achievements": {
+      "3": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":5,\"ItemEquip\":0,\"HeroOneMaxLevel\":5,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Level\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Level\":5},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}},\"measurements\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{\"Death\":0,\"Level\":5,\"ItemEquip\":0,\"HeroOneMaxLevel\":5,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0}}}"
+          }
+        }
+      },
+      "4": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":15,\"ItemEquip\":0,\"HeroOneMaxLevel\":15,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}},\"measurements\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{\"Death\":0,\"Level\":15,\"ItemEquip\":0,\"HeroOneMaxLevel\":15,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0}}}"
+          }
+        }
+      },
+      "5": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":25,\"ItemEquip\":0,\"HeroOneMaxLevel\":25,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}},\"measurements\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{\"Death\":0,\"Level\":25,\"ItemEquip\":0,\"HeroOneMaxLevel\":25,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0}}}"
+          }
+        }
+      },
+      "6": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":50,\"ItemEquip\":0,\"HeroOneMaxLevel\":50,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Level\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Level\":50},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}},\"measurements\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{\"Death\":0,\"Level\":50,\"ItemEquip\":0,\"HeroOneMaxLevel\":50,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0}}}"
+          }
+        }
+      },
+      "8": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":5000000,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"FlameburstDamage\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"FlameburstDamage\":5000000},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}},\"measurements\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":5000000,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0}}}"
+          }
+        }
+      },
+      "9": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":5000000,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ExplosiveTrapDamage\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ExplosiveTrapDamage\":5000000},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}},\"measurements\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":5000000,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0}}}"
+          }
+        }
+      },
+      "10": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":5000000,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"LightningAuraDamage\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"LightningAuraDamage\":5000000},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}},\"measurements\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":5000000,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0}}}"
+          }
+        }
+      },
+      "11": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":5000000,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"CannonballDamage\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"CannonballDamage\":5000000},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}},\"measurements\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":5000000,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0}}}"
+          }
+        }
+      },
+      "12": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":100},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"KoboldsBeforeFuseLit\":100},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}},\"measurements\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":100}}}"
+          }
+        }
+      },
+      "13": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":50,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":50},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}},\"measurements\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{\"WitherbeastDeathBeforeBurrow\":50,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0}}}"
+          }
+        }
+      },
+      "15": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":1,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}},\"measurements\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{\"Death\":1,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0}}}"
+          }
+        }
+      },
+      "16": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GeneralStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EnvironmentTrapActivation\":4,\"AirshipVictoryWithCoreAlwaysAbove80\":4,\"AirshipVictoryIgnoringCannons\":4,\"AirshipVictoryWithNoFlyingKoboldDamage\":4,\"AirshipVictoryWithNoHarbingerSight\":4,\"AirshipVictory\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GeneralStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EnvironmentTrapActivation\":100,\"AirshipVictoryWithCoreAlwaysAbove80\":0,\"AirshipVictoryIgnoringCannons\":0,\"AirshipVictoryWithNoFlyingKoboldDamage\":0,\"AirshipVictoryWithNoHarbingerSight\":0,\"AirshipVictory\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GeneralStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EnvironmentTrapActivation\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GeneralStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EnvironmentTrapActivation\":100},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GeneralStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EnvironmentTrapActivation\":4,\"AirshipVictoryWithCoreAlwaysAbove80\":4,\"AirshipVictoryIgnoringCannons\":4,\"AirshipVictoryWithNoFlyingKoboldDamage\":4,\"AirshipVictoryWithNoHarbingerSight\":4,\"AirshipVictory\":4}},\"measurements\":{\"f\":{\"EnvironmentTrapActivation\":4,\"AirshipVictoryWithCoreAlwaysAbove80\":4,\"AirshipVictoryIgnoringCannons\":4,\"AirshipVictoryWithNoFlyingKoboldDamage\":4,\"AirshipVictoryWithNoHarbingerSight\":4,\"AirshipVictory\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GeneralStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EnvironmentTrapActivation\":0,\"AirshipVictoryWithCoreAlwaysAbove80\":0,\"AirshipVictoryIgnoringCannons\":0,\"AirshipVictoryWithNoFlyingKoboldDamage\":0,\"AirshipVictoryWithNoHarbingerSight\":0,\"AirshipVictory\":0},\"measurements\":{\"EnvironmentTrapActivation\":100,\"AirshipVictoryWithCoreAlwaysAbove80\":0,\"AirshipVictoryIgnoringCannons\":0,\"AirshipVictoryWithNoFlyingKoboldDamage\":0,\"AirshipVictoryWithNoHarbingerSight\":0,\"AirshipVictory\":0}}}"
+          }
+        }
+      },
+      "17": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":1000,\"KoboldsBeforeFuseLit\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"SpecialEnemyKills\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"SpecialEnemyKills\":1000},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "KillsStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}},\"measurements\":{\"f\":{\"WitherbeastDeathBeforeBurrow\":4,\"FlameburstDamage\":4,\"ExplosiveTrapDamage\":4,\"LightningAuraDamage\":4,\"CannonballDamage\":4,\"SpecialEnemyKills\":4,\"KoboldsBeforeFuseLit\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"KillsStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":0,\"KoboldsBeforeFuseLit\":0},\"measurements\":{\"WitherbeastDeathBeforeBurrow\":0,\"FlameburstDamage\":0,\"ExplosiveTrapDamage\":0,\"LightningAuraDamage\":0,\"CannonballDamage\":0,\"SpecialEnemyKills\":1000,\"KoboldsBeforeFuseLit\":0}}}"
+          }
+        }
+      },
+      "22": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GeneralStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EnvironmentTrapActivation\":4,\"AirshipVictoryWithCoreAlwaysAbove80\":4,\"AirshipVictoryIgnoringCannons\":4,\"AirshipVictoryWithNoFlyingKoboldDamage\":4,\"AirshipVictoryWithNoHarbingerSight\":4,\"AirshipVictory\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GeneralStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EnvironmentTrapActivation\":0,\"AirshipVictoryWithCoreAlwaysAbove80\":0,\"AirshipVictoryIgnoringCannons\":0,\"AirshipVictoryWithNoFlyingKoboldDamage\":0,\"AirshipVictoryWithNoHarbingerSight\":0,\"AirshipVictory\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GeneralStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AirshipVictory\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GeneralStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AirshipVictory\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GeneralStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"EnvironmentTrapActivation\":4,\"AirshipVictoryWithCoreAlwaysAbove80\":4,\"AirshipVictoryIgnoringCannons\":4,\"AirshipVictoryWithNoFlyingKoboldDamage\":4,\"AirshipVictoryWithNoHarbingerSight\":4,\"AirshipVictory\":4}},\"measurements\":{\"f\":{\"EnvironmentTrapActivation\":4,\"AirshipVictoryWithCoreAlwaysAbove80\":4,\"AirshipVictoryIgnoringCannons\":4,\"AirshipVictoryWithNoFlyingKoboldDamage\":4,\"AirshipVictoryWithNoHarbingerSight\":4,\"AirshipVictory\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GeneralStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"EnvironmentTrapActivation\":0,\"AirshipVictoryWithCoreAlwaysAbove80\":0,\"AirshipVictoryIgnoringCannons\":0,\"AirshipVictoryWithNoFlyingKoboldDamage\":0,\"AirshipVictoryWithNoHarbingerSight\":0,\"AirshipVictory\":0},\"measurements\":{\"EnvironmentTrapActivation\":0,\"AirshipVictoryWithCoreAlwaysAbove80\":0,\"AirshipVictoryIgnoringCannons\":0,\"AirshipVictoryWithNoFlyingKoboldDamage\":0,\"AirshipVictoryWithNoHarbingerSight\":0,\"AirshipVictory\":1}}}"
+          }
+        }
+      },
+      "24": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":25,\"HeroTwoMaxLevel\":25,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}},\"measurements\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":25,\"HeroTwoMaxLevel\":25,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0}}}"
+          }
+        }
+      },
+      "25": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":50,\"HeroTwoMaxLevel\":50,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"HeroOneMaxLevel\":50,\"HeroTwoMaxLevel\":50},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}},\"measurements\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":50,\"HeroTwoMaxLevel\":50,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0}}}"
+          }
+        }
+      },
+      "26": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":25,\"HeroTwoMaxLevel\":25,\"HeroThreeMaxLevel\":25,\"HeroFourMaxLevel\":25,\"HeroMaxIPWR\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}},\"measurements\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":25,\"HeroTwoMaxLevel\":25,\"HeroThreeMaxLevel\":25,\"HeroFourMaxLevel\":25,\"HeroMaxIPWR\":0}}}"
+          }
+        }
+      },
+      "27": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":50,\"HeroTwoMaxLevel\":50,\"HeroThreeMaxLevel\":50,\"HeroFourMaxLevel\":50,\"HeroMaxIPWR\":0},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"HeroOneMaxLevel\":50,\"HeroTwoMaxLevel\":50,\"HeroThreeMaxLevel\":50,\"HeroFourMaxLevel\":50},\"measurements\":{}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HeroStatUpdate"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}},\"measurements\":{\"f\":{\"Death\":4,\"Level\":4,\"ItemEquip\":4,\"HeroOneMaxLevel\":4,\"HeroTwoMaxLevel\":4,\"HeroThreeMaxLevel\":4,\"HeroFourMaxLevel\":4,\"HeroMaxIPWR\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HeroStatUpdate\",\"serviceConfigId\":\"e7130100-9d94-4c62-a671-bace1a2c406d\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"439107693\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":0,\"HeroTwoMaxLevel\":0,\"HeroThreeMaxLevel\":0,\"HeroFourMaxLevel\":0,\"HeroMaxIPWR\":0},\"measurements\":{\"Death\":0,\"Level\":0,\"ItemEquip\":0,\"HeroOneMaxLevel\":50,\"HeroTwoMaxLevel\":50,\"HeroThreeMaxLevel\":50,\"HeroFourMaxLevel\":50,\"HeroMaxIPWR\":0}}}"
+          }
+        }
+      }
+    }
+  },
+  "SupportedTitleIDs": [
+    "439107693"
+  ]
+}
