@@ -71,6 +71,23 @@ class BuildTests(unittest.TestCase):
         self.assertNotIn('path', eight)
         self.assertEqual(len(list((out / 'v1' / 'titles').iterdir())), 1)
 
+    def test_bundle_over_desktop_limit_ships_disabled(self):
+        # SignedEventCatalog.cs rejects the whole manifest for any entry above 64 MiB.
+        out = self.root / 'dist'
+        normal = self.run_build(out)['titles']['7']['size']
+        old = build.DESKTOP_BUNDLE_LIMIT
+        build.DESKTOP_BUNDLE_LIMIT = normal - 1
+        try:
+            manifest = self.run_build(out)
+        finally:
+            build.DESKTOP_BUNDLE_LIMIT = old
+        seven = manifest['titles']['7']
+        self.assertFalse(seven['enabled'])
+        self.assertEqual(seven['achievements'], 2)
+        for key in ('path', 'sha256', 'size'):
+            self.assertNotIn(key, seven)
+        self.assertEqual(list((out / 'v1' / 'titles').iterdir()), [])
+
     def test_reproducible(self):
         self.run_build(self.root / 'a')
         self.run_build(self.root / 'b')
