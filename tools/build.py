@@ -65,6 +65,11 @@ def write_bundle(v1, tid, rev, block, template, stats):
     return {'sha256': digest, 'size': len(bundle), 'path': path}
 
 
+# SignedEventCatalog.cs rejects the WHOLE manifest if any entry's size is above 64 MiB, so a title whose
+# bundle is larger ships disabled (no bundle) instead. Older desktop apps then keep accepting new revisions.
+DESKTOP_BUNDLE_LIMIT = 64 * 1024 * 1024
+
+
 UNDER_CONSTRUCTION = Path(__file__).resolve().parent.parent / 'under-construction.json'
 
 
@@ -109,6 +114,12 @@ def build_v1(titles, out, revision, commit, generated, title_revisions):
         if enabled:
             template = (titles / tid / (tid + '.json')).read_bytes().decode('utf-8')
             entry.update(write_bundle(v1, tid, rev, block, template, load_stats(titles, tid)))
+            if entry['size'] > DESKTOP_BUNDLE_LIMIT:
+                (v1 / entry['path']).unlink()
+                for key in ('sha256', 'size', 'path'):
+                    del entry[key]
+                entry['enabled'] = False
+                print(f'warning: {tid} bundle is over the 64 MiB desktop limit; shipped disabled', file=sys.stderr)
         entries[tid] = entry
     stats_entries = {}
     for tid in sorted(stat_only_ids(index), key=int):
