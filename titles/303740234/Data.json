@@ -1,0 +1,1787 @@
+{
+  "303740234": {
+    "TitleId": "303740234",
+    "TitleName": "Oh...Sir! The Insult Simulator",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "5ef10100-c2dc-44fc-bd37-f892121ab54a",
+    "Enabled": true,
+    "FullySupported": true,
+    "PartiallySupported": false,
+    "Achievements": {
+      "3": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MIC_DROP"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"mic-drop\":4,\"MIC_DROP\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MIC_DROP\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"mic-drop\":1,\"MIC_DROP\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MicDrop"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"mic-drop\":4,\"MIC_DROP\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MicDrop\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"mic-drop\":1,\"MIC_DROP\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"MIC_DROP\",\"Id\":\"MIC_DROP\",\"Name\":\"MIC_DROP\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":3,\"Id\":3,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MicDrop"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"mic-drop\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MicDrop\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"mic-drop\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ArgumentWon"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"wins\":4,\"mic-drop\":4,\"Value\":4,\"Count\":4,\"Points\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ArgumentWon\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"wins\":1,\"mic-drop\":1,\"Value\":1,\"Count\":1,\"Points\":50}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "DuelWon"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"wins\":4,\"mic-drop\":4,\"Value\":4,\"Count\":4,\"Points\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DuelWon\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"wins\":1,\"mic-drop\":1,\"Value\":1,\"Count\":1,\"Points\":50}}}"
+          }
+        }
+      },
+      "4": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "I_KNOW_INSULTS"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"i-know-insults\":4,\"I_KNOW_INSULTS\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"I_KNOW_INSULTS\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"i-know-insults\":1,\"I_KNOW_INSULTS\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IKnowInsults"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"i-know-insults\":4,\"I_KNOW_INSULTS\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IKnowInsults\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"i-know-insults\":1,\"I_KNOW_INSULTS\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"I_KNOW_INSULTS\",\"Id\":\"I_KNOW_INSULTS\",\"Name\":\"I_KNOW_INSULTS\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":4,\"Id\":4,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IKnowInsults"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"i-know-insults\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IKnowInsults\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"i-know-insults\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "5": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "LEARN_THE_MEANING_OF_LIFE"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"learn-the-meaning-of-life\":4,\"LEARN_THE_MEANING_OF_LIFE\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LEARN_THE_MEANING_OF_LIFE\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"learn-the-meaning-of-life\":1,\"LEARN_THE_MEANING_OF_LIFE\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "LearnTheMeaningOfLife"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"learn-the-meaning-of-life\":4,\"LEARN_THE_MEANING_OF_LIFE\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LearnTheMeaningOfLife\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"learn-the-meaning-of-life\":1,\"LEARN_THE_MEANING_OF_LIFE\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"LEARN_THE_MEANING_OF_LIFE\",\"Id\":\"LEARN_THE_MEANING_OF_LIFE\",\"Name\":\"LEARN_THE_MEANING_OF_LIFE\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":5,\"Id\":5,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "LearnTheMeaningOfLife"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"learn-the-meaning-of-life\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"LearnTheMeaningOfLife\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"learn-the-meaning-of-life\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TournamentFinished"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"TournamentsFinished\":4,\"learn-the-meaning-of-life\":4,\"Value\":4,\"Count\":4,\"Points\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TournamentFinished\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"TournamentsFinished\":1,\"learn-the-meaning-of-life\":1,\"Value\":1,\"Count\":1,\"Points\":50}}}"
+          }
+        }
+      },
+      "6": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HIGH_FIVE"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"its-getting-crowded\":4,\"HIGH_FIVE\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HIGH_FIVE\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"its-getting-crowded\":1,\"HIGH_FIVE\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HighFive"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"its-getting-crowded\":4,\"HIGH_FIVE\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HighFive\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"its-getting-crowded\":1,\"HIGH_FIVE\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"HIGH_FIVE\",\"Id\":\"HIGH_FIVE\",\"Name\":\"HIGH_FIVE\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":6,\"Id\":6,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ITS_GETTING_CROWDED"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"its-getting-crowded\":4,\"ITS_GETTING_CROWDED\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ITS_GETTING_CROWDED\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"its-getting-crowded\":1,\"ITS_GETTING_CROWDED\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ItsGettingCrowded"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"its-getting-crowded\":4,\"ITS_GETTING_CROWDED\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItsGettingCrowded\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"its-getting-crowded\":1,\"ITS_GETTING_CROWDED\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"ITS_GETTING_CROWDED\",\"Id\":\"ITS_GETTING_CROWDED\",\"Name\":\"ITS_GETTING_CROWDED\",\"Value\":1}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ItsGettingCrowded"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"its-getting-crowded\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItsGettingCrowded\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"its-getting-crowded\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "7": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MMMMONSTER_INSULT"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"m-m-m-m-onster-insult\":4,\"MMMMONSTER_INSULT\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MMMMONSTER_INSULT\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"m-m-m-m-onster-insult\":1,\"MMMMONSTER_INSULT\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MmmmonsterInsult"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"m-m-m-m-onster-insult\":4,\"MMMMONSTER_INSULT\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MmmmonsterInsult\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"m-m-m-m-onster-insult\":1,\"MMMMONSTER_INSULT\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"MMMMONSTER_INSULT\",\"Id\":\"MMMMONSTER_INSULT\",\"Name\":\"MMMMONSTER_INSULT\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":7,\"Id\":7,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MMMMOnsterInsult"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"m-m-m-m-onster-insult\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MMMMOnsterInsult\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"m-m-m-m-onster-insult\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "BestInsult"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"BestInsultPoints\":4,\"m-m-m-m-onster-insult\":4,\"Value\":4,\"Count\":4,\"Points\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"BestInsult\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BestInsultPoints\":1,\"m-m-m-m-onster-insult\":1,\"Value\":1,\"Count\":1,\"Points\":50}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "InsultPoints"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"BestInsultPoints\":4,\"m-m-m-m-onster-insult\":4,\"Value\":4,\"Count\":4,\"Points\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"InsultPoints\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BestInsultPoints\":1,\"m-m-m-m-onster-insult\":1,\"Value\":1,\"Count\":1,\"Points\":50}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "InsultFinished"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"BestInsultPoints\":4,\"Points\":4,\"Damage\":4,\"HonourPoints\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"InsultFinished\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BestInsultPoints\":50,\"Points\":50,\"Damage\":50,\"HonourPoints\":50}}}"
+          }
+        }
+      },
+      "8": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "THE_B_WORD"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"the-b-word\":4,\"THE_B_WORD\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"THE_B_WORD\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"the-b-word\":1,\"THE_B_WORD\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TheBWord"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"the-b-word\":4,\"THE_B_WORD\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TheBWord\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"the-b-word\":1,\"THE_B_WORD\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"THE_B_WORD\",\"Id\":\"THE_B_WORD\",\"Name\":\"THE_B_WORD\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":8,\"Id\":8,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TheBWord"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"the-b-word\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TheBWord\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"the-b-word\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "9": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "DONT_TELL_A_SOUL"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"dont-tell-a-soul\":4,\"DONT_TELL_A_SOUL\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DONT_TELL_A_SOUL\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"dont-tell-a-soul\":1,\"DONT_TELL_A_SOUL\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "DontTellASoul"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"dont-tell-a-soul\":4,\"DONT_TELL_A_SOUL\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DontTellASoul\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"dont-tell-a-soul\":1,\"DONT_TELL_A_SOUL\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"DONT_TELL_A_SOUL\",\"Id\":\"DONT_TELL_A_SOUL\",\"Name\":\"DONT_TELL_A_SOUL\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":9,\"Id\":9,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "DontTellASoul"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"dont-tell-a-soul\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DontTellASoul\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"dont-tell-a-soul\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "10": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "CLASSIC"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"classic\":4,\"CLASSIC\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"CLASSIC\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"classic\":1,\"CLASSIC\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "Classic"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"classic\":4,\"CLASSIC\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Classic\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"classic\":1,\"CLASSIC\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"CLASSIC\",\"Id\":\"CLASSIC\",\"Name\":\"CLASSIC\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":10,\"Id\":10,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FAMILY_MATTERS"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"classic\":4,\"FAMILY_MATTERS\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FAMILY_MATTERS\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"classic\":1,\"FAMILY_MATTERS\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FamilyMatters"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"classic\":4,\"FAMILY_MATTERS\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FamilyMatters\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"classic\":1,\"FAMILY_MATTERS\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"FAMILY_MATTERS\",\"Id\":\"FAMILY_MATTERS\",\"Name\":\"FAMILY_MATTERS\",\"Value\":1}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "Classic"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"classic\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"Classic\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"classic\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "11": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "WHAT_ARE_YOU_DOING_IN_ENGLAND"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"what-are-you-doing-in-england\":4,\"WHAT_ARE_YOU_DOING_IN_ENGLAND\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WHAT_ARE_YOU_DOING_IN_ENGLAND\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"what-are-you-doing-in-england\":1,\"WHAT_ARE_YOU_DOING_IN_ENGLAND\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "WhatAreYouDoingInEngland"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"what-are-you-doing-in-england\":4,\"WHAT_ARE_YOU_DOING_IN_ENGLAND\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WhatAreYouDoingInEngland\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"what-are-you-doing-in-england\":1,\"WHAT_ARE_YOU_DOING_IN_ENGLAND\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"WHAT_ARE_YOU_DOING_IN_ENGLAND\",\"Id\":\"WHAT_ARE_YOU_DOING_IN_ENGLAND\",\"Name\":\"WHAT_ARE_YOU_DOING_IN_ENGLAND\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":11,\"Id\":11,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "WhatAreYouDoingInEngland"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"what-are-you-doing-in-england\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"WhatAreYouDoingInEngland\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"what-are-you-doing-in-england\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "12": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "DIRTY_HUNGARIAN_PHRASEBOOK"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"dirty-hungarian-phrasebook\":4,\"DIRTY_HUNGARIAN_PHRASEBOOK\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DIRTY_HUNGARIAN_PHRASEBOOK\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"dirty-hungarian-phrasebook\":1,\"DIRTY_HUNGARIAN_PHRASEBOOK\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "DirtyHungarianPhrasebook"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"dirty-hungarian-phrasebook\":4,\"DIRTY_HUNGARIAN_PHRASEBOOK\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DirtyHungarianPhrasebook\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"dirty-hungarian-phrasebook\":1,\"DIRTY_HUNGARIAN_PHRASEBOOK\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"DIRTY_HUNGARIAN_PHRASEBOOK\",\"Id\":\"DIRTY_HUNGARIAN_PHRASEBOOK\",\"Name\":\"DIRTY_HUNGARIAN_PHRASEBOOK\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":12,\"Id\":12,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "DirtyHungarianPhrasebook"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"dirty-hungarian-phrasebook\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DirtyHungarianPhrasebook\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"dirty-hungarian-phrasebook\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "13": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "IT_GETS_BORING_AFTER_AN_HOUR"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"it-gets-boring-after-an-hour\":4,\"IT_GETS_BORING_AFTER_AN_HOUR\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"IT_GETS_BORING_AFTER_AN_HOUR\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"it-gets-boring-after-an-hour\":100,\"IT_GETS_BORING_AFTER_AN_HOUR\":100,\"Value\":100,\"Count\":100,\"Progress\":100}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ItGetsBoringAfterAnHour"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"it-gets-boring-after-an-hour\":4,\"IT_GETS_BORING_AFTER_AN_HOUR\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItGetsBoringAfterAnHour\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"it-gets-boring-after-an-hour\":100,\"IT_GETS_BORING_AFTER_AN_HOUR\":100,\"Value\":100,\"Count\":100,\"Progress\":100}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"IT_GETS_BORING_AFTER_AN_HOUR\",\"Id\":\"IT_GETS_BORING_AFTER_AN_HOUR\",\"Name\":\"IT_GETS_BORING_AFTER_AN_HOUR\",\"Value\":100}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":13,\"Id\":13,\"Value\":100,\"Progress\":100}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ItGetsBoringAfterAnHour"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"it-gets-boring-after-an-hour\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItGetsBoringAfterAnHour\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"it-gets-boring-after-an-hour\":100,\"Value\":100,\"Count\":100}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "DuelFinished"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"it-gets-boring-after-an-hour\":4,\"Value\":4,\"Count\":4,\"Points\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DuelFinished\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"it-gets-boring-after-an-hour\":100,\"Value\":100,\"Count\":100,\"Points\":100}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "DuelsFinished"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"it-gets-boring-after-an-hour\":4,\"Value\":4,\"Count\":4,\"Points\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"DuelsFinished\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"it-gets-boring-after-an-hour\":100,\"Value\":100,\"Count\":100,\"Points\":100}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "FinishedDuels"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"it-gets-boring-after-an-hour\":4,\"Value\":4,\"Count\":4,\"Points\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FinishedDuels\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"it-gets-boring-after-an-hour\":100,\"Value\":100,\"Count\":100,\"Points\":100}}}"
+          }
+        }
+      },
+      "14": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SPARKING_CONTROVERSY"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"sparking-controversy\":4,\"SPARKING_CONTROVERSY\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SPARKING_CONTROVERSY\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"sparking-controversy\":1,\"SPARKING_CONTROVERSY\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SparkingControversy"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"sparking-controversy\":4,\"SPARKING_CONTROVERSY\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SparkingControversy\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"sparking-controversy\":1,\"SPARKING_CONTROVERSY\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"SPARKING_CONTROVERSY\",\"Id\":\"SPARKING_CONTROVERSY\",\"Name\":\"SPARKING_CONTROVERSY\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":14,\"Id\":14,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SparkingControversy"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"sparking-controversy\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SparkingControversy\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"sparking-controversy\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "15": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HOW_DO_YOU_DO_FELLOW_KIDS"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"how-do-you-do-fellow-kids\":4,\"HOW_DO_YOU_DO_FELLOW_KIDS\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HOW_DO_YOU_DO_FELLOW_KIDS\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"how-do-you-do-fellow-kids\":1,\"HOW_DO_YOU_DO_FELLOW_KIDS\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HowDoYouDoFellowKids"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"how-do-you-do-fellow-kids\":4,\"HOW_DO_YOU_DO_FELLOW_KIDS\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HowDoYouDoFellowKids\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"how-do-you-do-fellow-kids\":1,\"HOW_DO_YOU_DO_FELLOW_KIDS\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"HOW_DO_YOU_DO_FELLOW_KIDS\",\"Id\":\"HOW_DO_YOU_DO_FELLOW_KIDS\",\"Name\":\"HOW_DO_YOU_DO_FELLOW_KIDS\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":15,\"Id\":15,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "HowDoYouDoFellowKids"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"how-do-you-do-fellow-kids\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"HowDoYouDoFellowKids\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"how-do-you-do-fellow-kids\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "17": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NO_YOU_ARE"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"no-you-are\":4,\"NO_YOU_ARE\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NO_YOU_ARE\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"no-you-are\":1,\"NO_YOU_ARE\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NoYouAre"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"no-you-are\":4,\"NO_YOU_ARE\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NoYouAre\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"no-you-are\":1,\"NO_YOU_ARE\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"NO_YOU_ARE\",\"Id\":\"NO_YOU_ARE\",\"Name\":\"NO_YOU_ARE\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":17,\"Id\":17,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "NoYouAre"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"no-you-are\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"NoYouAre\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"no-you-are\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "18": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ITS_ELEMENTARY"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"its-elementary\":4,\"ITS_ELEMENTARY\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ITS_ELEMENTARY\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"its-elementary\":1,\"ITS_ELEMENTARY\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ItsElementary"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"its-elementary\":4,\"ITS_ELEMENTARY\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItsElementary\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"its-elementary\":1,\"ITS_ELEMENTARY\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"ITS_ELEMENTARY\",\"Id\":\"ITS_ELEMENTARY\",\"Name\":\"ITS_ELEMENTARY\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":18,\"Id\":18,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "ItsElementary"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"its-elementary\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"ItsElementary\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"its-elementary\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "19": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SAY_NO_MORE"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"say-no-more\":4,\"SAY_NO_MORE\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SAY_NO_MORE\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"say-no-more\":1,\"SAY_NO_MORE\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SayNoMore"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"say-no-more\":4,\"SAY_NO_MORE\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SayNoMore\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"say-no-more\":1,\"SAY_NO_MORE\":1,\"Value\":1,\"Count\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"SAY_NO_MORE\",\"Id\":\"SAY_NO_MORE\",\"Name\":\"SAY_NO_MORE\",\"Value\":1}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":19,\"Id\":19,\"Value\":1,\"Progress\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SayNoMore"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"say-no-more\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SayNoMore\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"say-no-more\":1,\"Value\":1,\"Count\":1}}}"
+          }
+        }
+      },
+      "20": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "THE_NUMBER_OF_THE_BEAST"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"the-number-of-the-beast\":4,\"THE_NUMBER_OF_THE_BEAST\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"THE_NUMBER_OF_THE_BEAST\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"the-number-of-the-beast\":6,\"THE_NUMBER_OF_THE_BEAST\":6,\"Value\":6,\"Count\":6,\"Progress\":6}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TheNumberOfTheBeast"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"the-number-of-the-beast\":4,\"THE_NUMBER_OF_THE_BEAST\":4,\"Value\":4,\"Count\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TheNumberOfTheBeast\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"the-number-of-the-beast\":6,\"THE_NUMBER_OF_THE_BEAST\":6,\"Value\":6,\"Count\":6,\"Progress\":6}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Value\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":\"THE_NUMBER_OF_THE_BEAST\",\"Id\":\"THE_NUMBER_OF_THE_BEAST\",\"Name\":\"THE_NUMBER_OF_THE_BEAST\",\"Value\":6}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "AchievementUnlocked"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"AchievementId\":4,\"Id\":4,\"Value\":4,\"Progress\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"AchievementUnlocked\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"AchievementId\":20,\"Id\":20,\"Value\":6,\"Progress\":6}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "TheNumberOfTheBeast"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"the-number-of-the-beast\":4,\"Value\":4,\"Count\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"TheNumberOfTheBeast\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"the-number-of-the-beast\":6,\"Value\":6,\"Count\":6}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "SatanMentioned"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"the-number-of-the-beast\":4,\"Value\":4,\"Count\":4,\"Points\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"SatanMentioned\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"the-number-of-the-beast\":6,\"Value\":6,\"Count\":6,\"Points\":50}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "MentionSatan"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"the-number-of-the-beast\":4,\"Value\":4,\"Count\":4,\"Points\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"MentionSatan\",\"serviceConfigId\":\"5ef10100-c2dc-44fc-bd37-f892121ab54a\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":303740234,\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"the-number-of-the-beast\":6,\"Value\":6,\"Count\":6,\"Points\":50}}}"
+          }
+        }
+      }
+    }
+  },
+  "SupportedTitleIDs": [
+    "303740234"
+  ]
+}
