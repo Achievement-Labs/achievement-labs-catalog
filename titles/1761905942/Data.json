@@ -1,0 +1,2599 @@
+{
+  "1761905942": {
+    "TitleId": "1761905942",
+    "TitleName": "Lifeless Planet: Premier Edition",
+    "Devices": [
+      "XboxOne",
+      "XboxSeries"
+    ],
+    "ServiceConfigId": "88ae0100-d1d6-4359-bf3d-e01c69048d16",
+    "Enabled": true,
+    "FullySupported": true,
+    "PartiallySupported": false,
+    "Achievements": {
+      "1": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "2": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "3": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "4": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "5": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "6": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "7": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "8": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "9": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "10": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "11": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "12": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "13": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "14": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      },
+      "15": {
+        "Request1": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request2": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ByGravity\":4,\"ByFire\":4,\"ByRock\":4,\"ByPike\":4,\"ByZombie\":4,\"ByFlower\":4,\"ByBomb\":4,\"ByOxygen\":4,\"ByMysterious\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ByGravity\":1,\"ByFire\":1,\"ByRock\":1,\"ByPike\":1,\"ByZombie\":1,\"ByFlower\":1,\"ByBomb\":1,\"ByOxygen\":1,\"ByMysterious\":1}}}"
+          }
+        },
+        "Request3": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Deaths\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request4": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "GravityDeaths"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Deaths\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"GravityDeaths\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Deaths\":1}}}"
+          }
+        },
+        "Request5": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request6": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerActivities"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"MinutesPlayed\":4,\"JetpacksEnabled\":4,\"LongJetpackJumpsMade\":4,\"RobotArmPuzzlesSolved\":4,\"Exploring\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerActivities\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"MinutesPlayed\":600,\"JetpacksEnabled\":1,\"LongJetpackJumpsMade\":20,\"RobotArmPuzzlesSolved\":20,\"Exploring\":20}}}"
+          }
+        },
+        "Request7": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20},\"measurements\":{}}}"
+          }
+        },
+        "Request8": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCollectables"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"ScienceLogsCollected\":4,\"DocumentLogsCollected\":4,\"MissionLogsCollected\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCollectables\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"ScienceLogsCollected\":20,\"DocumentLogsCollected\":20,\"MissionLogsCollected\":20}}}"
+          }
+        },
+        "Request9": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"properties\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1},\"measurements\":{}}}"
+          }
+        },
+        "Request10": {
+          "EventReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEEVENTNAME",
+            "Replacement": "PlayerCompletions"
+          },
+          "MetaDataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEMETADATA",
+            "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2,\"measurements\":{\"f\":{\"Survivalist\":4,\"Colonist\":4,\"Rocketeer\":4}}}}},\"policies\":0}"
+          },
+          "DataReplacement": {
+            "ReplacementType": "Replace",
+            "Target": "REPLACEDATA",
+            "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"PlayerCompletions\",\"serviceConfigId\":\"88ae0100-d1d6-4359-bf3d-e01c69048d16\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"titleId\":\"1761905942\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{},\"measurements\":{\"Survivalist\":1,\"Colonist\":1,\"Rocketeer\":1}}}"
+          }
+        }
+      }
+    }
+  },
+  "SupportedTitleIDs": [
+    "1761905942"
+  ]
+}
